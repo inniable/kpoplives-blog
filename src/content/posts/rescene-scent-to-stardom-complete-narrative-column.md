@@ -62,6 +62,10 @@ faqsEs:
   - q: "¿Cómo logró RESCENE triunfar fuera de las Big 4?"
     a: "Gracias a una identidad musical coherente bajo The Muze Entertainment que impulsó el fenómeno viral de 'LOVE ATTACK' en 2026, seguido por victorias en Inkigayo con 'With' y el premio 'Best of Next' en los MAMA 2026."
 sources:
+  - label: "RESCENE Official YouTube Channel (@RESCENE_official)"
+    url: "https://www.youtube.com/@RESCENE_official"
+  - label: "Leader Woni YouTube Channel — 안원잘부 (@helloiamwoninicetomeetyou)"
+    url: "https://www.youtube.com/@helloiamwoninicetomeetyou"
   - label: "Chosun Ilbo — RESCENE wins 'Best of Next' at 2026 MAMA and continues Inkigayo multi-win streak"
     url: "https://www.chosun.com/"
   - label: "SBS Entertainment News — Melon Global-K Chart highlights RESCENE's domestic surge in South Korea"
@@ -142,6 +146,8 @@ RESCENE's 2024–2026 journey is more than a heartwarming underdog tale. It is a
 
 From **Floral** to **Ambergris**, **Soap**, **Rain-Soaked Grass**, **Berry**, **Incense**, **Grapefruit**, and finally **Musk**, Woni, Liv, Minami, May, and Zena proved that listeners still crave **coherence, craft, and emotional memory**. You don't need a conglomerate's marketing war chest to leave a permanent mark on pop history—sometimes, all you need is a melody that refuses to fade, and a scent that brings everyone back to the scene.
 
+All of these stories and behind-the-scenes moments can be explored on [RESCENE's Official YouTube Channel](https://www.youtube.com/@RESCENE_official) and leader Woni's YouTube channel [안원잘부 (Hello, I Am Woni, Nice to Meet You)](https://www.youtube.com/@helloiamwoninicetomeetyou).
+
 <!-- ko -->
 
 ## 프롤로그: 15초 알고리즘 시대에 '프루스트 효과'를 택한 소녀들
@@ -212,6 +218,8 @@ From **Floral** to **Ambergris**, **Soap**, **Rain-Soaked Grass**, **Berry**, **
 
 거대 자본의 물량 공세가 모든 것을 결정짓는 것처럼 보이는 시대에도, **타협 없는 세계관, 일관된 사운드 미학, 그리고 시간이 흐를수록 깊어지는 멜로디**는 반드시 리스너에게 닿습니다. 리센느의 서사는 아직 끝나지 않았습니다. 가장 오래 남는 베이스 노트인 머스크처럼, 그들의 진짜 전성기는 이제 막 시작되었기 때문입니다.
 
+이 모든 이야기는 [리센느 공식 유튜브 채널](https://www.youtube.com/@RESCENE_official)과 리더 원이의 유튜브 채널 [안원잘부(안녕하세요원이입니다잘부탁드립니다)](https://www.youtube.com/@helloiamwoninicetomeetyou)에서 직접 확인하실 수 있습니다.
+
 <!-- jp -->
 
 ## 香りで記憶される物語：RESCENE（リセンヌ）2024〜2026完全叙事詩
@@ -226,6 +234,8 @@ From **Floral** to **Ambergris**, **Soap**, **Rain-Soaked Grass**, **Berry**, **
 
 最も長く肌に残るベースノート「ムスク」のように、RESCENEの音楽と物語はこれからもK-POP史に深い余韻を刻み続けるでしょう。
 
+これらすべての物語は、[RESCENE公式YouTubeチャンネル](https://www.youtube.com/@RESCENE_official)およびリーダー・ウォニのYouTubeチャンネル[「안원잘부（アンウォンジャルブ）」](https://www.youtube.com/@helloiamwoninicetomeetyou)でご覧いただけます。
+
 <!-- es -->
 
 ## Recordadas por el aroma: La narrativa completa de RESCENE (2024–2026)
@@ -235,3 +245,5 @@ En una quinta generación dominada por presupuestos millonarios de las Big 4, el
 Desde su debut floral con ***Re:Scene*** (*"UhUh"*, marzo de 2024) y el simbólico aroma a **ámbar gris** de ***SCENEDROME*** —fragancia marina que madura con el tiempo, exactamente como su tema **"LOVE ATTACK"**—, RESCENE se negó a traicionar su identidad soñadora durante todo 2025 con ***Glow Up*** (jabón), ***Dearest*** (hierba mojada por la lluvia) y ***lip bomb*** (bayas).
 
 Esa disciplina dio frutos históricos en **2026**: tras expandir su universo con ***Runaway*** (incienso) y el remake de KARA ***"Pretty Girl"*** (pomelo), *"LOVE ATTACK"* protagonizó un resurgimiento viral masivo en verano. Finalmente, el almizcle de ***PULSE*** y su sencillo **"With"** sellaron su consagración: múltiples victorias en SBS ***Inkigayo***, el premio **"Best of Next"** en los **MAMA Awards 2026** en Osaka y el liderazgo doméstico en el **Global-K Chart de Melon**. RESCENE demostró que, incluso frente a los gigantes, una melodía inolvidable y una visión coherente siempre encuentran su momento.
+
+Todas estas historias se pueden descubrir en el [canal oficial de YouTube de RESCENE](https://www.youtube.com/@RESCENE_official) y en el canal de YouTube de su líder Woni, [안원잘부 (Hello, I Am Woni)](https://www.youtube.com/@helloiamwoninicetomeetyou).
