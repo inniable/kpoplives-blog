@@ -85,7 +85,7 @@ How did an eight-member crew from a small office turn a pirate metaphor into an 
 Unlike acts that reinvent their identity every comeback to chase fleeting social-media trends, ATEEZ treated their entire discography as a continuous cinematic universe, crafted alongside KQ's in-house production team **Edenary**.
 
 ### 1. The *TREASURE* Era (2018–2020): Setting Sail Against the Wind
-Launching with *TREASURE EP.1: All To Zero* (**October 24, 2018**), ATEEZ immediately took a bold gamble: just four months after debut, they embarked on their first overseas theater tour across North America and Europe. Tracks like ***"Pirate King," "Say My Name," "HALA HALA," "WAVE,"*** and the orchestral anthem ***"WONDERLAND"*** turned intimate 1,500-seat halls into seismic experiences. Spectators left telling every friend they knew: *"You have to see these eight kids live."*
+At the very beginning, ATEEZ received almost no mainstream attention in South Korea. Rather than fighting for scraps inside a cramped, conglomerate-dominated domestic market, they chose a far bolder path: taking their music directly to the world themselves. Just four months after launching with *TREASURE EP.1: All To Zero* (**October 24, 2018**), they embarked on their first overseas theater tour across North America and Europe. Tracks like ***"Pirate King," "Say My Name," "HALA HALA," "WAVE,"*** and the orchestral anthem ***"WONDERLAND"*** turned intimate 1,500-seat halls into seismic experiences. Spectators left telling every friend they knew: *"You have to see these eight kids live."*
 
 ### 2. The *FEVER* Era (2020–2021): Youth, Fracture, and Resilience
 As the global pandemic halted touring, ATEEZ pivoted inward with the prequel ***ZERO : FEVER*** series (*"INCEPTION," "THANXX," "Fireworks (I'm The One)," "Deja Vu"*). Rather than losing momentum without live crowds, they deepened their lore—exploring the anxieties and burning ambition of youth—and showcased unforgettable theatrical staging on Mnet's *Kingdom: Legendary War*, winning over a massive wave of domestic and Asian fans.
@@ -151,7 +151,7 @@ Big 4의 지원 없이 에이티즈는 어떻게 8년 동안 단 한 번의 흔�
 유행을 따라 매번 콘셉트를 바꾸는 대신, 에이티즈는 전속 프로듀싱 팀 **Edenary**와 함께 데뷔 첫날부터 거대한 하나의 세계관을 밀어붙였습니다.
 
 ### 1. *TREASURE* 시리즈 (2018~2020): 무대로 증명한 첫 출항
-데뷔 앨범 *TREASURE EP.1 : All To Zero* 발표 불과 4개월 만에 북미·유럽 소극장 투어에 뛰어든 승부수는 신의 한 수였습니다. **'해적왕', 'Say My Name', 'HALA HALA', 'WAVE'**, 그리고 웅장한 **'WONDERLAND'**까지—1,500석 규모의 작은 해외 공연장을 찢어놓을 듯한 핸드마이크 라이브와 빙의에 가까운 퍼포먼스는 현지 팬들 사이에 *"에이티즈 라이브는 무조건 직접 봐야 한다"*는 폭발적 입소문을 만들었습니다.
+그들의 시작은 한국에서는 거의 아무런 관심을 받지 못했습니다. 대형 기획사들이 꽉 쥐고 있는 좁은 한국 시장 안에서 치열하게 경쟁하기보다, 에이티즈는 전 세계 무대로 직접 나가 자신들의 이름을 알리는 길을 선택했습니다. 데뷔 앨범 *TREASURE EP.1 : All To Zero* 발표 불과 4개월 만에 북미·유럽 소극장 투어에 뛰어든 승부수는 신의 한 수였습니다. **'해적왕', 'Say My Name', 'HALA HALA', 'WAVE'**, 그리고 웅장한 **'WONDERLAND'**까지—1,500석 규모의 작은 해외 공연장을 찢어놓을 듯한 핸드마이크 라이브와 빙의에 가까운 퍼포먼스는 현지 팬들 사이에 *"에이티즈 라이브는 무조건 직접 봐야 한다"*는 폭발적 입소문을 만들었습니다.
 
 ### 2. *FEVER* 시리즈 (2020~2021): 청춘의 열병과 내면의 확장
 팬데믹으로 하늘길이 막힌 시기, 에이티즈는 프리퀄 연작 ***ZERO : FEVER***(*'INCEPTION', 'THANXX', '불놀이야', 'Deja Vu'*)로 청춘의 불안과 뜨거운 열망을 노래했습니다. 동시에 Mnet `킹덤: 레전더리 워`에서 영화 같은 스토리텔링 무대를 연달아 선보이며 국내와 아시아 팬덤을 폭발적으로 확장했습니다.
@@ -207,7 +207,7 @@ KQ엔터테인먼트 1호 연습생으로 팀의 뿌리가 된 **홍중**은 에
 2018年10月24日、大手事務所の資本も先輩グループの後ろ盾もない中小レーベル**KQエンターテインメント**から、8人の少年が**「Pirate King（海賊王）」**を掲げて出航しました。それから8年を経た**2026年11月末**、**ATEEZ**は**コーチェラ（2024年）K-POPボーイズグループ史上初出演**、北米BMOスタジアムを含む世界規模ツアー、そして2026年11月の***『GOLDEN HOUR : Part.6』***（初週19.5万ユニット・韓国初動205万枚超）による**米ビルボード200通算4度目の1位**という金字塔を打ち立てました。
 
 ### 第1部：4大アルバムシリーズが描く壮大な叙事詩（2018〜2026）
-- **『TREASURE』期（2018〜2020）：** デビュー4カ月で欧米の小会場ツアーへ飛び出し、「WONDERLAND」「HALA HALA」の圧巻の生ライブで口コミ熱狂を生み出しました。
+- **『TREASURE』期（2018〜2020）：** デビュー当初、韓国国内ではほとんど注目されませんでした。しかし狭い国内市場での消耗戦ではなく、自ら世界へ飛び出して名前を広める道を選択。デビューわずか4カ月で欧米の小会場ツアーへ挑み、「WONDERLAND」「HALA HALA」の圧巻の生ライブで口コミ熱狂を生み出しました。
 - **『FEVER』期（2020〜2021）：** 青春の葛藤と情熱を描く前日譚シリーズと『KINGDOM』での映画的ステージで、アジアと韓国国内のファン層を一気に拡大。
 - **『THE WORLD』期（2022〜2023）：** 「Guerrilla」「HALAZIA」「BOUNCY」「Crazy Form」で世界観を極め、『THE WORLD EP.FIN : WILL』で悲願の**米ビルボード200初1位**を獲得。
 - **『GOLDEN HOUR』期（2024〜2026）：** コーチェラでの生バンド圧巻パフォーマンスを経て、『GOLDEN HOUR : Part.6』（「UP」）まで**全米1位通算4度**の揺るがぬ王者へと登り詰めました。
@@ -233,7 +233,7 @@ KQ엔터테인먼트 1호 연습생으로 팀의 뿌리가 된 **홍중**은 에
 Cuando ocho jóvenes de la pequeña agencia **KQ Entertainment** debutaron el **24 de octubre de 2018** con *"Pirate King"*, casi nadie imaginaba que ocho años después estarían reescribiendo la historia del K-Pop. En noviembre de **2026**, **ATEEZ** acumula hitos monumentales: **primer grupo masculino K-Pop en actuar en Coachella (2024)**, estadios agotados como el BMO Stadium de Los Ángeles y **cuatro álbumes número 1 en el Billboard 200** tras el triunfo de ***GOLDEN HOUR : Part.6*** (195.000 unidades en EE. UU. y más de 2,05 millones en Hanteo).
 
 ### Parte I: Cuatro sagas como una novela épica (2018–2026)
-- ***TREASURE* (2018–2020):** Apenas cuatro meses después de debutar, conquistaron salas pequeñas de Norteamérica y Europa con la fuerza teatral de *"Say My Name," "HALA HALA"* y *"WONDERLAND"*.
+- ***TREASURE* (2018–2020):** En sus comienzos apenas recibieron atención en Corea del Sur. En lugar de competir en un mercado local saturado, eligieron presentarse directamente ante el mundo: apenas cuatro meses después de debutar, conquistaron salas pequeñas de Norteamérica y Europa con la fuerza teatral de *"Say My Name," "HALA HALA"* y *"WONDERLAND"*.
 - ***FEVER* (2020–2021):** Durante la pandemia profundizaron el relato juvenil (*"INCEPTION," "Deja Vu"*) y deslumbraron en *Kingdom*, multiplicando su fandom asiático.
 - ***THE WORLD* (2022–2023):** Con *"Guerrilla," "HALAZIA," "BOUNCY"* y *"Crazy Form"*, rompieron el techo de las Big 4 al lograr su primer número 1 en el Billboard 200 con *THE WORLD EP.FIN : WILL*.
 - ***GOLDEN HOUR* (2024–2026):** Tras hacer historia en Coachella, extendieron su reinado hasta *GOLDEN HOUR : Part.6* (*"UP"*), consolidando cuatro lideratos en Estados Unidos.
