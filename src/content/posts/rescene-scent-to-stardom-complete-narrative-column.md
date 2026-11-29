@@ -74,7 +74,7 @@ sources:
 
 In early 2024, launching a five-member girl group from a brand-new, small agency in Seoul looked like an almost impossible wager. The fifth generation of K-Pop was already an arms race of conglomerate-backed debuts, billion-won music videos, and TikTok hooks engineered to grab attention in the first three seconds.
 
-Yet **THE MUZE Entertainment** placed a quietly radical counter-bet. Rather than shouting louder than the industry giants, they built **RESCENE**—leader **Woni**, vocalists **Liv** and **May**, Japanese all-rounder **Minami**, and rapper-maknae **Zena**—around a literary, sensory idea: the **Proust effect**. Just as a single whiff of perfume can transport a person back to a forgotten afternoon, RESCENE set out to make music that lingers in memory long after the scroll moves on.
+Yet **THE MUZE Entertainment** placed a quietly radical counter-bet. Rather than shouting louder than the industry giants, they built **RESCENE**—leader **Woni**, vocalists **Liv** and **May**, Japanese all-rounder **Minami**, and rapper, main dancer, and sub-vocalist **Zena**—around a literary, sensory idea: the **Proust effect**. Just as a single whiff of perfume can transport a person back to a forgotten afternoon, RESCENE set out to make music that lingers in memory long after the scroll moves on.
 
 Nearly three years later, standing at the close of **2026**, that patient bet has blossomed into one of modern K-Pop's most extraordinary underdog narratives—culminating in **"Best of Next"** at the **2026 MAMA Awards**, multiple SBS ***Inkigayo*** trophies for **"With,"** and domestic leadership on **Melon's Global-K Chart**.
 
@@ -148,7 +148,7 @@ From **Floral** to **Ambergris**, **Soap**, **Rain-Soaked Grass**, **Berry**, **
 
 2024년 초, 신생 중소 기획사에서 5인조 걸그룹을 론칭한다는 것은 무모해 보이는 도박에 가까웠습니다. 5세대 걸그룹 시장은 이미 Big 4 대형 기획사의 천문학적인 마케팅 자본과 첫 3초 안에 시선을 강탈해야 하는 자극적 숏폼 챌린지가 지배하고 있었기 때문입니다.
 
-그러나 **더뮤즈엔터테인먼트(THE MUZE Entertainment)**는 전혀 다른 승부수를 던졌습니다. 더 크게 소리 지르는 대신, **더 오래 기억에 남는 향기**를 설계한 것입니다. 리더 **원이(Woni)**, 보컬 **리브(Liv)**와 **메이(May)**, 일본인 올라운더 **미나미(Minami)**, 래퍼이자 막내 **제나(Zena)**로 구성된 **리센느(RESCENE)**의 출발점은 문학적이고 감각적인 개념인 **'프루스트 효과(Proust Effect)'**였습니다. 특정 향기가 잊고 있던 기억과 장면을 생생하게 소환하듯, 음악을 통해 '향기로 기억되는 장면(Re:Scene)'을 남기겠다는 선언이었습니다.
+그러나 **더뮤즈엔터테인먼트(THE MUZE Entertainment)**는 전혀 다른 승부수를 던졌습니다. 더 크게 소리 지르는 대신, **더 오래 기억에 남는 향기**를 설계한 것입니다. 리더 **원이(Woni)**, 보컬 **리브(Liv)**와 **메이(May)**, 일본인 올라운더 **미나미(Minami)**, 랩, 메인댄서, 서브 보컬을 맡은 **제나(Zena)**로 구성된 **리센느(RESCENE)**의 출발점은 문학적이고 감각적인 개념인 **'프루스트 효과(Proust Effect)'**였습니다. 특정 향기가 잊고 있던 기억과 장면을 생생하게 소환하듯, 음악을 통해 '향기로 기억되는 장면(Re:Scene)'을 남기겠다는 선언이었습니다.
 
 그리고 3년 가까이 흐른 **2026년 11월 말**, 그 조용하고 우직한 승부수는 오늘날 K-POP에서 가장 아름다운 역전 서사로 완성되었습니다. **2026 MAMA Awards `Best of Next` 수상**, 미니 4집 ***PULSE*** 타이틀곡 **'With'**의 **SBS `인기가요` 다관왕**, 그리고 **멜론 `글로벌-K 차트` 한국 지역 선두**까지—리센느가 8개의 향기 챕터로 써 내려간 성장 서사를 처음부터 끝까지 따라가 봅니다.
 
