@@ -1,8 +1,8 @@
 ---
-title: "Remembered by Scent: The Complete Narrative of RESCENE's Improbable Rise From Small-Label Dreamers to 2026's Defining Girl Group"
-titleKo: "향기로 기억되는 서사: 중소 레이블의 조용한 시작에서 2026년 대세가 되기까지, 리센느(RESCENE)의 모든 챕터"
-titleJp: "香りで記憶される物語：中小レーベルから2026年を代表するガールズグループへ——RESCENE（リセンヌ）完全叙事詩"
-titleEs: "Recordadas por el aroma: La narrativa completa del ascenso de RESCENE desde un sello independiente hasta conquistar 2026"
+title: "From Small Label to Mainstream Force: RESCENE's Rise"
+titleKo: "중소 레이블이 대세가 되기까지"
+titleJp: "中小レーベルから時代の主役へ：RESCENEの物語"
+titleEs: "De sello pequeño a fenómeno global: El ascenso de RESCENE"
 description: "A long-form editorial tracing RESCENE's remarkable 2024–2026 journey under The Muze Entertainment—from 'YoYo' and the Proust-effect scent discography to 'LOVE ATTACK,' MAMA 'Best of Next,' and 'PULSE.'"
 descriptionKo: "더뮤즈엔터테인먼트의 작은 시작에서 출발해 프루스트 효과에 기반한 8가지 향기 디스코그래피, 'LOVE ATTACK' 역주행, 2026 MAMA 'Best of Next'와 'PULSE' 인기가요 다관왕까지 — 리센느의 성장 서사를 장편 칼럼으로 총정리합니다."
 descriptionJp: "THE MUZEエンターテインメントから出発し、プルースト効果に基づく香りのディスコグラフィー、『LOVE ATTACK』逆走行、2026 MAMA受賞、『PULSE』の躍進まで——RESCENEの歩みを長編コラムで徹底解剖します。"
