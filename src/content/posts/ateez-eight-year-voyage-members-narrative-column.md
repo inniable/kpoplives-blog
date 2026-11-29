@@ -9,7 +9,7 @@ descriptionJp: "2018年の中小レーベルKQからの出航からコーチェ�
 descriptionEs: "Un retrato profundo de ATEEZ (KQ Entertainment) desde su debut en 2018 hasta Coachella y cuatro números 1 en el Billboard 200, analizando sus cuatro sagas y el talento único de cada integrante."
 category: "column"
 pubDate: 2026-11-29
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "10 min read"
 readTimeKo: "10분 소요"

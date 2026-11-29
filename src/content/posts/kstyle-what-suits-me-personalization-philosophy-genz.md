@@ -9,7 +9,7 @@ descriptionJp: "画一的な流行を押し付けるのではなく、パーソ�
 descriptionEs: "En lugar de imponer un molde estético único, la apuesta coreana por el color personal y el cuidado adaptado conquista a la Generación Z mundial e impulsa exportaciones récord."
 category: "culture"
 pubDate: 2026-11-27
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

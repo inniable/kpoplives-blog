@@ -9,7 +9,7 @@ descriptionJp: "2026年11月に韓国が訪韓外国人2,000万人を突破し�
 descriptionEs: "Corea del Sur supera los 20 millones de turistas en noviembre de 2026 mientras Billboard destaca el poder adquisitivo de los fans de 45 a 54 años."
 category: "culture"
 pubDate: 2026-11-22
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

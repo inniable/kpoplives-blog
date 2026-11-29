@@ -9,7 +9,7 @@ descriptionJp: "ENHYPENのジェイク・ソンフン・ジョンウォンやハ
 descriptionEs: "Con apariciones de Jake, Sunghoon y Jungwon (ENHYPEN) junto a Han So-hee y Lee Do-hyun en Manila, las marcas globales apuestan por estrellas coreanas para liderar el retail en el Sudeste Asiático."
 category: "culture"
 pubDate: 2026-11-27
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

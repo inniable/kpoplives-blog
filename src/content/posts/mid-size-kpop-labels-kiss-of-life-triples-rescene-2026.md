@@ -9,7 +9,7 @@ descriptionJp: "S2（Kiss of Life）、MODHAUS（tripleS）、The Muze（RESCENE
 descriptionEs: "Cómo S2 Entertainment, Modhaus y The Muze compiten de tú a tú con los gigantes del K-Pop gracias al talento en vivo, la participación fan y una dirección creativa única."
 category: "culture"
 pubDate: 2026-11-21
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

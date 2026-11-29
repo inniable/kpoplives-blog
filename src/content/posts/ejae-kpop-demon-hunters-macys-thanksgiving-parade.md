@@ -9,7 +9,7 @@ descriptionJp: "感謝祭（11月26日）のニューヨークを彩る『メイ
 descriptionEs: "La ganadora del Grammy EJAE y los personajes del éxito de Netflix 'KPop Demon Hunters' brillan en el icónico Desfile de Acción de Gracias de Macy's en Nueva York."
 category: "culture"
 pubDate: 2026-11-26
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

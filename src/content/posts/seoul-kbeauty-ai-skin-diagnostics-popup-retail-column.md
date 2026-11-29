@@ -9,7 +9,7 @@ descriptionJp: "オリーブヤングの大型フェスからAI肌分析・パ�
 descriptionEs: "Entre festivales de Olive Young, análisis cutáneos con IA y colaboraciones K-Pop en Seongsu, Seúl transforma el turismo de belleza en experiencias personalizadas de autocuidado."
 category: "column"
 pubDate: 2026-11-25
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "ファッションウィークで数百万ドル規模のEMVを�
 descriptionEs: "Del valor mediático millonario en semanas de la moda a los pop-ups de Seongsu-dong y el auge del K-Beauty: así impulsa el K-Pop una macroeconomía cultural global."
 category: "culture"
 pubDate: 2026-11-21
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

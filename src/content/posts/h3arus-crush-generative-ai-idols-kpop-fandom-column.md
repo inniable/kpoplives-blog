@@ -9,7 +9,7 @@ descriptionJp: "KAIVERSEが11月23日に発表した5人組AIボーイズグル�
 descriptionEs: "Tras el debut del grupo masculino de IA H3ARUS ('CRUSH') el 23 de noviembre, analizamos la diferencia entre idols virtuales con intérpretes humanos y proyectos puramente generativos."
 category: "column"
 pubDate: 2026-11-24
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

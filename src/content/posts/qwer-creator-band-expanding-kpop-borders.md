@@ -9,7 +9,7 @@ descriptionJp: "Jロックの疾走感とK-POPのメロディを融合させたQ
 descriptionEs: "Fusionando energía J-rock con melodías K-Pop, QWER conquista las listas de Melon y las grandes galas de 2026, redefiniendo qué puede ser el K-Pop."
 category: "culture"
 pubDate: 2026-11-21
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

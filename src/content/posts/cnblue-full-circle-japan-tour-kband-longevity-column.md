@@ -9,7 +9,7 @@ descriptionJp: "東京・愛知・大阪を巡った『CNBLUE AUTUMN TOUR 2026 -
 descriptionEs: "Tras cerrar con éxito su gira otoñal 'FULL CIRCLE' por Tokio, Aichi y Osaka, la banda veterana CNBLUE marca el estándar de longevidad en vivo para las nuevas bandas coreanas."
 category: "column"
 pubDate: 2026-11-26
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "11月9日発売の1stミニアルバム『Lovesick』と「Favor
 descriptionEs: "Con su primer miniálbum en solitario 'Lovesick' y créditos de composición en 'Favorite Reason', Chaeryeong revela una nueva identidad artística."
 category: "column"
 pubDate: 2026-11-21
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "CJ ENM（Mnet）とバンダイナムコエンターテインメ
 descriptionEs: "Mnet y Bandai Namco abrieron el 27 de noviembre audiciones globales para un survival show de boy group virtual rumbo a 2028, reflejando la apuesta por la propiedad intelectual digital."
 category: "column"
 pubDate: 2026-11-28
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "11月下旬に聖水洞で開幕した『K-Brand GLOW WEEK』は
 descriptionEs: "Celebrada en Seongsu-dong a finales de noviembre de 2026, K-Brand GLOW WEEK conecta directamente a pymes coreanas de K-Beauty y moda con gigantes globales como Walmart Canadá."
 category: "column"
 pubDate: 2026-11-25
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

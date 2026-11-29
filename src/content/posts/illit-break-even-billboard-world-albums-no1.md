@@ -9,7 +9,7 @@ descriptionJp: "タイトル曲「You're Under Arrest」を掲げたILLITの5th�
 descriptionEs: "Impulsado por 'You're Under Arrest', el quinto miniálbum de ILLIT llega al n.º 1 de Billboard World Albums y reafirma su racha global."
 category: "column"
 pubDate: 2026-11-21
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

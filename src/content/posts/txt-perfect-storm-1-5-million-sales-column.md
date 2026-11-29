@@ -9,7 +9,7 @@ descriptionJp: "世界iTunesチャート首位と発売48時間での150万枚�
 descriptionEs: "Liderando iTunes en todo el mundo y superando 1,5 millones de copias en 48 horas, 'PERFECT STORM' de TXT demuestra la vigencia del formato físico."
 category: "column"
 pubDate: 2026-11-21
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "北米ツアーで盤石な基盤を築くP1Harmonyと独創的�
 descriptionEs: "De las giras norteamericanas de P1Harmony a la narrativa conceptual de Billlie y nuevos rookies como ALPHA DRIVE ONE: así crecen las agencias fuera de las Big 4."
 category: "column"
 pubDate: 2026-11-22
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

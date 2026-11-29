@@ -9,7 +9,7 @@ descriptionJp: "韓国音楽レーベル産業協会（KMLIA）の『Kindy Loung
 descriptionEs: "A través de los showcases de Kindy Lounge y foros de derechos internacionales en noviembre de 2026, sellos como Mound Media y Your Summer llevan el K-indie al mundo."
 category: "column"
 pubDate: 2026-11-22
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "年3回の戦略的カムバック、ビルボード200首位、
 descriptionEs: "Tres comebacks estratégicos, un número 1 en el Billboard 200 y el Gran Premio de los MAMA consolidan el dominio global de ENHYPEN en 2026."
 category: "column"
 pubDate: 2026-11-21
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "K-POPアイドルが牽引するKビューティー・ファッ�
 descriptionEs: "Ante el auge de falsificaciones que amenaza a las marcas impulsadas por el K-Pop, la oficina de propiedad intelectual de Corea (KIPO) convierte los pop-ups de Seongsu-dong en trinchera contra la piratería."
 category: "culture"
 pubDate: 2026-11-24
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

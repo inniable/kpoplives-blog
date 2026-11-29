@@ -9,7 +9,7 @@ descriptionJp: "ムシンサが聖水洞・ソウルの森エリアに過去最�
 descriptionEs: "Musinsa inauguró su tienda insignia más grande en el límite de Seongsu-dong y Seoul Forest, equipada con personalización, zonas pop-up y servicios para turistas internacionales."
 category: "culture"
 pubDate: 2026-11-28
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "Netflixアニメ『KPop Demon Hunters』のヒット曲「Golden
 descriptionEs: "Con 75 semanas consecutivas en el UK Official Singles Chart y el puesto 44 en el Billboard 200, 'Golden' demuestra el poder duradero de la propiedad intelectual animada del K-Pop."
 category: "culture"
 pubDate: 2026-11-28
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

@@ -9,7 +9,7 @@ descriptionJp: "THE MUZEエンターテインメントから出発し、プル�
 descriptionEs: "Un ensayo extenso sobre la trayectoria 2024–2026 de RESCENE bajo The Muze Entertainment: de su concepto olfativo basado en el efecto Proust al fenómeno 'LOVE ATTACK', los MAMA 2026 y 'PULSE'."
 category: "column"
 pubDate: 2026-11-29
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "8 min read"
 readTimeKo: "8분 소요"

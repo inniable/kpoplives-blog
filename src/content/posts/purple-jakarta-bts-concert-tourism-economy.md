@@ -9,7 +9,7 @@ descriptionJp: "12月26〜29日のBTS『Arirang World Tour』ジャカルタ公�
 descriptionEs: "Antes de los conciertos del 'Arirang World Tour' de BTS (26–29 de diciembre), Indonesia iluminará ocho monumentos de Yakarta en púrpura y lanzará guías turísticas para ARMY."
 category: "culture"
 pubDate: 2026-11-23
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

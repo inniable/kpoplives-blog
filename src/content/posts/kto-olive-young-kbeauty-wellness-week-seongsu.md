@@ -9,7 +9,7 @@ descriptionJp: "11月23〜27日にオリーブヤングN聖水で開催された
 descriptionEs: "Del 23 al 27 de noviembre en Olive Young N Seongsu, KTO y Olive Young combinan asesoría dermatológica, artesanía tradicional y rutas de bienestar para visitantes internacionales."
 category: "culture"
 pubDate: 2026-11-26
-author: "Hana Park"
+author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
 readTimeKo: "4분 소요"

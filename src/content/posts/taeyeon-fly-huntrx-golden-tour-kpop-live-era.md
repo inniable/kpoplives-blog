@@ -9,7 +9,7 @@ descriptionJp: "ベテランボーカリスト・テヨンのソロツアー『F
 descriptionEs: "Entre la gira solista 'F.L.Y.' de Taeyeon y la gira mundial 'GOLDEN' 2027 de HUNTR/X en arenas del Reino Unido, el K-Pop en vivo amplía sus fronteras."
 category: "column"
 pubDate: 2026-11-21
-author: "Minjun Choi"
+author: "TOM.PAGE"
 authorRole: "K-Pop Industry & Chart Analyst"
 readTime: "5 min read"
 readTimeKo: "5분 소요"

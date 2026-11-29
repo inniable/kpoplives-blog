@@ -9,7 +9,7 @@ descriptionJp: "2,000組以上が応募したEBS『スペース共感』ハロ�
 descriptionEs: "Desde los más de 2.000 aspirantes de EBS Hello Rookie hasta bandas autoproducidas como AIWEO y Catch The Young, las guitarras en vivo renuevan la música coreana."
 category: "column"
 pubDate: 2026-11-23
-author: "Claire Yoon"
+author: "JANE.LEE"
 authorRole: "Pop Culture & Sound Columnist"
 readTime: "5 min read"
 readTimeKo: "5분 소요"
