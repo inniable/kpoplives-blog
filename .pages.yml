@@ -1,0 +1,64 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: posts
+    label: KPOP LIVES Articles (기사 & 칼럼)
+    type: collection
+    path: src/content/posts
+    view:
+      fields: [titleKo, category, pubDate]
+      primary: titleKo
+      sort: [pubDate]
+      default:
+        sort: pubDate
+        order: desc
+    fields:
+      - name: title
+        label: English Title (영문 제목)
+        type: string
+        required: true
+      - name: titleKo
+        label: Korean Title (한국어 제목)
+        type: string
+      - name: titleJp
+        label: Japanese Title (일본어 제목)
+        type: string
+      - name: titleEs
+        label: Spanish Title (스페인어 제목)
+        type: string
+      - name: category
+        label: Category (카테고리)
+        type: select
+        options:
+          values: [news, column, culture]
+        required: true
+      - name: pubDate
+        label: Publish Date (발행일)
+        type: date
+        required: true
+      - name: description
+        label: English Description
+        type: string
+      - name: descriptionKo
+        label: Korean Description (한국어 요약 설명)
+        type: string
+      - name: coverImage
+        label: Cover Image (커버 사진 경로)
+        type: image
+      - name: coverCredit
+        label: Cover Photo Credit (사진 출처)
+        type: string
+      - name: youtubeId
+        label: YouTube Video ID (11자리 ID)
+        type: string
+      - name: youtubeTitle
+        label: YouTube Title (영상 제목)
+        type: string
+      - name: featured
+        label: Featured on Home (메인 상단 노출)
+        type: boolean
+      - name: body
+        label: Article Body (본문 — EN / <!-- ko --> / <!-- jp --> / <!-- es -->)
+        type: rich-text
