@@ -6,6 +6,7 @@ const SITE_URL = process.env.SITE_URL || 'https://kpoplives.net';
 
 export default defineConfig({
   site: SITE_URL,
+  trailingSlash: 'always',
   integrations: [
     sitemap({
       i18n: {

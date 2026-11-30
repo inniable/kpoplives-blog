@@ -14,6 +14,7 @@ import {
   formatDate,
   getPostLocalized,
   localizePath,
+  ensureTrailingSlash,
 } from '../../../utils/i18n';
 
 export async function getStaticPaths() {
@@ -44,8 +45,8 @@ const relatedPosts = (await getCollection('posts'))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);
 
-const site = Astro.site ?? new URL('https://kpoplives-blog.jane2036.workers.dev');
-const articleUrl = new URL(Astro.url.pathname, site).toString();
+const site = Astro.site ?? new URL('https://kpoplives.net');
+const articleUrl = new URL(ensureTrailingSlash(Astro.url.pathname), site).toString();
 const imageUrl = new URL(data.coverImage, site).toString();
 
 // Rich JSON-LD Structured Data for Google SEO + AI Search (GEO)

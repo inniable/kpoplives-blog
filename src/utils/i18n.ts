@@ -36,8 +36,21 @@ export function getLangPrefix(lang: Lang): string {
   return lang === 'en' ? '' : `/${lang}`;
 }
 
-export function localizePath(lang: Lang, routePath: string): string {
+export function ensureTrailingSlash(routePath: string): string {
   const clean = routePath.startsWith('/') ? routePath : `/${routePath}`;
+  if (clean === '/') return '/';
+  const match = clean.match(/^([^?#]*)(.*)$/);
+  const pathname = match ? match[1] : clean;
+  const suffix = match ? match[2] : '';
+  const lastSegment = pathname.split('/').pop() ?? '';
+  if (lastSegment.includes('.')) {
+    return `${pathname}${suffix}`;
+  }
+  return `${pathname.endsWith('/') ? pathname : `${pathname}/`}${suffix}`;
+}
+
+export function localizePath(lang: Lang, routePath: string): string {
+  const clean = ensureTrailingSlash(routePath);
   if (lang === 'en') return clean;
   if (clean === '/') return `/${lang}/`;
   return `/${lang}${clean}`;

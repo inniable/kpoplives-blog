@@ -9,6 +9,7 @@ import {
   UI,
   getAlternateUrls,
   localizePath,
+  ensureTrailingSlash,
 } from '../utils/i18n';
 
 interface Props {
@@ -60,9 +61,9 @@ function buildSerpTitle(rawTitle: string, currentLang: Lang): string {
 
 const fullTitle = buildSerpTitle(title, lang);
 
-const canonicalUrl = new URL(Astro.url.pathname, site).toString();
+const canonicalUrl = new URL(ensureTrailingSlash(Astro.url.pathname), site).toString();
 const ogImageUrl = new URL(image, site).toString();
-const alternates = getAlternateUrls(Astro.url.pathname, site);
+const alternates = getAlternateUrls(ensureTrailingSlash(Astro.url.pathname), site);
 const xDefaultHref = alternates.find((a) => a.lang === 'en')?.href ?? canonicalUrl;
 
 const defaultWebsiteLd = {
