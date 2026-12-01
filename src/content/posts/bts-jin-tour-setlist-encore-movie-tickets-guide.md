@@ -17,8 +17,8 @@ readTimeJp: "読了目安 9分"
 readTimeEs: "9 min de lectura"
 tags: ["BTS Jin", "RUNSEOKJIN_EP.TOUR", "Jin Setlist", "Jin Tour Movie", "BTS 2027", "ARIRANG", "Japan Tickets"]
 coverImage: "/images/cover-bts-jin-tour-setlist-movie-guide.webp"
-coverAlt: "BTS member Jin performing live on stage during a concert tour"
-coverCredit: "Photo by JinTime / Wikimedia Commons (CC BY 4.0)"
+coverAlt: "BTS member Jin attending the Maison Fred event in March 2025 wearing a champagne suit and emerald necklace"
+coverCredit: "Photo by TV 10 / Wikimedia Commons (CC BY 3.0)"
 youtubeId: "uoHol5Dr_go"
 youtubeTitle: "진 (Jin) 'Running Wild' Official MV — HYBE LABELS"
 featured: true
