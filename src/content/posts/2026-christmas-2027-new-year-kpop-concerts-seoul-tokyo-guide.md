@@ -17,8 +17,8 @@ readTimeJp: "読了目安 9分"
 readTimeEs: "9 min de lectura"
 tags: ["2026 Christmas K-Pop", "2027 New Year Concert", "DAY6", "Stray Kids", "TXT", "NEXZ", "THE BOYZ", "ONF", "Seoul Concert Guide"]
 coverImage: "/images/cover-2026-christmas-2027-newyear-kpop-concerts.webp"
-coverAlt: "Interior view of Gocheok Sky Dome in Seoul, host venue of Stray Kids' January 2027 New Year special concert"
-coverCredit: "Photo by Bigsmile20 / Wikimedia Commons (CC BY 3.0)"
+coverAlt: "Indoor K-Pop dome concert arena illuminated by holiday gold, ruby red, and winter ice-blue fan lightsticks and festive stage spotlights"
+coverCredit: "Original Editorial Artwork by KPOP LIVES"
 youtubeId: "Hx9KyUXLrWE"
 youtubeTitle: "[LIVE] Welcome to the Show~LOVE PARADE｜2024 DAY6 CONCERT ＜Welcome to the Show＞ — DAY6 Official"
 featured: true
