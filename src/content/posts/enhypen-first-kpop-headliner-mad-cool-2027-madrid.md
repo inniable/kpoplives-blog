@@ -9,6 +9,7 @@ descriptionJp: "ENHYPENが2027年7月9日、スペイン・マドリードの大
 descriptionEs: "BELIFT LAB confirmó que ENHYPEN encabezará el Mad Cool 2027 en Madrid el 9 de julio junto a The Strokes, Tame Impala y RAYE, marcando un hito histórico para el K-Pop en Europa."
 category: "news"
 pubDate: 2026-11-28
+updatedDate: 2026-12-04
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
@@ -70,22 +71,78 @@ sources:
 
 European festival history has a new K-Pop milestone. **BELIFT LAB** officially announced that **ENHYPEN** will headline Madrid's massive ***Mad Cool 2027*** music festival on **July 9, 2027**—making them the **first-ever K-Pop group** to earn top billing at Spain's premier international festival.
 
-### Sharing Top Billing With Rock and Pop Royalty
+## Mad Cool 2027 Snapshot & Confirmed Context
 
-Known globally for curating elite indie-rock, electronic, and pop headliners, *Mad Cool* placed ENHYPEN right alongside **The Strokes**, **Tame Impala**, and **RAYE**. Arriving just days after ENHYPEN claimed *Fans' Choice of the Year* at the 2026 MAMA Awards in Osaka, the Madrid headliner slot proves that 4th-generation K-Pop has crossed from niche European arena shows straight into the heart of Europe's summer festival elite.
+| Item | Details |
+| :--- | :--- |
+| **Headliner** | ENHYPEN (First-ever K-Pop headliner) |
+| **Date** | July 9, 2027 |
+| **City** | Madrid, Spain |
+| **Co-Headlining Tier** | Alongside The Strokes, Tame Impala, and RAYE |
+
+## Sharing Top Billing With Rock and Pop Royalty
+
+Known globally for curating elite indie-rock, electronic, and pop headliners, *Mad Cool* placed ENHYPEN right alongside **The Strokes**, **Tame Impala**, and **RAYE**. For years, K-Pop's European footprint leaned heavily on standalone arena dates in London, Paris, and Berlin rather than legacy rock-oriented summer festivals. Securing a main-stage headliner slot in Madrid puts ENHYPEN directly in front of tens of thousands of general European festivalgoers alongside ENGENE traveling from across the continent and Latin America.
+
+## Building Momentum From 2026 MAMA to 2027 Global Stages
+
+The Madrid announcement arrived just days after ENHYPEN claimed *Fans' Choice of the Year* at the [2026 MAMA Awards in Osaka](/posts/2026-mama-awards-complete-winners-list-guide/) and aligns with a packed 2027 live calendar that also includes their [2027 Japan dome stops for the *BLOOD SAGA* tour](/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/). Together, those bookings show 4th-generation K-Pop moving from niche touring circuits straight into the core of global festival headlining.
 
 <!-- ko -->
 
 유럽 페스티벌 역사에 새로운 K-POP 이정표가 세워졌습니다. **빌리프랩(하이브)**은 **ENHYPEN**이 **2027년 7월 9일** 스페인 마드리드에서 열리는 유럽 초대형 음악 축제 ***Mad Cool 2027***의 **K-POP 사상 최초 헤드라이너**로 확정되었다고 공식 발표했습니다.
 
-### 세계적 록·팝 스타들과 나란히 선 마드리드 최상단
+## Mad Cool 2027 핵심 요약
 
-유럽 정통 록·인디·팝의 성지로 꼽히는 `Mad Cool` 무대에서 ENHYPEN은 **The Strokes, Tame Impala, RAYE** 등과 함께 최상단 라인업을 장식합니다. 2026 MAMA `Fans' Choice` 대상 수상 직후 전해진 이번 소식은, K-POP이 미국 코첼라를 넘어 유럽 여름 페스티벌의 메인 헤드라이너 시대까지 본격적으로 열었음을 증명합니다.
+| 항목 | 내용 |
+| :--- | :--- |
+| **헤드라이너** | ENHYPEN (K-POP 그룹 사상 최초) |
+| **공연 날짜** | 2027년 7월 9일 |
+| **개최 도시** | 스페인 마드리드 |
+| **주요 라인업** | The Strokes, Tame Impala, RAYE 등과 최상단 배치 |
+
+## 세계적 록·팝 스타들과 나란히 선 마드리드 최상단
+
+유럽 정통 록·인디·일렉트로닉 음악의 성지로 꼽히는 `Mad Cool` 무대에서 ENHYPEN은 **The Strokes, Tame Impala, RAYE** 등과 함께 최상단 라인업을 장식합니다. 그동안 유럽 K-POP 공연이 런던·파리·베를린 단독 아레나 투어 중심이었다면, 마드리드 간판 페스티벌의 헤드라이너 발탁은 스페인어권과 유럽 일반 대중 음악 팬층까지 직접 흡수하는 전환점으로 평가됩니다.
+
+## 2026 MAMA 대상부터 2027 일본 돔·유럽 페스티벌까지
+
+[2026 MAMA 어워즈](/ko/posts/2026-mama-awards-complete-winners-list-guide/) `Fans' Choice` 대상 수상 직후 전해진 이번 소식은, [2027년 초 일본 4대 돔 투어('BLOOD SAGA')](/ko/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/)와 맞물려 ENHYPEN의 2027년 글로벌 라이브 위상이 스타디움·헤드라이너 급으로 올라섰음을 보여줍니다.
 
 <!-- jp -->
 
-欧州フェス史に新たなK-POPの快挙が刻まれます。**ENHYPEN**が**2027年7月9日**、スペイン・マドリードの大型音楽フェス***『Mad Cool 2027』***で**K-POP史上初のヘッドライナー**を務めることが決定しました。The Strokes、Tame Impala、RAYEら世界的スターと肩を並べ、欧州メインストリームでの圧倒的地位を証明しています。
+欧州フェス史に新たなK-POPの快挙が刻まれます。**BELIFT LAB**は**ENHYPEN**が**2027年7月9日**、スペイン・マドリードの大型音楽フェス***『Mad Cool 2027』***で**K-POP史上初のヘッドライナー**を務めると公式発表しました。
+
+## 『Mad Cool 2027』開催概要
+
+| 項目 | 詳細 |
+| :--- | :--- |
+| **ヘッドライナー** | ENHYPEN（K-POPグループ史上初） |
+| **出演日** | 2027年7月9日 |
+| **開催地** | スペイン・マドリード |
+| **同列ヘッドライナー層** | The Strokes、Tame Impala、RAYE ほか |
+
+## ロック・ポップの巨星と並ぶ欧州メインストリーム評価
+
+欧州のロック・インディーズ・ポップを牽引する名門フェス『Mad Cool』において、ENHYPENは**The Strokes、Tame Impala、RAYE**ら世界的アーティストと肩を並べてトップ枠に名を連ねました。単独アリーナ公演が中心だった従来の欧州展開から一歩踏み出し、一般の欧州フェス観客へ直接パフォーマンスを届ける絶好の舞台となります。
+
+## 2026 MAMA大賞から2027年日本ドーム＆欧州フェスへ
+
+[2026 MAMA Awards](/jp/posts/2026-mama-awards-complete-winners-list-guide/)での『Fans' Choice of the Year』受賞、そして[2026年末〜2027年2月の日本ドームツアー『BLOOD SAGA』](/jp/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/)に続く今回のマドリード・ヘッドライナー就任は、ENHYPENが世界のスタジアム＆フェスティバル級ライブアクトへ飛躍したことを証明しています。
 
 <!-- es -->
 
-**ENHYPEN** hace historia en Europa: **BELIFT LAB** confirmó que el septeto encabezará el ***Mad Cool Festival 2027*** en **Madrid** el **9 de julio de 2027**, convirtiéndose en el **primer grupo K-Pop** en liderar el emblemático festival español junto a The Strokes, Tame Impala y RAYE.
+**ENHYPEN** hace historia en Europa: **BELIFT LAB** confirmó oficialmente que el septeto encabezará el ***Mad Cool Festival 2027*** en **Madrid** el **9 de julio de 2027**, convirtiéndose en el **primer grupo K-Pop** en liderar el emblemático festival español.
+
+## Datos clave de ENHYPEN en Mad Cool 2027
+
+| Dato | Detalle confirmado |
+| :--- | :--- |
+| **Artista** | ENHYPEN (primer headliner K-Pop del festival) |
+| **Fecha** | 9 de julio de 2027 |
+| **Ciudad** | Madrid, España |
+| **Cartel principal** | Junto a The Strokes, Tame Impala y RAYE |
+
+## De las arenas europeas al liderazgo de festivales en España
+
+Reconocido por reunir a figuras de primer nivel del rock, el indie y la electrónica, *Mad Cool* sitúa a ENHYPEN en lo más alto del cartel junto a **The Strokes**, **Tame Impala** y **RAYE**. Para el público hispanohablante y europeo, esta fecha representa una oportunidad única de ver al grupo en un formato masivo al aire libre tras su triunfo en los [MAMA Awards 2026](/es/posts/2026-mama-awards-complete-winners-list-guide/) y en paralelo a su [gira de domos en Japón 2027](/es/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/).

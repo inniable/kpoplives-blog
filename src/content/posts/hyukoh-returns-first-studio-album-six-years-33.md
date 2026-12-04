@@ -3,12 +3,13 @@ title: "HYUKOH Returns With First Full-Length Studio Album in Six Years, '33,' R
 titleKo: "혁오(HYUKOH), 6년 만의 정규 앨범 '33'으로 전격 귀환 — 한국 인디 록 아이콘의 컴백"
 titleJp: "HYUKOH（ヒョゴ）、6年ぶりのフルアルバム『33』で電撃カムバック——韓国インディーズロックの象徴が帰還"
 titleEs: "HYUKOH regresa tras seis años con su nuevo álbum de estudio '33', revitalizando el legado del rock indie coreano"
-description: "Acclaimed Korean indie rock band HYUKOH officially returned around November 26, 2026, with '33,' their first full-length studio album in six years."
+description: "Acclaimed Korean indie rock band HYUKOH officially returned on November 26, 2026, with '33,' their first full-length studio album in six years."
 descriptionKo: "대한민국을 대표하는 글로벌 인디 밴드 혁오(HYUKOH)가 2026년 11월 26일 무려 6년 만의 정규 스튜디오 앨범 '33'을 발표하며 공식 귀환했습니다."
 descriptionJp: "韓国インディーズシーンを代表するバンドHYUKOHが、2026年11月26日に6年ぶりとなるフルアルバム『33』をリリースし本格始動しました。"
 descriptionEs: "La aclamada banda surcoreana HYUKOH volvió el 26 de noviembre de 2026 con '33', su primer álbum de estudio completo en seis años."
 category: "news"
 pubDate: 2026-11-27
+updatedDate: 2026-12-04
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
@@ -68,28 +69,75 @@ sources:
     url: "https://www.youtube.com/watch?v=pC6tPEaAiYU"
 ---
 
-After a six-year wait, one of South Korea's most influential indie rock bands is officially back. **HYUKOH** returned around **November 26, 2026**, with ***33***—their first full-length studio album in six years—sending ripples across both Seoul's alternative scene and international music communities.
+After a six-year wait, one of South Korea's most influential indie rock bands is officially back. **HYUKOH** returned on **November 26, 2026**, with ***33***—their first full-length studio album in six years—sending ripples across both Seoul's alternative scene and international music communities.
 
-### A Landmark Return in the Year of the K-Band
+## Album Overview & Key Context
 
-Before the current 2026 surge of Korean rock bands and *Hello Rookie* finalists, HYUKOH was the quartet that proved Hongdae indie music could command Coachella stages, European club tours, and Korean mainstream charts simultaneously. Frontman Oh Hyuk's unmistakable gravel-toned vocals and the band's minimalist, genre-bending guitar arrangements shaped an entire generation of Korean alternative artists.
+| Item | Details |
+| :--- | :--- |
+| **Artist** | HYUKOH (Frontman Oh Hyuk & Quartet) |
+| **Release** | *33* (First full-length studio album in 6 years) |
+| **Release Date** | November 26, 2026 |
+| **Signature Catalog** | *"Wi Ing Wi Ing,"* *"TOMBOY,"* *"Comes And Goes"* |
 
-Landing right in the middle of late-2026's idol-heavy award season, *33* reminds global listeners that South Korea's music export powerhouse runs far deeper than pop choreography—stretching all the way into bold, unhurried indie authorship.
+## A Landmark Return in the Year of the K-Band
+
+Before the current 2026 surge of Korean rock bands and [EBS *Hello Rookie 2026* finalists](/posts/ebs-hello-rookie-2026-korean-indie-band-renaissance/), HYUKOH was the quartet that proved Hongdae indie music could command Coachella stages, European club tours, and Korean mainstream charts simultaneously. Frontman Oh Hyuk's unmistakable gravel-toned vocals and the band's minimalist, genre-bending guitar arrangements shaped an entire generation of Korean alternative artists.
+
+## Why *33* Matters Beyond Idol Charts
+
+Landing right in the middle of late-2026's idol-heavy award season, *33* reminds global listeners that South Korea's music export powerhouse runs far deeper than pop choreography—stretching all the way into bold, unhurried indie authorship supported by a growing [global K-Indie rights ecosystem](/posts/kmlia-kindy-lounge-korean-indie-labels-global-rights/).
 
 <!-- ko -->
 
 무려 6년의 기다림 끝에 대한민국 인디 록의 상징 **혁오(HYUKOH)**가 돌아왔습니다. 혁오는 **2026년 11월 26일** 6년 만의 새 정규 스튜디오 앨범 ***33***을 발표하며 국내외 음악 팬들의 뜨거운 환호를 이끌어냈습니다.
 
-### 'K-밴드 르네상스' 한복판에 귀환한 원조 아이콘
+## 정규 앨범 '33' 기본 정보
 
-2026년 수많은 신예 인디 밴드들이 주목받기 훨씬 전부터, 혁오는 홍대 인디 씬의 음악으로 코첼라 무대와 유럽 투어, 그리고 국내 음원 차트 정상을 동시에 휩쓴 개척자였습니다. 오혁의 독보적인 음색과 군더더기 없는 밴드 편곡은 세대를 넘어 글로벌 얼터너티브 리스너들의 지지를 받아왔습니다.
+| 항목 | 내용 |
+| :--- | :--- |
+| **아티스트** | 혁오 (HYUKOH) |
+| **앨범명** | *33* (6년 만의 정규 스튜디오 앨범) |
+| **발매일** | 2026년 11월 26일 |
+| **대표작** | *위잉위잉*, *TOMBOY*, *와리가리* |
 
-연말 아이돌 시상식 열기가 정점에 달한 시점에 발표된 정규 앨범 `'33'`은, 한국 음악 생태계의 진짜 저력이 팝 차트 너머 깊이 있는 인디 창작에까지 닿아 있음을 다시 한 번 각인시키고 있습니다.
+## 'K-밴드 르네상스' 한복판에 귀환한 원조 아이콘
+
+[2026 EBS 헬로루키](/ko/posts/ebs-hello-rookie-2026-korean-indie-band-renaissance/) 등 수많은 신예 인디 밴드들이 주목받기 훨씬 전부터, 혁오는 홍대 인디 씬의 음악으로 코첼라 무대와 유럽 투어, 그리고 국내 음원 차트 정상을 동시에 휩쓴 개척자였습니다. 오혁의 독보적인 음색과 군더더기 없는 밴드 편곡은 세대를 넘어 글로벌 얼터너티브 리스너들의 지지를 받아왔습니다.
+
+## 아이돌 시상식 시즌 속에서 증명된 인디 저력
+
+연말 아이돌 시상식 열기가 정점에 달한 시점에 발표된 정규 앨범 `'33'`은, 한국 음악 생태계의 진짜 저력이 팝 차트 너머 [글로벌 인디 레이블 권리·유통 생태계](/ko/posts/kmlia-kindy-lounge-korean-indie-labels-global-rights/)와 깊이 있는 창작에까지 닿아 있음을 다시 한 번 각인시키고 있습니다.
 
 <!-- jp -->
 
-6年の歳月を経て、韓国インディーズロックの象徴**HYUKOH（ヒョゴ）**がついに帰ってきました。**2026年11月26日**にフルアルバム***『33』***をリリースし、国内外のオルタナティブロック・ファンから熱狂的な歓迎を受けています。2026年のKバンドブームに圧倒的な芸術的厚みをもたらす待望のカムバックです。
+6年の歳月を経て、韓国インディーズロックの象徴**HYUKOH（ヒョゴ）**がついに帰ってきました。**2026年11月26日**にフルアルバム***『33』***をリリースし、国内外のオルタナティブロック・ファンから熱狂的な歓迎を受けています。
+
+## フルアルバム『33』リリース概要
+
+| 項目 | 内容 |
+| :--- | :--- |
+| **アーティスト** | HYUKOH（ヒョゴ） |
+| **アルバム名** | 『33』（6年ぶりのフルスタジオアルバム） |
+| **リリース日** | 2026年11月26日 |
+| **代表曲** | 「Wi Ing Wi Ing」「TOMBOY」ほか |
+
+## 韓国バンドルネサンスを牽引する原点の帰還
+
+2026年は[Hello Rookie 2026](/jp/posts/ebs-hello-rookie-2026-korean-indie-band-renaissance/)をはじめとする韓国バンド勢の躍進が際立っていますが、弘大インディーズからCoachellaや欧州ツアー、韓国チャート1位までを最初に切り拓いたのがHYUKOHでした。オ・ヒョクの唯一無二の歌声と研ぎ澄まされたバンドアンサンブルが、年末のK-POP授賞式シーズンに圧倒的な芸術的厚みをもたらしています。
 
 <!-- es -->
 
-Tras seis años de espera, **HYUKOH** regresó oficialmente el **26 de noviembre de 2026** con ***33***, su primer álbum de estudio completo en más de media década. El retorno de los pioneros del indie rock de Hongdae añade prestigio internacional al gran momento que viven las bandas surcoreanas en 2026.
+Tras seis años de espera, **HYUKOH** regresó oficialmente el **26 de noviembre de 2026** con ***33***, su primer álbum de estudio completo en más de media década.
+
+## Detalles del lanzamiento de '33'
+
+| Dato | Información |
+| :--- | :--- |
+| **Banda** | HYUKOH |
+| **Álbum** | *33* (primer álbum de estudio en 6 años) |
+| **Fecha** | 26 de noviembre de 2026 |
+
+## El regreso del referente indie en pleno auge de las bandas coreanas
+
+Antes de la nueva ola de bandas de 2026, HYUKOH demostró que el rock alternativo de Hongdae podía conquistar Coachella, girar por Europa y liderar listas coreanas. En plena temporada de premios K-Pop, *33* confirma la madurez creativa y diversidad de la escena musical de Corea del Sur, conectando directamente con el impulso actual de [las bandas y sellos independientes coreanos](/es/posts/ebs-hello-rookie-2026-korean-indie-band-renaissance/).
