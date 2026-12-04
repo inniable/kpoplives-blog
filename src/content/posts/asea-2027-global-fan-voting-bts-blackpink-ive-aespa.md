@@ -9,6 +9,7 @@ descriptionJp: "11月26日、Idol ChampやMubeatで『ASEA 2027』のグロー�
 descriptionEs: "El 26 de noviembre comenzó la votación internacional de ASEA 2027 en Idol Champ y Mubeat, enfrentando a los fandoms globales de BTS, BLACKPINK, SEVENTEEN, IVE, aespa y Stray Kids."
 category: "news"
 pubDate: 2026-11-27
+updatedDate: 2026-12-04
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
@@ -68,30 +69,72 @@ sources:
     url: "https://www.youtube.com/watch?v=6ZUIwj3FgUY"
 ---
 
-Barely five days after the curtains fell on the 2026 MAMA Awards in Osaka, K-Pop's global fandom apps are already lighting up again. On **November 26, 2026**, official global voting kicked off for the ***Asia Star Entertainer Awards (ASEA) 2027*** across major mobile platforms including **Idol Champ** and **Mubeat**.
+Barely five days after the curtains fell on the [2026 MAMA Awards in Osaka](/posts/2026-mama-awards-complete-winners-list-guide/), K-Pop's global fandom apps are already lighting up again. On **November 26, 2026**, official global voting kicked off for the ***Asia Star Entertainer Awards (ASEA) 2027*** across major mobile platforms including **Idol Champ** and **Mubeat**.
 
-### A Blockbuster Generation-Spanning Slate
+## ASEA 2027 Voting Launch Overview
+
+| Detail | Information |
+| :--- | :--- |
+| **Voting Launch Date** | November 26, 2026 |
+| **Official Platforms** | Idol Champ, Mubeat |
+| **Featured Nominees** | BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids, LE SSERAFIM |
+| **Categories** | Group & Solo divisions |
+
+## A Blockbuster Generation-Spanning Slate
 
 Early nominations read like a roll call of K-Pop's biggest global forces across both group and solo categories: **BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids, and LE SSERAFIM** all drew massive first-day mobilization from international fanbases spanning Asia, North America, Europe, and Latin America.
 
-### K-Pop's 365-Day Participation Economy
+## K-Pop's 365-Day Participation Economy
 
-Unlike Western award circuits that peak only for a few winter weeks, K-Pop's interconnected voting platforms turn award-show season into a continuous year-round engagement loop—keeping global communities active across time zones from November right into spring 2027.
+Unlike Western award circuits that peak only for a few winter weeks, K-Pop's interconnected voting platforms turn award-show season into a continuous year-round engagement loop—keeping global communities active across time zones from November right into spring 2027. Fans looking for step-by-step instructions can follow our [ASEA 2027 Idol Champ & Mubeat voting guide](/posts/asea-2027-how-to-vote-idol-champ-mubeat-guide/).
 
 <!-- ko -->
 
-오사카 2026 MAMA Awards의 여운이 채 가시기도 전, 글로벌 K-POP 팬덤 투표 앱이 다시 뜨겁게 달아올랐습니다. **2026년 11월 26일** `아이돌챔프(Idol Champ)`와 `뮤빗(Mubeat)` 등에서 ***ASEA 2027(아시아 스타 엔터테이너 어워즈)*** 공식 글로벌 팬 투표가 개막했습니다.
+오사카 [2026 MAMA Awards](/ko/posts/2026-mama-awards-complete-winners-list-guide/)의 여운이 채 가시기도 전, 글로벌 K-POP 팬덤 투표 앱이 다시 뜨겁게 달아올랐습니다. **2026년 11월 26일** `아이돌챔프(Idol Champ)`와 `뮤빗(Mubeat)` 등에서 ***ASEA 2027(아시아 스타 엔터테이너 어워즈)*** 공식 글로벌 팬 투표가 개막했습니다.
 
-### 3세대부터 4세대까지 총출동한 초호화 후보진
+## ASEA 2027 투표 개막 핵심 정보
+
+| 항목 | 내용 |
+| :--- | :--- |
+| **투표 시작일** | 2026년 11월 26일 |
+| **공식 투표 앱** | 아이돌챔프(Idol Champ), 뮤빗(Mubeat) |
+| **주요 후보** | BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids, LE SSERAFIM |
+| **시상 부문** | 그룹 및 솔로 부문 전반 |
+
+## 3세대부터 4세대까지 총출동한 초호화 후보진
 
 그룹과 솔로 부문 전반에 **BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids, LE SSERAFIM** 등 전 세계를 호령하는 K-POP 대표 주자들이 대거 이름을 올리며 투표 첫날부터 아시아·북미·유럽·중남미 팬덤의 화력이 집중되고 있습니다.
 
-연말 시상식 직후 곧바로 내년 상반기 글로벌 시상식 투표로 바통을 넘기는 흐름은, 1년 365일 멈추지 않고 팬덤과 소통하는 K-POP 특유의 참여형 생태계를 선명하게 보여줍니다.
+## 365일 멈추지 않는 글로벌 팬덤 참여 경제
+
+연말 시상식 직후 곧바로 내년 상반기 글로벌 시상식 투표로 바통을 넘기는 흐름은, 1년 365일 팬덤과 소통하는 K-POP 특유의 참여형 생태계를 선명하게 보여줍니다. 구체적인 투표권 적립 및 참여 방법은 [ASEA 2027 아이돌챔프·뮤빗 투표 가이드](/ko/posts/asea-2027-how-to-vote-idol-champ-mubeat-guide/)에서 확인하실 수 있습니다.
 
 <!-- jp -->
 
-2026 MAMAの熱気冷めやらぬ中、**11月26日**にIdol ChampやMubeatで***『ASEA 2027』***のグローバルファン投票がスタートしました。**BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIM**ら豪華アーティストがグループ・ソロ部門に名を連ね、世界中のファンダムによる熱い応援合戦が幕を開けています。
+[2026 MAMA](/jp/posts/2026-mama-awards-complete-winners-list-guide/)の熱気冷めやらぬ中、**11月26日**にIdol ChampやMubeatで***『ASEA 2027』***のグローバルファン投票がスタートしました。
+
+## 『ASEA 2027』投票概要
+
+| 項目 | 詳細 |
+| :--- | :--- |
+| **投票開始日** | 2026年11月26日 |
+| **公式プラットフォーム** | Idol Champ、Mubeat |
+| **主要ノミネート** | BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIM |
+
+## 世代を超えたトップアーティストが激突
+
+**BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIM**ら豪華アーティストがグループ・ソロ部門に名を連ね、世界中のファンダムによる熱い応援合戦が幕を開けています。具体的な参加手順は[ASEA 2027 投票方法ガイド](/jp/posts/asea-2027-how-to-vote-idol-champ-mubeat-guide/)をご覧ください。
 
 <!-- es -->
 
-El **26 de noviembre de 2026** comenzó oficialmente la votación global de los ***Asia Star Entertainer Awards (ASEA) 2027*** en **Idol Champ** y **Mubeat**, reuniendo a **BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids y LE SSERAFIM** en una nueva jornada de movilización fan internacional.
+Apenas días después de los [MAMA Awards 2026](/es/posts/2026-mama-awards-complete-winners-list-guide/), el **26 de noviembre de 2026** comenzó oficialmente la votación global de los ***Asia Star Entertainer Awards (ASEA) 2027*** en **Idol Champ** y **Mubeat**.
+
+## Datos clave de la votación ASEA 2027
+
+| Elemento | Detalle |
+| :--- | :--- |
+| **Inicio** | 26 de noviembre de 2026 |
+| **Plataformas** | Idol Champ y Mubeat |
+| **Nominados destacados** | BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids y LE SSERAFIM |
+
+Reuniendo a los mayores referentes grupales y solistas del K-Pop, el certamen confirma el dinamismo continuo de las votaciones internacionales rumbo a 2027. Si necesitas instrucciones paso a paso, consulta nuestra [guía para votar en ASEA 2027](/es/posts/asea-2027-how-to-vote-idol-champ-mubeat-guide/).

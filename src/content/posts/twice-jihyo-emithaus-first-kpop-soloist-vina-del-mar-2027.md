@@ -9,6 +9,7 @@ descriptionJp: "独立レーベルEMITHAUSを立ち上げたTWICEジヒョが、
 descriptionEs: "Tras fundar su sello independiente EMITHAUS, Jihyo (TWICE) se convierte en la primera solista K-Pop invitada al histórico Festival de Viña del Mar 2027 en Chile (22–27 de febrero)."
 category: "news"
 pubDate: 2026-11-28
+updatedDate: 2026-12-04
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
@@ -70,25 +71,62 @@ sources:
 
 Known across the Spanish-speaking world as Latin America's most prestigious—and most demanding—live music stage, Chile's ***Festival Internacional de la Canción de Viña del Mar*** has welcomed global legends for over six decades. In **February 2027 (Feb. 22–27)**, it will welcome a historic first: **TWICE's Jihyo**, the **first K-Pop solo artist ever** officially invited to perform at the festival.
 
-### An Independent-Label Breakthrough With EMITHAUS
+## Viña del Mar 2027 Booking Summary
+
+| Detail | Information |
+| :--- | :--- |
+| **Artist** | Jihyo (TWICE) |
+| **Independent Label** | EMITHAUS |
+| **Festival** | 2027 Festival Internacional de la Canción de Viña del Mar |
+| **Dates & Venue** | February 22–27, 2027 · Quinta Vergara, Viña del Mar, Chile |
+
+## An Independent-Label Breakthrough With EMITHAUS
 
 Arriving following the launch of her independent label **EMITHAUS**, Jihyo's Viña del Mar invitation signals two defining shifts in modern K-Pop:
 
 1. **Vocal power travels everywhere:** Viña del Mar's famous Quinta Vergara audience ("El Monstruo") rewards fearless live vocals above all else—making Jihyo's powerhouse belt and stage command a natural fit.
-2. **Artist-owned global ambition:** Alongside RIIZE's booking for Mexico's *Tecate Pa'l Norte*, Jihyo proves that veteran 3rd-generation stars running independent labels can open brand-new global territories on their own artistic terms.
+2. **Artist-owned global ambition:** Alongside [RIIZE's 2027 booking in Mexico](/posts/riize-mexico-tecate-pal-norte-2027-festival/) and [BABYMONSTER's March 2027 Latin America expansion](/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/), Jihyo proves that veteran 3rd-generation stars running independent labels can open brand-new global territories on their own artistic terms.
 
 <!-- ko -->
 
 중남미에서 60년 넘는 역사를 자랑하는 최고 권위의 음악 축제 칠레 **'비냐 델 마르 페스티벌(Festival de Viña del Mar)'** 무대에 K-POP 솔로 아티스트 최초의 기록이 새겨집니다. 독립 레이블 **EMITHAUS**를 설립한 **트와이스 지효**가 **2027년 2월 22~27일** 열리는 `2027 비냐 델 마르 페스티벌`에 **K-POP 솔로 사상 최초**로 공식 초청되었습니다.
 
-### 독립 레이블 EMITHAUS로 연 남미 최고 권위 무대
+## 비냐 델 마르 2027 초청 핵심 정리
 
-까다롭고 열정적인 라이브 관객으로 유명한 칠레 킨타 베르가라(Quinta Vergara) 무대에서 지효 특유의 폭발적인 성량과 에너지 넘치는 라이브 퍼포먼스가 어떤 반향을 일으킬지 기대가 큽니다. 대형 기획사 울타리를 넘어 독립 레이블을 통해 남미 주류 페스티벌의 문을 직접 열어젖힌 지효의 행보는 3세대 베테랑 솔로 아티스트의 새로운 글로벌 이정표가 되고 있습니다.
+| 항목 | 내용 |
+| :--- | :--- |
+| **아티스트** | 지효 (트와이스) |
+| **소속 레이블** | EMITHAUS (지효 설립 독립 레이블) |
+| **일정·장소** | 2027년 2월 22~27일 · 칠레 비냐 델 마르 킨타 베르가라 |
+
+## 독립 레이블 EMITHAUS로 연 남미 최고 권위 무대
+
+까다롭고 열정적인 라이브 관객('El Monstruo')으로 유명한 칠레 킨타 베르가라(Quinta Vergara) 무대는 오직 압도적인 현장 가창력과 무대 장악력만이 통하는 곳으로 꼽힙니다. [라이즈의 멕시코 페스티벌 합류](/ko/posts/riize-mexico-tecate-pal-norte-2027-festival/)와 [베이비몬스터의 2027 남미 투어](/ko/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/)에 더해, 대형 기획사 울타리를 넘어 독립 레이블을 통해 남미 주류 페스티벌의 문을 직접 열어젖힌 지효의 행보는 3세대 베테랑 솔로 아티스트의 새로운 글로벌 이정표가 되고 있습니다.
 
 <!-- jp -->
 
-ラテンアメリカ最古・最高峰の音楽祭、チリの***『フェスティバル・デ・ビニャ・デル・マール』***（2027年2月22〜27日）に、独立レーベル**EMITHAUS**を設立した**TWICEジヒョ**が**K-POPソロ史上初めて**公式招待されました。生歌唱が厳しく評価される伝統の舞台へ、圧倒的なボーカル力を武器に挑む姿に世界中から期待が寄せられています。
+ラテンアメリカ最古・最高峰の音楽祭、チリの***『フェスティバル・デ・ビニャ・デル・マール』***（2027年2月22〜27日）に、独立レーベル**EMITHAUS**を設立した**TWICEジヒョ**が**K-POPソロ史上初めて**公式招待されました。
+
+## 開催概要＆歴史的ポイント
+
+| 項目 | 詳細 |
+| :--- | :--- |
+| **出演アーティスト** | ジヒョ（TWICE） |
+| **独立レーベル** | EMITHAUS |
+| **開催日程・会場** | 2027年2月22〜27日 · チリ（キンタ・ベルガラ） |
+
+生歌唱が厳しく評価される伝統の舞台「キンタ・ベルガラ」に、圧倒的なボーカル力を武器に挑むジヒョの姿は、3世代アーティストによる独立レーベル展開の新たな成功モデルとして世界中から注目されています（中南米展開の関連動向：[RIIZE メキシコフェス](/jp/posts/riize-mexico-tecate-pal-norte-2027-festival/)／[BABYMONSTER 中南米ツアー](/jp/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/)）。
 
 <!-- es -->
 
-La legendaria Quinta Vergara de Chile recibirá un hito sin precedentes del **22 al 27 de febrero de 2027**: tras fundar su sello independiente **EMITHAUS**, **Jihyo de TWICE** se convierte en la **primera artista solista K-Pop** invitada oficialmente al ***Festival de Viña del Mar***. Su potente voz en directo promete conquistar al exigente público chileno y marcar un antes y un después para el K-Pop en Sudamérica.
+La legendaria Quinta Vergara de Chile recibirá un hito sin precedentes del **22 al 27 de febrero de 2027**: tras fundar su sello independiente **EMITHAUS**, **Jihyo de TWICE** se convierte en la **primera artista solista K-Pop** invitada oficialmente al ***Festival de Viña del Mar***.
+
+## Datos clave del debut de Jihyo en Viña del Mar 2027
+
+| Dato | Detalle confirmado |
+| :--- | :--- |
+| **Artista** | Jihyo (TWICE) |
+| **Sello independiente** | EMITHAUS |
+| **Fechas y sede** | 22 al 27 de febrero de 2027 · Quinta Vergara, Chile |
+
+Conocido por la exigencia de su público ("El Monstruo"), el escenario chileno pondrá a prueba la potencia vocal en vivo de Jihyo en un momento histórico para el K-Pop en Latinoamérica, sumándose al impulso regional de [RIIZE en México](/es/posts/riize-mexico-tecate-pal-norte-2027-festival/) y [BABYMONSTER en Sudamérica](/es/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/).

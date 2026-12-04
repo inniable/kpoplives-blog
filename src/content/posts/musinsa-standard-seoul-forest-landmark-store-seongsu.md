@@ -9,6 +9,7 @@ descriptionJp: "ムシンサが聖水洞・ソウルの森エリアに過去最�
 descriptionEs: "Musinsa inauguró su tienda insignia más grande en el límite de Seongsu-dong y Seoul Forest, equipada con personalización, zonas pop-up y servicios para turistas internacionales."
 category: "culture"
 pubDate: 2026-11-28
+updatedDate: 2026-12-04
 author: "INNIS"
 authorRole: "K-Pop Music Critic & Culture Editor"
 readTime: "4 min read"
@@ -68,30 +69,60 @@ sources:
     url: "https://www.youtube.com/watch?v=nufBjP90iJk"
 ---
 
-As South Korea celebrates surpassing **20 million annual foreign tourists**, Seoul's trendiest retail corridor just added its biggest K-Fashion anchor yet. Korean fashion juggernaut **Musinsa** opened its largest private-label flagship—the ***Musinsa Standard Seoul Forest Landmark Store***—right at the edge of **Seongsu-dong**.
+As South Korea celebrates surpassing [20 million annual foreign tourists](/posts/korea-20-million-tourists-45-54-kpop-fandom-economy/), Seoul's trendiest retail corridor just added its biggest K-Fashion anchor yet. Korean fashion juggernaut **Musinsa** opened its largest private-label flagship—the ***Musinsa Standard Seoul Forest Landmark Store***—right at the edge of **Seongsu-dong**.
 
-### Built From the Ground Up for Global K-Fashion Travelers
+## Flagship Highlights & Experience Zones
 
-Rather than a standard apparel store, the Seoul Forest landmark reflects how Korean streetwear and minimalist casualwear have evolved into core cultural exports:
+| Feature | Purpose |
+| :--- | :--- |
+| **Custom Printing Bar** | Personalized apparel turned into one-of-a-kind Seoul souvenirs |
+| **Rotating Pop-Up Zones** | Seasonal brand drops & cultural collaborations |
+| **Tourist-First Services** | Tax-free checkout & multilingual navigation for global visitors |
 
-- **Interactive personalization:** Dedicated custom-printing bars and rotating pop-up zones turn basic wardrobe staples into one-of-a-kind Seoul souvenirs.
-- **Tourist-first frictionless retail:** Tax-free checkout, multilingual signage, and curated styling zones cater directly to international visitors arriving via K-Pop concerts and social-media travel guides.
-- **The Seongsu–Seoul Forest Hallyu Trail:** With **Olive Young** anchoring K-Beauty and **Musinsa** now anchoring K-Fashion just minutes apart, Seongsu-dong has become a single walkable showcase of modern Korean lifestyle.
+## Built From the Ground Up for Global K-Fashion Travelers
+
+Rather than a standard apparel store, the Seoul Forest landmark reflects how Korean streetwear and minimalist casualwear have evolved into core cultural exports alongside [Seongsu's K-Beauty wellness hubs](/posts/kto-olive-young-kbeauty-wellness-week-seongsu/) and [K-Pop luxury pop-up culture](/posts/seongsu-popup-luxury-ambassador-kpop-culture-economy/). With **Olive Young** anchoring K-Beauty and **Musinsa** now anchoring K-Fashion just minutes apart, Seongsu-dong has become a single walkable showcase of modern Korean lifestyle.
 
 <!-- ko -->
 
-연간 방한 외국인 관광객 2,000만 명 돌파의 열기 속에 서울 성수동에 K-패션을 대표하는 초대형 랜드마크가 들어섰습니다. 한국 대표 패션 플랫폼 **무신사(Musinsa)**가 성수동과 서울숲 경계에 역대 최대 규모 자체 브랜드 플래그십 ***'무신사 스탠다드 서울숲 랜드마크 스토어'***를 개관했습니다.
+연간 방한 외국인 관광객 [2,000만 명 돌파](/ko/posts/korea-20-million-tourists-45-54-kpop-fandom-economy/)의 열기 속에 서울 성수동에 K-패션을 대표하는 초대형 랜드마크가 들어섰습니다. 한국 대표 패션 플랫폼 **무신사(Musinsa)**가 성수동과 서울숲 경계에 역대 최대 규모 자체 브랜드 플래그십 ***'무신사 스탠다드 서울숲 랜드마크 스토어'***를 개관했습니다.
 
-### K-뷰티(올리브영) × K-패션(무신사)이 완성한 성수 한류 벨트
+## 서울숲 랜드마크 스토어 핵심 구성
 
-이 매장은 단순한 의류 판매 공간을 넘어 **글로벌 K-패션 관광객을 위한 체험형 수출 쇼룸**으로 설계되었습니다. 커스텀 프린팅 존과 수시로 바뀌는 팝업 공간, 외국인 여행객을 위한 맞춤형 쇼핑 서비스가 결합되어 K-POP 아이돌의 공항 패션과 한국 스트리트 캐주얼을 동경해 온 해외 팬들의 발길을 끌어들이고 있습니다.
+| 공간 / 서비스 | 주요 역할 |
+| :--- | :--- |
+| **커스텀 프린팅 존** | 방문객이 직접 디자인해 가져가는 서울 한정 패션 기념품 |
+| **팝업 스페이스** | 시즌별 브랜드·컬처 협업 전시 및 한정판 굿즈 |
+| **외국인 맞춤 서비스** | 텍스프리(면세) 결제 및 다국어 쇼핑 안내 |
 
-올리브영(K-뷰티)에 이어 무신사(K-패션)까지 성수~서울숲 일대에 초대형 거점을 세우면서, 서울 성수동은 전 세계 한류 팬이 '입고, 바르고, 즐기는' 한국 라이프스타일 경제의 최종 종착지로 자리매김하고 있습니다.
+## K-뷰티(올리브영) × K-패션(무신사)이 완성한 성수 한류 벨트
+
+이 매장은 단순한 의류 판매 공간을 넘어 **글로벌 K-패션 관광객을 위한 체험형 수출 쇼룸**으로 설계되었습니다. [성수동 K-뷰티 웰니스 허브](/ko/posts/kto-olive-young-kbeauty-wellness-week-seongsu/)와 [K-POP 럭셔리 팝업 문화](/ko/posts/seongsu-popup-luxury-ambassador-kpop-culture-economy/)가 도보권에 집결하면서, 서울 성수동은 전 세계 한류 팬이 '입고, 바르고, 즐기는' 한국 라이프스타일 경제의 최종 종착지로 자리매김하고 있습니다.
 
 <!-- jp -->
 
-訪韓外国人2,000万人突破を背景に、韓国ファッション大手**ムシンサ**が聖水洞・ソウルの森に自社ブランド史上最大の***『ムシンサスタンダード・ソウルの森ランドマークストア』***を開設しました。カスタムプリントやポップアップ、外国人向けサービスを備え、Kビューティー旗艦店と並ぶ聖水エリアの新たな観光の顔となっています。
+訪韓外国人[2,000万人突破](/jp/posts/korea-20-million-tourists-45-54-kpop-fandom-economy/)を背景に、韓国ファッション大手**ムシンサ**が聖水洞・ソウルの森に自社ブランド史上最大の***『ムシンサスタンダード・ソウルの森ランドマークストア』***を開設しました。
+
+## 店舗の注目ポイント
+
+| エリア・サービス | 特徴 |
+| :--- | :--- |
+| **カスタムプリント** | 旅行の記念になるオリジナルウェア制作体験 |
+| **ポップアップゾーン** | シーズンごとのコラボや限定アイテム展開 |
+| **訪韓客向けサービス** | 免税手続きや多言語対応の快適な導線 |
+
+[聖水洞Kビューティー拠点](/jp/posts/kto-olive-young-kbeauty-wellness-week-seongsu/)や[K-POPポップアップ文化](/jp/posts/seongsu-popup-luxury-ambassador-kpop-culture-economy/)と徒歩圏内で繋がることで、聖水〜ソウルの森エリアは韓国トレンドを丸ごと体験できる必訪スポットとなっています。
 
 <!-- es -->
 
-Aprovechando el histórico récord de 20 millones de turistas en Corea del Sur, **Musinsa** abrió en el borde de **Seongsu-dong** su mayor tienda insignia: ***Musinsa Standard Seoul Forest Landmark Store***. Con estaciones de personalización, zonas pop-up y servicios para visitantes extranjeros, completa junto al K-Beauty el gran corredor comercial de la ola coreana en Seúl.
+Aprovechando el histórico récord de [20 millones de turistas en Corea del Sur](/es/posts/korea-20-million-tourists-45-54-kpop-fandom-economy/), **Musinsa** abrió en el borde de **Seongsu-dong** su mayor tienda insignia: ***Musinsa Standard Seoul Forest Landmark Store***.
+
+## Qué ofrece la nueva tienda insignia
+
+| Zona / Servicio | Enfoque |
+| :--- | :--- |
+| **Impresión personalizada** | Prendas únicas como recuerdo de viaje en Seúl |
+| **Espacios pop-up** | Colaboraciones rotativas y lanzamientos especiales |
+| **Atención turística** | Compras tax-free y señalización pensada para viajeros |
+
+Junto a los [espacios de K-Beauty en Seongsu](/es/posts/kto-olive-young-kbeauty-wellness-week-seongsu/) y los [pop-ups vinculados al K-Pop](/es/posts/seongsu-popup-luxury-ambassador-kpop-culture-economy/), este lanzamiento completa el gran corredor comercial de la ola coreana en Seúl.
