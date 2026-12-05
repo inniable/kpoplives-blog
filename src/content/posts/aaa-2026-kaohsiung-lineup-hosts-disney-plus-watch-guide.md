@@ -16,8 +16,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["AAA 2026", "Disney+", "Kaohsiung", "Lineup", "How to Watch"]
-coverImage: "/images/cover-world-tour.webp"
-coverAlt: "Asia Artist Awards 2026 Kaohsiung guide cover"
+coverImage: "/images/cover-aaa-2026-kaohsiung.webp"
+coverAlt: "Nighttime outdoor K-Pop awards ceremony at Kaohsiung National Stadium"
 featured: false
 summaryEn: "The 2026 Asia Artist Awards (AAA) take place December 5–6, 2026 at the Kaohsiung National Stadium in Taiwan, streaming exclusively worldwide on Disney+. Red carpet begins at 3:00 PM local time (4:00 PM KST) and the main ceremony starts at 5:00 PM local time (6:00 PM KST), hosted by Sung Han-bin & Tzuyu (Day 1) and Jang Won-young & Ji Chang-wook (Day 2)."
 summaryKo: "2026 아시아 아티스트 어워즈(AAA 2026)가 12월 5일과 6일 양일간 대만 가오슝 내셔널 스타디움에서 열립니다. 레드카펫은 오후 4시(KST), 본식은 오후 6시(KST) 시작하며 글로벌 생중계는 디즈니+(Disney+)가 단독 제공합니다. 1일 차 MC는 성한빈·쯔위, 2일 차는 장원영·지창욱이 맡습니다."

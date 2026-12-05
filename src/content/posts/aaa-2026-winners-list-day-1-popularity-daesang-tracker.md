@@ -17,8 +17,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["AAA 2026", "ATEEZ", "RIIZE", "ITZY", "Winners List"]
-coverImage: "/images/cover-2026-mama-complete-winners-osaka.webp"
-coverAlt: "2026 Asia Artist Awards Day 1 Daesang winners cover"
+coverImage: "/images/cover-aaa-2026-kaohsiung.webp"
+coverAlt: "2026 Asia Artist Awards Kaohsiung National Stadium night awards stage"
 featured: true
 summaryEn: "Day 1 of the 2026 Asia Artist Awards (AAA) wrapped up on December 5 at the Kaohsiung National Stadium in Taiwan with three major music Grand Prizes (Daesangs): ATEEZ won Album of the Year ('GOLDEN HOUR : Part.5'), RIIZE won Stage of the Year, and ITZY won Music Icon of the Year. Other Day 1 honors went to LNGSHOT, Ourbirthday, Hearts2Hearts, YENA, RESCENE, ITZY's Yuna, Lee Hong-nae, and IDID, alongside Popularity Award winners Stray Kids, NMIXX, Lim Young-woong, Tzuyu, Byeon Woo-seok, and Kim Hye-yoon."
 summaryKo: "2026년 12월 5일 대만 가오슝 내셔널 스타디움에서 열린 '2026 아시아 아티스트 어워즈(AAA 2026)' 1일 차에서 대상(Daesang) 3개 부문 주인공이 가려졌습니다. ATEEZ가 '올해의 앨범(GOLDEN HOUR : Part.5)', RIIZE가 '올해의 스테이지', ITZY가 '올해의 뮤직 아이콘' 대상을 수상했습니다. 신인상(LNGSHOT·Ourbirthday), 베스트 아티스트(Hearts2Hearts·최예나), 아이코닉 아티스트(RESCENE)와 100% 팬 투표 인기상 결과까지 한눈에 정리했습니다."
