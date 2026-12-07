@@ -86,6 +86,11 @@ Celebrating their fifth anniversary in late 2026, **Mystic Story's** seven-membe
 | **2023 – Apr 2024** | Moon Sua & Suhyeon hiatus → full 7-member return | Tested group resilience; reunited as seven in April 2024 |
 | **2025 – Nov 2026** | Moon Sua × Siyoon unit, Haruna's Aug 2026 health pause & **5th-anniversary fan concert *The Heist Squad*** | Proved long-term fandom loyalty (*Belllie've*) through 6-member & unit chapters |
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:1.75rem 0;">
+  <iframe src="https://www.youtube.com/embed/YKKh8d4wZbU" title="Billlie | 'GingaMingaYo (the strange world)' Official M/V" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</div>
+<p style="font-size:0.875rem;opacity:0.75;margin-top:-1rem;margin-bottom:1.5rem;">Official M/V: Billlie — <em>"GingaMingaYo (the strange world)"</em> (Source: Billlie Official YouTube Channel)</p>
+
 ## 2. The Double-Edged Sword of Mystic Story
 
 Understanding Billlie requires understanding **Mystic Story**. Operating as a subsidiary of SM Entertainment but rooted in founder Yoon Jong-shin's singer-songwriter and indie-pop DNA, Mystic Story never built Billlie as a disposable trend-chasing act.
@@ -127,6 +132,11 @@ Despite every obstacle, counting Billlie out would be a mistake—for four concr
 | **2023 ~ 2024년 4월** | 문수아·수현 휴식기 → 2024년 4월 7인 완전체 복귀 | 위기를 함께 버텨낸 팀워크 증명 |
 | **2025 ~ 2026년 11월** | 문수아×시윤 첫 유닛, 하루나 건강 휴식(2026.8), **5주년 팬콘서트 *The Heist Squad*** | 6인 체제·유닛 병행으로 흔들림 없는 5주년 돌파 |
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:1.75rem 0;">
+  <iframe src="https://www.youtube.com/embed/YKKh8d4wZbU" title="Billlie | 'GingaMingaYo (the strange world)' 공식 뮤직비디오" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</div>
+<p style="font-size:0.875rem;opacity:0.75;margin-top:-1rem;margin-bottom:1.5rem;">공식 M/V: 빌리(Billlie) — <em>'긴가민가요 (GingaMingaYo)'</em> (출처: Billlie 공식 유튜브 채널)</p>
+
 ## 2. 레이블 '미스틱스토리'의 역할 — 축복이자 한계
 
 빌리를 이해하려면 소속사 **미스틱스토리**를 먼저 봐야 합니다. SM엔터테인먼트 산하 레이블이면서 동시에 윤종신과 싱어송라이터·인디 음악의 DNA를 가진 미스틱스토리는 빌리를 흔한 트렌드 소비형 걸그룹으로 만들지 않았습니다.
@@ -164,6 +174,11 @@ Despite every obstacle, counting Billlie out would be a mistake—for four concr
 | **2023〜2024年4月** | ムン・スア＆スヒョン休養 → 7人完全体復帰 | 試練を乗り越えた強固な絆 |
 | **2025〜2026年11月** | ムン・スア×シユン初ユニット、ハルナ休養（2026年8月）、**5周年ファンコン『The Heist Squad』** | 6人体制・ユニット展開で5周年を突破 |
 
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:1.75rem 0;">
+  <iframe src="https://www.youtube.com/embed/YKKh8d4wZbU" title="Billlie | 'GingaMingaYo (the strange world)' 公式M/V" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</div>
+<p style="font-size:0.875rem;opacity:0.75;margin-top:-1rem;margin-bottom:1.5rem;">公式M/V：Billlie — <em>「GingaMingaYo (the strange world)」</em>（出典：Billlie 公式YouTubeチャンネル）</p>
+
 ## 2. MYSTIC STORYというレーベルの両面性
 
 シンガーソングライターやインディーズ色の強いMYSTIC STORYは、Billlieに**圧倒的な音楽的実験性**と**ミステリー映画のような緻密な世界観**（紫の雨、11番目の鐘）を与えました。また、メンバーの心身の健康を最優先に休養を認める誠実なマネジメントも評価されています。一方で、4大事務所本隊のような巨大なプロモーション資本には限界があるのも事実です（関連：[中堅K-POPレーベルのグローバル戦略](/jp/posts/p1harmony-billlie-mid-size-kpop-global-playbooks/)）。
@@ -197,6 +212,11 @@ Al cumplir su quinto aniversario a finales de 2026 bajo **Mystic Story** (filial
 | **4 abr 2023** | **Primera victoria musical** con *"EUNOIA"* | Logro emotivo tras 17 meses desde su debut |
 | **2023 – Abr 2024** | Pausa de Moon Sua y Suhyeon → regreso completo | Prueba de resiliencia grupal |
 | **2025 – Nov 2026** | Subunidad Moon Sua × Siyoon, pausa de salud de Haruna (ago 2026) y concierto del 5.º aniversario *The Heist Squad* | Continuidad y solidez del fandom *Belllie've* |
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:1.75rem 0;">
+  <iframe src="https://www.youtube.com/embed/YKKh8d4wZbU" title="Billlie | 'GingaMingaYo (the strange world)' M/V Oficial" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</div>
+<p style="font-size:0.875rem;opacity:0.75;margin-top:-1rem;margin-bottom:1.5rem;">M/V oficial: Billlie — <em>"GingaMingaYo (the strange world)"</em> (Fuente: Canal oficial de YouTube de Billlie)</p>
 
 ## 2. El papel de Mystic Story y por qué siguen infravaloradas
 
