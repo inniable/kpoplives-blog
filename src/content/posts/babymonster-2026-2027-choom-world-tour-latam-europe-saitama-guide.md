@@ -1,76 +1,102 @@
 ---
-title: "BABYMONSTER Expands 2026–27 'CHOOM' World Tour: Latin America, Europe & Japan Saitama Encore Dates"
-titleKo: "베이비몬스터(BABYMONSTER) 2026–27 월드투어 'CHOOM' 확장 — 중남미·유럽·일본 사이타마·서울 앙코르 일정"
-titleJp: "BABYMONSTER ライブ 2027 埼玉アンコール公演＆ワールドツアー『CHOOM』中南米・欧州日程まとめ"
-titleEs: "BABYMONSTER World Tour 2027 'CHOOM' en Latinoamérica y Europa: Fechas oficiales en México, Colombia, Chile y Brasil"
-description: "YG Entertainment expanded the 2026–27 BABYMONSTER World Tour [CHOOM] with March 2027 Latin America stops, March–April Europe dates, and Saitama & Seoul KSPO Dome encores."
-descriptionKo: "2026년 12월 3일 YG가 발표한 베이비몬스터 월드투어 [CHOOM] 확장 일정(2027년 3월 중남미 4개국, 유럽 3개 도시, 4월 일본 사이타마·5월 서울 KSPO DOME 앙코르)을 총정리했습니다."
-descriptionJp: "12月3日にYGが発表したBABYMONSTERワールドツアー『CHOOM』追加公演まとめ。2027年3月の中南米・欧州ツアーに加え、4月24・25日の埼玉アンコール公演と5月ソウル公演が決定しました。"
-descriptionEs: "YG Entertainment amplió el 3 de diciembre el tour mundial [CHOOM] de BABYMONSTER: fechas confirmadas en Ciudad de México, Bogotá, Santiago, São Paulo, Europa y encores en Saitama y Seúl."
+title: "BABYMONSTER 2026–27 'CHOOM' World Tour: North America Status (Coachella 2027), Latin America, Europe & Saitama Encore Dates"
+titleKo: "베이비몬스터(BABYMONSTER) 2026–27 월드투어 'CHOOM' 총정리 — 북미 투어 일정 여부(코첼라 2027), 중남미·유럽·사이타마·서울 앙코르"
+titleJp: "BABYMONSTER ワールドツアー『CHOOM』2026–27 完全まとめ——北米公演の有無（コーチェラ2027）・中南米・欧州・埼玉＆ソウルアンコール日程"
+titleEs: "BABYMONSTER World Tour 2026–27 'CHOOM': estado en Norteamérica (Coachella 2027), Latinoamérica, Europa y encores en Saitama y Seúl"
+description: "Complete guide to BABYMONSTER's 2026–27 'CHOOM' World Tour: why there is no standalone North America arena leg announcement yet (Coachella April 11 & 18, 2027), plus confirmed Latin America, Europe (London/Amsterdam tickets), Saitama & Seoul dates."
+descriptionKo: "베이비몬스터 2026–27 월드투어 [CHOOM] 완벽 가이드. 북미(미국·캐나다) 단독 투어 발표가 없는 이유(2027년 4월 11·18일 코첼라 2주 출연 및 동선 분석)와 중남미·유럽(런던·암스테르담)·사이타마·서울 KSPO DOME 앙코르 전체 일정을 정리했습니다."
+descriptionJp: "BABYMONSTER『2026–27 WORLD TOUR [CHOOM]』最新日程まとめ。北米単独公演が未発表の理由（2027年4月11日・18日コーチェラ出演とスケジュール連動）、中南米4都市・欧州3都市・埼玉＆ソウルアンコールまで完全網羅。"
+descriptionEs: "Guía actualizada del tour mundial [CHOOM] 2026–27 de BABYMONSTER: por qué aún no hay anuncio de gira norteamericana independiente (Coachella 11 y 18 de abril de 2027), además de fechas en Latinoamérica, Europa, Saitama y Seúl."
 category: "news"
 pubDate: 2026-12-04
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
-readTime: "4 min read"
-readTimeKo: "4분 소요"
-readTimeJp: "読了目安 4分"
-readTimeEs: "4 min de lectura"
-tags: ["BABYMONSTER", "CHOOM Tour", "World Tour 2027", "Latin America", "Saitama"]
+readTime: "6 min read"
+readTimeKo: "6분 소요"
+readTimeJp: "読了目安 6分"
+readTimeEs: "6 min de lectura"
+tags: ["BABYMONSTER", "CHOOM Tour", "North America", "Coachella 2027", "World Tour 2027", "Saitama"]
 coverImage: "/images/cover-illit-moka-babymonster-mama.webp"
-coverAlt: "BABYMONSTER CHOOM 2026-2027 world tour expansion cover"
+coverAlt: "BABYMONSTER CHOOM 2026-2027 world tour and Coachella 2027 North America guide cover"
 featured: false
-summaryEn: "On December 3, 2026, YG Entertainment officially expanded the 2026–27 BABYMONSTER World Tour [CHOOM] into Latin America (March 11–18, 2027), Europe (March 31–April 4, 2027), and two major encore stops in Saitama, Japan (April 24–25) and Seoul's KSPO DOME (May 7–9), following their December 2026 Oceania shows."
-summaryKo: "YG엔터테인먼트가 2026년 12월 3일 '2026–27 BABYMONSTER WORLD TOUR [CHOOM]' 확장 일정을 공식 발표했습니다. 12월 오세아니아 투어에 이어 2027년 3월 중남미 4개 도시(멕시코시티·보고타·산티아고·상파울루)와 유럽(런던·브뤼셀·암스테르담), 4월 일본 사이타마 앙코르, 5월 서울 KSPO DOME 앙코르까지 대규모 글로벌 행보가 확정되었습니다."
-summaryJp: "2026年12月3日、YGエンターテインメントは『2026–27 BABYMONSTER WORLD TOUR [CHOOM]』の追加スケジュールを発表しました。12月のオセアニア公演に続き、2027年3月の中南米4都市・欧州3都市、さらに4月24日・25日の埼玉アンコール公演、5月7〜9日のソウルKSPO DOMEアンコール公演が決定しています。"
-summaryEs: "El 3 de diciembre de 2026, YG Entertainment anunció la expansión del tour mundial [CHOOM] de BABYMONSTER hacia Latinoamérica (marzo de 2027), Europa (marzo-abril) y conciertos encore en Saitama, Japón (24-25 de abril) y Seúl (7-9 de mayo)."
+summaryEn: "YG Entertainment expanded the 2026–27 BABYMONSTER World Tour [CHOOM] across Oceania (Dec 2026), Latin America (Mar 11–18, 2027), Europe (Mar 31–Apr 4, 2027, with London OVO Arena Wembley and Amsterdam AFAS Live tickets opening Dec 9), and encore stops in Saitama (Apr 24–25) and Seoul KSPO DOME (May 7–9). Regarding the widely searched 'North America tour dates announcement': YG has NOT announced a standalone US/Canada arena leg—instead, BABYMONSTER's North American appearances for this cycle are anchored by Coachella 2027 in Indio, California on April 11 and April 18, 2027, fitting neatly between Amsterdam (Apr 4) and Saitama (Apr 24)."
+summaryKo: "YG엔터테인먼트가 공개한 '2026–27 BABYMONSTER WORLD TOUR [CHOOM]' 전체 일정과 북미 투어 현황을 총정리했습니다. 오세아니아(2026년 12월), 중남미 4개국(2027년 3월), 유럽 3개 도시(런던 OVO 아레나 웸블리·브뤼셀·암스테르담 AFAS 라이브, 12월 9일 티켓 오픈), 일본 사이타마(4월 24~25일) 및 서울 KSPO DOME(5월 7~9일) 앙코르가 확정되었습니다. 팬들이 가장 많이 검색하는 '북미(미국·캐나다) 단독 투어'는 별도 발표되지 않았으며, 대신 2027년 4월 11일·18일 미국 캘리포니아 '코첼라(Coachella 2027)' 2주 연속 무대가 북미 일정의 핵심을 담당합니다."
+summaryJp: "YGエンターテインメント発表の『2026–27 BABYMONSTER WORLD TOUR [CHOOM]』全日程と、検索が急増している北米公演の最新状況を徹底解説。オセアニア（2026年12月）、中南米4都市（2027年3月）、欧州3都市（ロンドン・ブリュッセル・アムステルダム）、埼玉（4/24–25）＆ソウル（5/7–9）アンコールが確定。なお、北米（米国・カナダ）での単独アリーナ公演は現時点で未発表で、2027年4月11日・18日の米カリフォルニア『コーチェラ（Coachella 2027）』出演が北米の目玉スケジュールとなっています。"
+summaryEs: "Guía completa del tour mundial [CHOOM] 2026–27 de BABYMONSTER: paradas confirmadas en Oceanía, Latinoamérica, Europa (Londres, Bruselas y Ámsterdam) y encores en Saitama y Seúl. En Norteamérica, YG aún no ha anunciado conciertos en solitario, ya que el paso del grupo por Estados Unidos está centrado en sus presentaciones en Coachella 2027 el 11 y 18 de abril."
 keyTakeaways:
-  - "Latin America (March 2027): Mexico City (Mar 11), Bogotá (Mar 14), Santiago (Mar 16), São Paulo (Mar 18)."
-  - "Europe (March–April 2027): London (Mar 31), Brussels (Apr 2), Amsterdam (Apr 4)."
-  - "Encores (April–May 2027): Saitama, Japan (Apr 24–25) and Seoul KSPO DOME (May 7–9)."
+  - "North America Status: No standalone US/Canada 'CHOOM' arena leg has been announced; instead, BABYMONSTER performs at Coachella 2027 in California on April 11 & 18, 2027."
+  - "Latin America & Europe (Spring 2027): Mexico City, Bogotá, Santiago, São Paulo (Mar 11–18), followed by London OVO Arena Wembley (Mar 31), Brussels (Apr 2), and Amsterdam AFAS Live (Apr 4)."
+  - "Japan & Korea Encores: Saitama, Japan (Apr 24–25, 2027) and Seoul KSPO DOME (May 7–9, 2027)."
 keyTakeawaysKo:
-  - "중남미 (2027년 3월): 멕시코시티(11일), 보고타(14일), 산티아고(16일), 상파울루(18일)."
-  - "유럽 (2027년 3~4월): 런던(3월 31일), 브뤼셀(4월 2일), 암스테르담(4월 4일)."
+  - "북미 투어 현황: 미국·캐나다 단독 아레나 투어 발표는 아직 없으며, 2027년 4월 11일·18일 미국 '코첼라(Coachella 2027)' 2주 무대가 북미 핵심 일정입니다."
+  - "중남미·유럽 (2027년 3~4월): 멕시코시티·보고타·산티아고·상파울루(3/11~18) → 런던 OVO 아레나 웸블리(3/31)·브뤼셀(4/2)·암스테르담 AFAS 라이브(4/4)."
   - "앙코르 (2027년 4~5월): 일본 사이타마(4월 24~25일), 서울 KSPO DOME(5월 7~9일)."
 keyTakeawaysJp:
-  - "中南米（2027年3月）：メキシコシティ(11日)・ボゴタ(14日)・サンティアゴ(16日)・サンパウロ(18日)。"
-  - "欧州（2027年3〜4月）：ロンドン(3/31)・ブリュッセル(4/2)・アムステルダム(4/4)。"
+  - "北米公演の状況：米国・カナダでの単独ツアーは未発表。代わりに2027年4月11日・18日の『Coachella 2027』出演が北米の核となります。"
+  - "中南米・欧州（2027年3〜4月）：中南米4都市（3/11〜18）→ ロンドン（3/31）・ブリュッセル（4/2）・アムステルダム（4/4）。"
   - "アンコール（2027年4〜5月）：埼玉（4/24–25）・ソウルKSPO DOME（5/7–9）。"
 keyTakeawaysEs:
-  - "Latinoamérica (marzo 2027): Ciudad de México (11), Bogotá (14), Santiago (16) y São Paulo (18)."
-  - "Europa (marzo-abril 2027): Londres (31 mar), Bruselas (2 abr) y Ámsterdam (4 abr)."
-  - "Encores: Saitama, Japón (24-25 de abril) y Seúl KSPO DOME (7-9 de mayo)."
+  - "Norteamérica: sin fechas independientes anunciadas por ahora; su paso por EE. UU. se centra en Coachella 2027 (11 y 18 de abril)."
+  - "Latinoamérica y Europa: México, Colombia, Chile y Brasil (11–18 mar) seguidos de Londres, Bruselas y Ámsterdam (31 mar–4 abr)."
+  - "Encores: Saitama, Japón (24–25 abr) y Seúl KSPO DOME (7–9 may)."
 faqs:
-  - q: "When is BABYMONSTER performing in Latin America in 2027?"
-    a: "BABYMONSTER will perform in Mexico City (March 11), Bogotá (March 14), Santiago (March 16), and São Paulo (March 18, 2027)."
+  - q: "Has BABYMONSTER announced North America dates for the 'CHOOM' World Tour?"
+    a: "As of December 2026, YG Entertainment has NOT announced standalone North American (US or Canada) arena dates for the 2026–27 'CHOOM' World Tour. Instead, BABYMONSTER's confirmed North American shows are their two Sunday sets at Coachella 2027 in Indio, California on April 11 and April 18, 2027."
+  - q: "Why are there no US or Canada 'CHOOM' dates in April 2027?"
+    a: "BABYMONSTER's April 2027 calendar is tightly packed around Coachella (April 11 and 18) between Amsterdam (April 4) and Saitama (April 24–25). Coachella's standard radius clause also restricts competing standalone concerts across parts of North America around the festival window."
+  - q: "When is BABYMONSTER performing in Latin America and Europe in 2027?"
+    a: "Latin America runs March 11–18, 2027 (Mexico City, Bogotá, Santiago, São Paulo), followed by Europe on March 31 (London OVO Arena Wembley), April 2 (Brussels), and April 4 (Amsterdam AFAS Live), with European ticket sales opening December 9, 2026."
   - q: "When are BABYMONSTER's Japan Saitama and Seoul encore concerts?"
     a: "The Saitama encore shows take place on April 24–25, 2027, followed by the Seoul KSPO DOME encore on May 7–9, 2027."
 faqsKo:
-  - q: "베이비몬스터 2027 중남미 투어 날짜는 언제인가요?"
-    a: "2027년 3월 11일 멕시코시티, 14일 보고타, 16일 산티아고, 18일 상파울루 일정으로 진행됩니다."
-  - q: "일본 사이타마와 서울 앙코르 콘서트는 언제 열리나요?"
-    a: "일본 사이타마 앙코르는 2027년 4월 24~25일, 서울 KSPO DOME 앙코르는 5월 7~9일에 열립니다."
+  - q: "베이비몬스터 'CHOOM' 월드투어 북미(미국·캐나다) 일정은 발표되었나요?"
+    a: "2026년 12월 기준 별도의 북미 단독 아레나 투어 일정은 발표되지 않았습니다. 대신 2027년 4월 11일과 18일 미국 캘리포니아에서 열리는 '코첼라 2027(Coachella 2027)' 2주 연속 무대가 북미 공식 일정입니다."
+  - q: "왜 2027년 4월에 북미 단독 공연이 잡혀 있지 않나요?"
+    a: "4월 4일 암스테르담 → 4월 11·18일 미국 코첼라 → 4월 24~25일 일본 사이타마로 이어지는 빡빡한 동선과, 코첼라 출연 아티스트에게 적용되는 반경 조항(Radius Clause)이 맞물려 있기 때문입니다."
+  - q: "베이비몬스터 2027 중남미·유럽 투어 및 앙코르 날짜는?"
+    a: "중남미는 3월 11~18일(멕시코시티·보고타·산티아고·상파울루), 유럽은 3월 31일~4월 4일(런던·브뤼셀·암스테르담), 일본 사이타마 앙코르는 4월 24~25일, 서울 KSPO DOME 앙코르는 5월 7~9일입니다."
 faqsJp:
-  - q: "BABYMONSTERの埼玉アンコール公演はいつですか？"
-    a: "2027年4月24日（土）と25日（日）の2日間にわたり開催されます。"
-  - q: "2026年12月の公演予定はどこですか？"
-    a: "2026年12月はオセアニア公演（12/8オークランド、12/11メルボルン、12/13シドニー）が予定されています。"
+  - q: "BABYMONSTER『CHOOM』ツアーの北米（アメリカ・カナダ）公演は発表されていますか？"
+    a: "2026年12月現在、北米での単独アリーナツアーは発表されていません。代わりに2027年4月11日・18日の米『Coachella 2027』2週連続出演が北米での公式ステージとなっています。"
+  - q: "BABYMONSTERの埼玉アンコール公演とソウル公演はいつですか？"
+    a: "埼玉アンコール公演は2027年4月24日（土）・25日（日）、ソウルKSPO DOME公演は5月7日（金）〜9日（日）に開催されます。"
 faqsEs:
-  - q: "¿Cuándo viene BABYMONSTER a Latinoamérica en 2027?"
-    a: "En marzo de 2027: Ciudad de México (11), Bogotá (14), Santiago (16) y São Paulo (18)."
-  - q: "¿En qué fechas serán los conciertos encore en Saitama y Seúl?"
-    a: "Saitama el 24 y 25 de abril de 2027, y Seúl (KSPO DOME) del 7 al 9 de mayo de 2027."
+  - q: "¿Hay fechas anunciadas de BABYMONSTER 'CHOOM' en Norteamérica?"
+    a: "Hasta diciembre de 2026, YG Entertainment no ha anunciado conciertos en solitario en EE. UU. o Canadá. Sus fechas confirmadas en Norteamérica son los dos domingos de Coachella 2027 (11 y 18 de abril de 2027)."
+  - q: "¿Cuándo viene BABYMONSTER a Latinoamérica y Europa en 2027?"
+    a: "Latinoamérica del 11 al 18 de marzo (Ciudad de México, Bogotá, Santiago y São Paulo) y Europa del 31 de marzo al 4 de abril (Londres, Bruselas y Ámsterdam)."
 sources:
   - label: "The Korea Herald — BABYMONSTER expands 2026–27 'CHOOM' world tour"
     url: "https://www.koreaherald.com/"
-  - label: "YG Entertainment / Weverse Official Tour Notice"
+  - label: "YG Entertainment / Weverse Official Tour Notice & Coachella 2027 Lineup"
     url: "https://www.ygfamily.com/"
+  - label: "BroadwayWorld / AFAS Live — BABYMONSTER Europe Ticket Sales (Dec 9, 2026)"
+    url: "https://www.afaslive.nl/"
 ---
 
-On **December 3, 2026**, **YG Entertainment** unveiled a major global expansion for the **2026–27 BABYMONSTER World Tour `[춤 (CHOOM)]`**, adding Latin America, Europe, and two flagship encore stops in **Saitama** and **Seoul**.
+On **December 3, 2026**, **YG Entertainment** unveiled a major global expansion for the **2026–27 BABYMONSTER World Tour `[춤 (CHOOM)]`**, adding Latin America, Europe (with tickets for London's **OVO Arena Wembley** and Amsterdam's **AFAS Live** opening **December 9, 2026**), and two flagship encore stops in **Saitama** and **Seoul**.
 
-## Confirmed 2026–2027 `CHOOM` World Tour Schedule
+Since the announcement, one question has surged across global search engines: **Where are the BABYMONSTER `CHOOM` North America tour dates?** Below is the complete, verified itinerary and a clear breakdown of BABYMONSTER's North American status for 2027.
 
-| Leg | City | Date |
+## 1. BABYMONSTER `CHOOM` North America Tour Dates Status: Why Coachella 2027 Is the Anchor
+
+As of **December 2026**, **YG Entertainment has NOT announced a standalone North American (U.S. or Canadian) arena leg** for the `2026–27 CHOOM World Tour`.
+
+Instead, BABYMONSTER's confirmed North American stage presence for this tour cycle is anchored by **Coachella Valley Music and Arts Festival 2027** in Indio, California:
+
+- **Coachella 2027 Weekend 1:** Sunday, **April 11, 2027**
+- **Coachella 2027 Weekend 2:** Sunday, **April 18, 2027**
+
+Look closely at the spring 2027 routing and the reason becomes immediately clear:
+1. **Tight intercontinental routing:** BABYMONSTER finishes Europe in **Amsterdam on April 4**, flies directly to California for **Coachella on April 11 & 18**, and then crosses the Pacific for their **Saitama Encore on April 24–25**. There is virtually no open window for a multi-city U.S. arena run in April.
+2. **Coachella's Radius Clause:** Major U.S. festivals like Coachella enforce strict geographic and date exclusivity windows (*radius clauses*) that typically prevent performers from announcing competing standalone concerts across Southern California and key North American markets until after the festival wraps.
+3. **Could a separate North America leg happen later in 2027?** Fans hoping for standalone U.S./Canada arena dates should watch for potential announcements **after the May 7–9 Seoul KSPO DOME encores** (for a summer/fall 2027 cycle), though nothing has been confirmed by YG yet.
+
+*(For full festival details, see our [Coachella 2027 K-Pop Lineup Guide: JISOO, NCT & BABYMONSTER](/posts/coachella-2027-kpop-lineup-jisoo-nct-babymonster-guide/).)*
+
+## 2. Complete Confirmed 2026–2027 `CHOOM` World Tour & Coachella Schedule
+
+| Leg | City / Venue | Date |
 | :--- | :--- | :--- |
 | **Oceania** | Auckland | Dec 8, 2026 (Tue) |
 | **Oceania** | Melbourne | Dec 11, 2026 (Fri) |
@@ -79,57 +105,77 @@ On **December 3, 2026**, **YG Entertainment** unveiled a major global expansion 
 | **Latin America** | Bogotá | Mar 14, 2027 (Sun) |
 | **Latin America** | Santiago | Mar 16, 2027 (Tue) |
 | **Latin America** | São Paulo | Mar 18, 2027 (Thu) |
-| **Europe** | London | Mar 31, 2027 (Wed) |
+| **Europe** | London (OVO Arena Wembley) | Mar 31, 2027 (Wed) |
 | **Europe** | Brussels | Apr 2, 2027 (Fri) |
-| **Europe** | Amsterdam | Apr 4, 2027 (Sun) |
+| **Europe** | Amsterdam (AFAS Live) | Apr 4, 2027 (Sun) |
+| **North America (Festival)** | **Indio, California — Coachella 2027** | **Apr 11 & Apr 18, 2027 (Sun)** |
 | **Japan Encore** | Saitama | Apr 24–25, 2027 (Sat–Sun) |
 | **Seoul Encore** | Seoul (KSPO DOME) | May 7–9, 2027 (Fri–Sun) |
 
-Fresh off topping 7.18M views at the 2026 MAMA Awards, BABYMONSTER's expanded routing positions the group across four continents through spring 2027.
-
 <!-- ko -->
 
-**YG엔터테인먼트**가 2026년 12월 3일 **`2026–27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]`**의 대규모 추가 일정을 공식 발표했습니다.
+**YG엔터테인먼트**가 2026년 12월 3일 **`2026–27 BABYMONSTER WORLD TOUR [춤 (CHOOM)]`**의 대규모 추가 일정(중남미·유럽·사이타마·서울 앙코르)을 공개하고, **12월 9일 런던 OVO 아레나 웸블리·암스테르담 AFAS 라이브 등 유럽 티켓 예매**까지 시작되면서 글로벌 팬들의 관심이 폭발하고 있습니다.
 
-## 베이비몬스터 `CHOOM` 월드투어 전체 확장 일정
+특히 발표 직후 가장 많이 검색되는 질문은 **"왜 북미(미국·캐나다) 단독 투어 일정 발표가 없을까?"**입니다. 확정된 전체 동선과 북미 투어 현황을 명확히 정리해 드립니다.
 
-| 권역 | 도시 | 일정 |
+## 1. 베이비몬스터 `CHOOM` 북미 투어 일정 현황 (코첼라 2027과의 연결)
+
+2026년 12월 현재, YG엔터테인먼트는 **`CHOOM` 월드투어의 북미(미국·캐나다) 단독 아레나 일정을 별도로 발표하지 않았습니다.** 대신 북미 무대의 핵심은 미국 캘리포니아에서 열리는 **코첼라 2027(Coachella 2027)** 2주 연속 공연입니다.
+
+- **코첼라 2027 1주 차**: 2027년 **4월 11일(일)**
+- **코첼라 2027 2주 차**: 2027년 **4월 18일(일)**
+
+전체 동선을 보면 이유가 한눈에 들어옵니다. **4월 4일 유럽 암스테르담 → 4월 11·18일 미국 코첼라 → 4월 24~25일 일본 사이타마 앙코르**로 1주일 단위로 일정이 꽉 차 있으며, 코첼라 특유의 **반경 조항(Radius Clause)** 때문에 페스티벌 전후 기간에 미국 내 경쟁 단독 콘서트를 잡기 어려운 구조입니다([코첼라 2027 K-POP 라인업 가이드 참고](/ko/posts/coachella-2027-kpop-lineup-jisoo-nct-babymonster-guide/)).
+
+## 2. 베이비몬스터 `CHOOM` 월드투어 & 코첼라 전체 확정 일정
+
+| 권역 | 도시 / 공연장 | 일정 |
 | :--- | :--- | :--- |
 | **오세아니아** | 오클랜드 · 멜버른 · 시드니 | 2026년 12월 8일 · 11일 · 13일 |
 | **중남미** | 멕시코시티 · 보고타 · 산티아고 · 상파울루 | 2027년 3월 11일 · 14일 · 16일 · 18일 |
-| **유럽** | 런던 · 브뤼셀 · 암스테르담 | 2027년 3월 31일 · 4월 2일 · 4월 4일 |
+| **유럽** | 런던(OVO 아레나 웸블리) · 브뤼셀 · 암스테르담(AFAS 라이브) | 2027년 3월 31일 · 4월 2일 · 4월 4일 |
+| **북미 (페스티벌)** | **미국 캘리포니아 코첼라(Coachella 2027)** | **2027년 4월 11일 · 18일** |
 | **일본 앙코르** | 사이타마 | 2027년 4월 24~25일 |
 | **서울 앙코르** | 서울 KSPO DOME | 2027년 5월 7~9일 |
 
-2026 MAMA 무대 화제성에 힘입어 베이비몬스터는 2027년 봄까지 남미·유럽·아시아를 아우르는 대형 투어를 이어갑니다.
-
 <!-- jp -->
 
-**YGエンターテインメント**は12月3日、**『2026–27 BABYMONSTER WORLD TOUR [CHOOM]』**の追加公演（中南米・欧州・埼玉アンコール・ソウルアンコール）を公式発表しました。
+**YGエンターテインメント**は12月3日、**『2026–27 BABYMONSTER WORLD TOUR [CHOOM]』**の追加公演（中南米・欧州・埼玉アンコール・ソウルアンコール）を発表し、12月9日にはロンドン（OVOアリーナ・ウェンブリー）やアムステルダム（AFAS Live）など欧州公演のチケット販売もスタートしました。
 
-## 2026–2027『CHOOM』ワールドツアー日程一覧
+一方でSNSや検索で注目されているのが**「北米（アメリカ・カナダ）単独ツアーは発表されるのか？」**という点です。最新状況と全スケジュールを整理しました。
 
-| エリア | 都市 | 日程 |
+## 1. 北米公演の最新状況——鍵は『Coachella 2027』
+
+2026年12月現在、**北米での単独アリーナ公演は未発表**です。代わりに、北米での最大ハイライトとして**2027年4月11日（日）・18日（日）の米カリフォルニア『コーチェラ（Coachella 2027）』2週連続出演**が組み込まれています。
+
+**4月4日アムステルダム → 4月11・18日コーチェラ → 4月24・25日埼玉アンコール**という過密スケジュールに加え、コーチェラ特有の近隣単独公演制限（レイディアス条項）もあるため、春シーズンの北米はコーチェラ集中型となっています（関連：[コーチェラ2027 K-POP出演者ガイド](/jp/posts/coachella-2027-kpop-lineup-jisoo-nct-babymonster-guide/)）。
+
+## 2. 2026–2027『CHOOM』ワールドツアー＆コーチェラ全日程
+
+| エリア | 都市・会場 | 日程 |
 | :--- | :--- | :--- |
 | **オセアニア** | オークランド・メルボルン・シドニー | 2026年12月8日・11日・13日 |
 | **中南米** | メキシコシティ・ボゴタ・サンティアゴ・サンパウロ | 2027年3月11日・14日・16日・18日 |
-| **欧州** | ロンドン・ブリュッセル・アムステルダム | 2027年3月31日・4月2日・4月4日 |
+| **欧州** | ロンドン（OVOアリーナ）・ブリュッセル・アムステルダム（AFAS Live） | 2027年3月31日・4月2日・4月4日 |
+| **北米（フェス）** | **米カリフォルニア『Coachella 2027』** | **2027年4月11日・18日** |
 | **日本アンコール** | 埼玉 | 2027年4月24日（土）・25日（日） |
 | **ソウルアンコール** | ソウル KSPO DOME | 2027年5月7日（金）〜9日（日） |
 
 <!-- es -->
 
-El **3 de diciembre de 2026**, **YG Entertainment** anunció la expansión oficial del **`2026–27 BABYMONSTER WORLD TOUR [CHOOM]`** con cuatro paradas confirmadas en **Latinoamérica**, tres en **Europa** y conciertos encore en **Saitama** y **Seúl**.
+El **3 de diciembre de 2026**, **YG Entertainment** anunció la expansión oficial del **`2026–27 BABYMONSTER WORLD TOUR [CHOOM]`** por Latinoamérica, Europa (con entradas para Londres y Ámsterdam disponibles desde el 9 de diciembre) y conciertos encore en **Saitama** y **Seúl**.
 
-## Fechas confirmadas de BABYMONSTER en Latinoamérica, Europa y Asia
+## 1. ¿Qué pasa con las fechas en Norteamérica? (Coachella 2027)
+
+Hasta diciembre de 2026, YG **no ha anunciado una gira independiente de arenas en Estados Unidos o Canadá**. En su lugar, la presencia norteamericana de BABYMONSTER está encabezada por sus dos presentaciones en **Coachella 2027** (Indio, California) los domingos **11 y 18 de abril de 2027**, encajando justo entre Ámsterdam (4 de abril) y Saitama (24–25 de abril) (ver también nuestra [guía de K-Pop en Coachella 2027](/es/posts/coachella-2027-kpop-lineup-jisoo-nct-babymonster-guide/)).
+
+## 2. Fechas confirmadas de BABYMONSTER (2026–2027)
 
 | Región | Ciudad | Fecha |
 | :--- | :--- | :--- |
 | **Oceanía** | Auckland · Melbourne · Sídney | 8, 11 y 13 de diciembre de 2026 |
-| **Latinoamérica** | Ciudad de México | 11 de marzo de 2027 |
-| **Latinoamérica** | Bogotá | 14 de marzo de 2027 |
-| **Latinoamérica** | Santiago | 16 de marzo de 2027 |
-| **Latinoamérica** | São Paulo | 18 de marzo de 2027 |
-| **Europa** | Londres · Bruselas · Ámsterdam | 31 de marzo, 2 y 4 de abril de 2027 |
+| **Latinoamérica** | Ciudad de México · Bogotá · Santiago · São Paulo | 11, 14, 16 y 18 de marzo de 2027 |
+| **Europa** | Londres (OVO Arena Wembley) · Bruselas · Ámsterdam (AFAS Live) | 31 de marzo, 2 y 4 de abril de 2027 |
+| **Norteamérica (Festival)** | **Indio, California — Coachella 2027** | **11 y 18 de abril de 2027** |
 | **Encore Japón** | Saitama | 24 y 25 de abril de 2027 |
 | **Encore Seúl** | Seúl (KSPO DOME) | 7 al 9 de mayo de 2027 |
