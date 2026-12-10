@@ -83,18 +83,45 @@ For entertainment conglomerates, traditional 7-year idol contracts come with ris
 
 <!-- ko -->
 
-2026년 11월 단 한 주 사이에 초현실 AI 보이그룹(`H3ARUS`), 타이탄콘텐츠의 버추얼 보이밴드(`WINKX`)에 이어 가장 거대한 자본이 움직였습니다. **11월 27일**, **CJ ENM(Mnet)**과 일본의 게임·애니메이션 IP 거인 **반다이남코 엔터테인먼트**가 **2028년 데뷔**를 목표로 한 **글로벌 버추얼 보이그룹 서바이벌 오디션**을 전격 출범시켰습니다.
+2026년 11월 단 한 주 사이에 초현실 AI 보이그룹(`H3ARUS`)과 업계 베테랑들이 참여한 버추얼 보이밴드(`WINKX`)가 잇따라 등장한 데 이어, 가장 거대한 자본 연합이 움직였습니다. **11월 27일**, **CJ ENM의 Mnet**과 일본 엔터테인먼트 거인 **반다이남코 엔터테인먼트(Bandai Namco Entertainment)**가 **2028년 데뷔**를 목표로 한 **글로벌 버추얼 보이그룹 서바이벌 오디션**을 공식 출범시켰습니다.
 
-### Mnet의 서바이벌 공식 × 반다이남코의 캐릭터 제국
+## Mnet과 반다이남코의 결합이 판도를 바꾸는 이유
 
-그동안 버추얼 K-POP이 플레이브(PLAVE)를 탄생시킨 VLAST 같은 기민한 스타트업 중심이었다면, 이번 합작은 아시아 양대 콘텐츠 공룡의 정면 결합입니다. 데뷔 전부터 글로벌 코어 팬덤을 결집시키는 **Mnet의 서바이벌 서사**와, 캐릭터 IP를 게임·애니메이션·피규어·굿즈로 무한 확장하는 **반다이남코의 IP 사업 역량**이 맞물립니다.
+지금까지 버추얼 K-POP 시장은 빌보드 200에 진입한 *PLAVE*를 배출한 VLAST 같은 기민한 스타트업들이 주도해 왔습니다. 하지만 Mnet과 반다이남코의 만남은 아시아에서 가장 강력한 두 개의 상업 엔진을 한 테이블에 올려놓았다는 점에서 차원이 다릅니다.
 
-대형 엔터사 입장에서 버추얼 아이돌은 7년 계약 만료나 군 공백기 변수 없이 장기 보유할 수 있는 궁극의 자산입니다. 실제 인간 퍼포머의 매력과 영구 소유형 캐릭터 IP를 결합하려는 이번 한일 초대형 실험이 2028년 K-POP 산업의 판도를 어떻게 바꿀지 주목됩니다.
+- **Mnet의 팬덤 구축 머신:** 수십 년간 축적한 서바이벌 오디션 서사 제작력을 바탕으로, 데뷔 첫날 이전부터 글로벌 팬덤의 열광적인 몰입을 이끌어냅니다.
+- **반다이남코의 IP 제국:** 캐릭터 프랜차이즈를 비디오 게임, 애니메이션 크로스오버, 트레이딩 카드, 글로벌 머천다이즈로 확장하는 독보적인 사업 역량을 갖추고 있습니다.
+
+## AI 시대의 진짜 목표: 영구 소유형 독자 IP
+
+엔터테인먼트 대기업 입장에서 기존의 7년 전속계약 모델은 재계약 비용 상승과 멤버들의 군 복무 공백이라는 구조적 한계를 안고 있습니다. 실제 인간 퍼포머의 보컬과 감정적 진정성을 기업이 전적으로 소유하는 버추얼 아바타에 결합함으로써, Mnet과 반다이남코는 **영구적이고 다매체 확장이 가능한 캐릭터 IP**라는 2028년형 궁극의 비즈니스 모델을 추구하고 있습니다.
 
 <!-- jp -->
 
-2026年11月27日、**Mnet（CJ ENM）**と日本のIP巨頭**バンダイナムコエンターテインメント**が、**2028年デビュー**を目指す**グローバル・バーチャルボーイズグループのサバイバルオーディション**を始動しました。Mnetのファンダム形成力とバンダイナムコのゲーム・グッズ展開力が融合する今回の日韓大型タッグは、AI時代における「永続的アーティストIP」覇権争いの幕開けを告げています。
+2026年11月のわずか1週間のあいだに、超リアル系AIボーイズグループ（*H3ARUS*）やベテラン陣が手がけるバーチャルボーイバンド（*WINKX*）に続き、産業構造を揺るがす最大の大型提携が発表されました。**11月27日**、**CJ ENMのMnet**と日本のエンターテインメント大手**バンダイナムコエンターテインメント**が、**2028年デビュー**を目指す**バーチャルボーイズグループのサバイバルオーディション**に向けたグローバル募集を正式に開始しました。
+
+## Mnet×バンダイナムコがゲームチェンジャーとなる理由
+
+これまでバーチャルK-POPは、米ビルボード200入りを果たした*PLAVE*を擁するVLASTのような機動力あるスタートアップが切り開いてきました。しかし、Mnetとバンダイナムコの協業は、アジア屈指の2大商業エンジンを直接結びつける試みです。
+
+- **Mnetのファンダム形成力：** 長年のサバイバル番組制作で培ったストーリーテリングにより、デビュー初日の前から練習生を熱狂的なグローバルファンダムの対象へと育て上げます。
+- **バンダイナムコのIP帝国：** キャラクター作品をビデオゲーム、アニメコラボ、トレーディングカード、世界規模のマーチャンダイジングへ展開する比類なきノウハウを備えています。
+
+## AI時代の真の果実：自社保有の永続的IPモデル
+
+大手エンタメ企業にとって、従来の7年契約モデルは再契約コストの高騰や兵役による活動休止といったリスクを伴います。生身のパフォーマーが持つ人間的な感情や歌唱の魅力を、企業が完全所有するバーチャルアバターに宿らせることで、両社は**多メディアに永続展開できるキャラクターIP**という2028年の究極モデルを狙っています。
 
 <!-- es -->
 
-El **27 de noviembre de 2026**, **Mnet (CJ ENM)** y el gigante japonés **Bandai Namco** lanzaron audiciones globales para crear un grupo masculino virtual en **2028**. Al unir el formato survival coreano con el imperio japonés de videojuegos y personajes, la alianza marca la gran carrera corporativa por poseer propiedad intelectual digital permanente en la era de la IA.
+En apenas una semana de noviembre de 2026, Corea del Sur vio aparecer a un grupo masculino de IA hiperrealista (*H3ARUS*), a una banda virtual respaldada por veteranos de la industria (*WINKX*) y ahora la apuesta corporativa más ambiciosa hasta la fecha: el **27 de noviembre**, **Mnet (CJ ENM)** y el gigante japonés **Bandai Namco Entertainment** lanzaron oficialmente audiciones globales para un **programa survival de boy group virtual** con miras a debutar en **2028**.
+
+## Por qué la alianza Mnet + Bandai Namco cambia las reglas
+
+Hasta ahora, el K-Pop virtual había sido impulsado sobre todo por startups ágiles como VLAST, hogar de *PLAVE* (grupo que logró entrar en el Billboard 200). Reunir a Mnet y Bandai Namco combina dos de las maquinarias comerciales más potentes de Asia:
+
+- **La máquina de fandom de Mnet:** Décadas de narrativa televisiva en formatos survival capaces de convertir a los aspirantes en fenómenos globales incluso antes del primer día oficial.
+- **El imperio de propiedad intelectual de Bandai Namco:** Experiencia incomparable para transformar franquicias de personajes en videojuegos, cruces con anime, cartas coleccionables y mercancía mundial.
+
+## El verdadero premio: propiedad intelectual propia en la era de la IA
+
+Para los grandes conglomerados, los contratos tradicionales de siete años conllevan costos crecientes de renovación y pausas por el servicio militar. Al incorporar intérpretes humanos reales detrás de avatares virtuales de propiedad íntegra, Mnet y Bandai Namco persiguen el modelo definitivo de 2028: **autenticidad emocional humana envuelta en una propiedad intelectual permanente y multiplataforma.**

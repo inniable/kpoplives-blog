@@ -92,8 +92,32 @@ K-POP과 K-뷰티가 한국 여행의 문을 여는 첫 번째 열쇠라면, 전
 
 <!-- jp -->
 
-訪韓外国人2,000万人突破の勢いを受け、**韓国観光公社（KTO）**と**オリーブヤング**は**11月23〜27日**に**『オリーブヤングN聖水』**で***『K-Beauty & Wellness Week』***を開催しました。人気のコスメ旗艦店を起点に、パーソナル肌診断から伝統工芸体験、さらには韓国各地のウェルネス周遊ルートへと観光客を導く新たな官民連携モデルが注目を集めています。
+今月初めに韓国が年間訪韓外国人観光客2,000万人を史上初めて突破したことで、韓国の観光政策担当者には喜ばしい新たな課題が生まれました。それは、K-POP公演やスキンケアのショッピングを目的に短期間で訪れる旅行者を、いかに**より長く滞在する文化・ウェルネス旅行者**へと導くかという点です。**2026年11月23日から27日**にかけて、**韓国観光公社（KTO）**とリテール大手の**オリーブヤング**がソウルの旗艦拠点**『オリーブヤングN聖水』**で共同開催した***『K-Beauty & Wellness Week』***は、その明快な答えを示しました。
+
+## 旗艦店リテールを文化の入口として活用
+
+公的な観光案内所で外国人旅行者の来訪を待つのではなく、KTOは外国人観光客が真っ先に足を運ぶKビューティー旗艦店の内部へと韓国のウェルネス・伝統文化マップを直接持ち込みました。聖水の旗艦店内では、買い物客がシームレスに体験を深められる動線が用意されました。
+
+- **パーソナル肌・ビューティー相談：** 訪れる海外ゲストの肌質や悩みに寄り添った専門的なビューティーカウンセリングを実施しました。
+- **韓国伝統工芸ワークショップ：** 最新の美容ショッピング空間の中で、韓国ならではの伝統クラフトに触れる体験機会を提供しました。
+- **地域別ウェルネス周遊ルート：** テンプルステイや森のスパ、伝統茶屋などを巡る厳選された地方ウェルネス旅程を紹介し、ソウル以外の地域への周遊を促しました。
+
+## 韓流ツーリズムの次なるステージ
+
+2026年現在、K-POPコンサートとKビューティー旗艦店は韓国旅行の「玄関口」の役割を果たしています。一方で、韓国流のウェルネス、職人技、そしてスロートラベルは、訪問者が二度、三度、四度と韓国を再訪したくなる「居間」のような存在へと着実に育っています。
 
 <!-- es -->
 
-Del **23 al 27 de noviembre de 2026**, la **Organización de Turismo de Corea (KTO)** y **Olive Young** unieron fuerzas en **Olive Young N Seongsu** para celebrar ***K-Beauty & Wellness Week***, enlazando consultas personalizadas de skincare con talleres de artesanía tradicional y rutas de turismo de bienestar por toda Corea.
+Cuando Corea del Sur superó por primera vez los 20 millones de visitantes extranjeros anuales a comienzos de este mes, los responsables turísticos asumieron un reto bienvenido: convertir a quienes viajan de prisa por el K-Pop y las compras cosméticas en **viajeros culturales y de bienestar con estancias más largas**. Del **23 al 27 de noviembre de 2026**, la **Organización de Turismo de Corea (KTO)** y **Olive Young** presentaron una respuesta concreta dentro de **Olive Young N Seongsu**: ***K-Beauty & Wellness Week***.
+
+## Usar tiendas insignia como puerta cultural
+
+En lugar de esperar a que los turistas acudieran a un módulo oficial de información, la KTO llevó el mapa coreano del bienestar y el patrimonio directamente al establecimiento que los visitantes internacionales visitan primero. Dentro de la tienda insignia de Seongsu, el recorrido conectó el consumo cotidiano con experiencias locales:
+
+- **Asesoría personalizada de piel y belleza:** Los asistentes recibieron consultas especializadas adaptadas a sus necesidades cutáneas.
+- **Talleres de artesanía tradicional coreana:** El espacio integró actividades prácticas para acercar el trabajo artesanal al público extranjero.
+- **Rutas regionales de bienestar:** Se presentaron itinerarios curados por todo el país que incluyen estancias en templos, spas forestales y casas de té tradicionales.
+
+## La siguiente etapa del turismo Hallyu
+
+En 2026, los conciertos de K-Pop y las tiendas insignia de K-Beauty funcionan como puerta de entrada, mientras que el bienestar, la artesanía y el viaje pausado se consolidan como el atractivo que invita a regresar por segunda, tercera y cuarta vez a Corea.

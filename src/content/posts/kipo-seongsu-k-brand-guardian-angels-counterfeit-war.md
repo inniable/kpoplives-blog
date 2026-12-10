@@ -102,8 +102,36 @@ In 2026, protecting K-Culture isn't just about guarding music charts; it is abou
 
 <!-- jp -->
 
-2026年11月、ソウルのトレンド発信地・**聖水洞（ソンスドン）**では、K-POPアイドルの影響力で急成長するKビューティー＆Kファッションを守る新たな戦いが進んでいます。輸出急増に便乗した精巧な偽造品被害に対抗し、**韓国特許庁（KIPO）**は聖水洞で体験型ポップアップ**「Kブランド守護天使」**を展開。正規品と偽造品の見分け方体験、人気クリエイターとのYouTube啓発動画、デジタル通報窓口を組み合わせ、Z世代や観光客と共に韓国ブランドの信頼を守る参加型の知財防衛モデルを築いています。
+2026年11月、ソウルの**聖水洞（ソンスドン）ヨンムジャンギル**や、スターたちが訪れる江南（カンナム）のビューティー・フラッグシップ街を歩くと、K-POPが生み出す圧倒的な商業的波及力を肌で感じることができます。トップアイドルや人気俳優がソウルのビューティー・ポップアップに姿を見せれば、美容液やコスメは数時間のうちに世界中で完売します。しかしその輸出ブームの裏側では、韓国のスキンケアや化粧品、ストリートウェアを精巧に模倣する**海外の偽造品ネットワーク**という巨大な影も急速に広がっています。
+
+## ポップアップ文化を偽造品対策の最前線へ
+
+若い消費者が目を通さない堅苦しい法的通知に頼るのではなく、**韓国特許庁（KIPO）**はZ世代のホームグラウンドで直接対話する道を選びました。体験型リテールの聖地である**聖水洞**の中心で参加型ポップアップキャンペーン**「Kブランド守護天使（K-Brand Guardian Angels）」**を展開し、知的財産権（IP）保護を誰もが楽しめる文化イベントへと変えたのです。
+
+## ソフトパワー輸出を守る3つの実践アプローチ
+
+このキャンペーンは、現代的な3つの施策を組み合わせて展開されています。
+
+- **聖水洞での体験型啓発：** 来場者や外国人観光客が、本物のKビューティー製品と酷似した偽造品を並べて比較し、封印シールやパッケージの見分け方を実際に学びます。
+- **クリエイター主導の発信：** YouTubeで信頼を集めるビューティー・クリエイターと協業し（特許庁の「Counterfeit K-Beauty Cosmetics OUT」シリーズなど）、偽造品の出品が紛れ込みやすいアルゴリズムの場に直接正しい情報を届けます。
+- **デジタル通報窓口と認証技術：** 消費者が利用しやすい通報ポータルと政府支援の偽造防止マークを組み合わせることで、海外での法対応力が限られがちな中小・新興のKビューティー＆ファッションブランドの商標防衛を後押ししています。
+
+2026年においてKカルチャーを守るとは、音楽チャートを守るだけでなく、ソウルから世界へ持ち帰られるすべてのリップやフーディー、スキンケアボトルへの物理的な信頼を守り抜くことなのです。
 
 <!-- es -->
 
-En **Seongsu-dong**, epicentro creativo de Seúl, el auge global del K-Beauty y la moda impulsado por el K-Pop enfrenta un desafío paralelo: las redes internacionales de falsificación. En lugar de campañas burocráticas, la oficina surcoreana **KIPO** lanzó pop-ups interactivos **"K-Brand Guardian Angels"** en pleno Seongsu-dong, combinando comparativas en vivo, creadores de belleza en YouTube y portales digitales para proteger la autenticidad de las marcas coreanas en todo el mundo.
+En noviembre de 2026, basta caminar por **Yeonmujang-gil en Seongsu-dong** o pasar frente a las tiendas insignia de belleza repletas de celebridades en Gangnam para sentir la velocidad comercial del efecto halo del K-Pop. Cuando un idol o actor de primera línea visita un pop-up de belleza en Seúl, los sérums se agotan en todo el mundo en cuestión de horas. Sin embargo, detrás de ese auge exportador crece una economía paralela: **sofisticadas redes internacionales de falsificación** que imitan cosméticos, cuidado facial y moda urbana surcoreana.
+
+## Convertir la cultura pop-up en primera línea antifalsificación
+
+En lugar de recurrir a avisos legales áridos que los compradores jóvenes ignoran, la **Oficina de Propiedad Intelectual de Corea (KIPO)** salió al encuentro de la Generación Z en su propio territorio. Al desplegar campañas pop-up interactivas bajo el nombre **"K-Brand Guardian Angels"** en el corazón de **Seongsu-dong** —la capital indiscutible del retail experiencial en Seúl—, los reguladores transformaron la defensa de la propiedad intelectual en un evento cultural participativo.
+
+## Cómo protege Corea sus exportaciones de poder blando
+
+La iniciativa combina tres tácticas modernas:
+
+- **Educación experiencial en Seongsu-dong:** Visitantes locales y turistas internacionales comparan cara a cara productos auténticos de K-Beauty con copias casi idénticas, aprendiendo a verificar sellos y empaques.
+- **Concienciación junto a creadores:** La colaboración con creadores de belleza en YouTube (como la serie *"Counterfeit K-Beauty Cosmetics OUT"* de KIPO) llega a los compradores globales dentro de los mismos algoritmos donde proliferan los anuncios falsos.
+- **Denuncia digital y tecnología de autenticación:** Unir portales accesibles de reporte con sellos oficiales antifalsificación ayuda a marcas independientes y pequeñas startups de belleza y moda a defender sus marcas registradas en el extranjero.
+
+En 2026, proteger la cultura coreana significa resguardar la confianza real en cada labial, sudadera y frasco de cuidado facial que viaja desde Seúl al mundo.

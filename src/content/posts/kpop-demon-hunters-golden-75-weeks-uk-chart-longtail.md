@@ -80,18 +80,36 @@ Nearly a year and a half after premiere—and right as the franchise appeared at
 
 <!-- ko -->
 
-전통적인 K-POP 차트 공식에서는 초대형 히트곡조차 발매 첫 주 정점을 찍은 뒤 몇 주 만에 차트에서 내려오는 경우가 흔합니다. 그러나 2026년 11월 말, 넷플릭스 글로벌 히트 애니메이션 ***KPop Demon Hunters***의 대표곡 **'Golden'**이 그 공식을 완전히 깨뜨렸습니다. **영국 오피셜 싱글 차트 75주 연속 진입**이라는 대기록을 세운 동시에, OST 앨범 역시 **미국 빌보드 200 44위**를 굳건히 지키고 있습니다.
+전통적인 K-POP 차트 공식에서는 초대형 히트곡조차 발매 첫 주 정점을 찍은 뒤 6주 안팎이면 순위에서 내려오는 경우가 흔합니다. 그러나 2026년 11월 말, 넷플릭스 글로벌 히트 애니메이션 ***KPop Demon Hunters***의 대표곡 **'Golden'**이 서구권 장기 흥행의 전혀 다른 해법을 증명했습니다. **영국 오피셜 싱글 차트 75주 연속 진입**이라는 대기록을 세운 동시에, OST 앨범 역시 **미국 빌보드 200 44위**를 굳건히 지키고 있기 때문입니다.
 
-### 1년 반이 지나도 식지 않는 '스토리텔링 K-POP 롱테일 IP'
+## 1년 반이 지나도 식지 않는 '스토리텔링 K-POP 롱테일 IP'
 
-추수감사절 뉴욕 메이시스 퍼레이드 입성과 2027 `GOLDEN` 월드투어 예고까지 맞물린 지금, `'Golden'`의 75주 롱런은 **글로벌 OTT 애니메이션과 결합한 K-POP 음악의 폭발적 지속력**을 보여줍니다.
+첫 공개 이후 약 1년 반이 흐른 시점이자, HUNTR/X의 2027년 `GOLDEN` 월드투어를 앞두고 뉴욕 메이시스 추수감사절 퍼레이드에까지 등장한 가운데, `'Golden'`의 지속력은 **롱테일 스트리밍 IP의 경제학**을 고스란히 드러냅니다.
 
-매주 새로운 전 세계 가족·청소년 시청자가 넷플릭스를 통해 영화를 접하고 곧바로 스트리밍 플레이리스트에 `'Golden'`을 추가하는 선순환이 작동하기 때문입니다. 단기 활동 주기에 갇히지 않고 수년간 영·미 대중 차트에 머무는 `'Golden'`의 신화는 2027년 K-POP 산업이 지향할 가장 강력한 IP 모델을 제시하고 있습니다.
+- **끊임없는 알고리즘 기반 신규 유입:** 매주 새로운 가족 단위 시청자와 젊은 이용자들이 넷플릭스에서 작품을 발견하고, 곧바로 스포티파이와 애플 뮤직 플레이리스트에 `'Golden'`을 추가합니다.
+- **프로모션 피로도 제로:** 약 4주간의 음악방송 활동 주기에 묶여 있는 일반 아이돌 컴백과 달리, 애니메이션 서사는 세대를 넘어 감정적 맥락을 계속해서 새롭게 환기합니다.
+- **2027년 이후를 향한 청사진:** 한국의 작곡가와 제작 스튜디오 모두에게 `'Golden'`의 75주 영국 차트 마라톤은, 세계적 수준의 K-POP 훅과 글로벌 영상 서사가 결합할 때 수년간 살아 숨 쉬는 스테디셀러 IP가 탄생함을 증명합니다.
 
 <!-- jp -->
 
-Netflixアニメ映画***『KPop Demon Hunters』***の主題歌**「Golden」**が、2026年11月末に**全英シングルチャート75週連続ランクイン**という驚異的記録を達成し、サウンドトラックも米ビルボード200で**44位**を堅持しています。配信映画を通じて毎週新たなリスナーが流入し続ける「物語×K-POP」のロングテール戦略は、今後の音楽IPの理想形を示しています。
+従来のK-POPチャート周期では、話題のメガヒット曲でさえ発売1週目に急上昇したあと6週目には勢いを失うケースが少なくありません。しかし2026年11月末、Netflixの世界的大ヒットアニメ映画***『KPop Demon Hunters』***の象徴的なアンセム**「Golden」**は、欧米市場におけるまったく異なるロングヒットの道を示しました。**全英オフィシャル・シングル・チャートで75週連続ランクイン**を達成し、サウンドトラック・アルバムも米**ビルボード200で44位**を堅調に維持しているのです。
+
+## 物語主導のK-POP IPが色褪せない理由
+
+映画の初公開から約1年半が経過し、HUNTR/Xによる2027年『GOLDEN』ワールドツアーを控えてニューヨークのメイシーズ・サンクスギビング・デー・パレードにも登場する中、「Golden」の持続力は**ロングテール型ストリーミングIPの経済構造**を鮮やかに物語っています。
+
+- **アルゴリズムによる継続的な新規流入：** 毎週のように新たな家族層や若年層の視聴者がNetflixで映画に出会い、視聴後すぐにSpotifyやApple Musicのプレイリストへ「Golden」を追加する好循環が続いています。
+- **プロモーション疲労のない構造：** 約4週間の音楽番組出演スケジュールに縛られる生身のアイドル活動とは異なり、アニメーションの物語性は世代を超えて感情的な文脈を絶えず更新し続けます。
+- **2027年以降への新たな青写真：** 韓国のソングライターや制作スタジオの双方にとって、「Golden」が刻んだ全英75週のロングラン記録は、世界水準のK-POPフックとグローバル映像物語を掛け合わせることで複数年にわたり愛され続ける定番文化を生み出せるという力強い証明となりました。
 
 <!-- es -->
 
-***"Golden"***, el himno de la exitosa cinta animada de Netflix ***KPop Demon Hunters***, alcanzó **75 semanas consecutivas en el UK Official Singles Chart** mientras su banda sonora se mantiene en el **puesto 44 del Billboard 200**. La combinación de narrativa global en streaming y composición K-Pop inaugura una nueva era de éxitos perennes en Occidente.
+En los ciclos tradicionales del K-Pop, incluso los sencillos más exitosos suelen dispararse en la primera semana y diluirse hacia la sexta. Sin embargo, a finales de noviembre de 2026, ***"Golden"*** —el himno insignia de la exitosa película animada de Netflix ***KPop Demon Hunters***— demostró un camino distinto hacia la permanencia en Occidente: alcanzó su **semana número 75 consecutiva en el UK Official Singles Chart**, mientras su álbum de banda sonora se mantuvo firme en el **puesto 44 del Billboard 200** estadounidense.
+
+## Por qué una IP de K-Pop impulsada por historias no envejece
+
+Casi año y medio después de su estreno —y justo cuando la franquicia apareció en el desfile de Acción de Gracias de Macy's en Nueva York antes de la gira mundial *GOLDEN* 2027 de HUNTR/X—, la vigencia de *"Golden"* revela la economía del **streaming *long-tail***:
+
+- **Descubrimiento continuo por algoritmo:** Cada semana, nuevas familias y espectadores jóvenes descubren la película en Netflix y añaden de inmediato *"Golden"* a sus listas de Spotify y Apple Music.
+- **Cero desgaste promocional:** A diferencia de los ciclos humanos sujetos a cuatro semanas de programas musicales, la narrativa animada renueva constantemente su carga emocional entre generaciones.
+- **Hoja de ruta para 2027 y más allá:** Para compositores y estudios coreanos, la maratón de 75 semanas en el Reino Unido prueba que unir melodías K-Pop de primer nivel con relatos audiovisuales globales crea éxitos culturales duraderos durante años.

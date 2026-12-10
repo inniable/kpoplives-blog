@@ -102,8 +102,36 @@ For K-Pop labels planning 2027 comebacks, Melon's Global-K breakdown delivers a 
 
 <!-- jp -->
 
-韓国・中国・日本の音源データを統合分析した**Melon『Global-Kチャート』**（143日間）の結果が公開されました。**BTS**が『Arirang』で**59日間総合1位**（日本LINE MUSICでは全日1位）という圧倒的記録を達成した一方、国別では韓国で**RESCENE**、中国で**aespa**が首位に立ち、東アジア3市場の明確な嗜好の違いが浮き彫りになりました。
+長年にわたり、欧米の音楽アナリストは東アジアをひとつの「アジアK-POP市場」として一括りに見なす傾向がありました。しかし、**Melon**が143日間の集計期間にわたって**韓国・中国・日本**のストリーミング指標を統合した***『Global-Kチャート』***の最新データは、これら3つの主要市場がいかに異なる個性を備えているかを明確に示しています。
+
+## 総合首位と日本のLINE MUSICを席巻したBTS
+
+地域統合ランキングの頂点に立ったのは**BTS**でした。フルアルバム***『Arirang』***でのカムバック以降、BTSは全143日のうち**59日間で統合デイリー1位**を獲得。その原動力となったのが日本市場での圧倒的強さであり、集計期間を通じて**LINE MUSICで毎日1位**を記録する快挙を成し遂げています。
+
+## 3か国で鮮明になった嗜好の分かれ目
+
+一方で国別の内訳に目を向けると、東アジア各国のリスナー嗜好の違いがはっきりと浮かび上がります。
+
+- **韓国——RESCENEの国内躍進：** 中堅レーベル発のガールズグループ**RESCENE**が韓国国内の聴取トレンドを牽引し、夢幻的でメロディ重視のポップを好む国内リスナーの志向を映し出しました。
+- **中国——aespaの未来的支配力：** SMエンターテインメントの**aespa**が中国の指標でトップに立ち、高度なコンセプト・ビジュアル、メタリックなシンセサウンド、力強いパフォーマンスがデジタル上で圧倒的な支持を集めました。
+- **日本——世代を超えた強固なファンダム：** BTSに対する日本の途切れない日次支持は、継続的なツアー活動と多世代ファン層が世界第2位の音楽市場を支えている実態を裏付けています。
+
+2027年のカムバックを計画するK-POPレーベルにとって、MelonのGlobal-Kチャート分析は明確な戦略的示唆を与えています。東アジアを制するには画一的なプロモーションではなく、性格の異なる3つのリスナー生態系をそれぞれ攻略することが不可欠となっています。
 
 <!-- es -->
 
-Los datos de 143 días del ***Global-K Chart*** de **Melon** (Corea, China y Japón) revelan la diversidad del K-Pop en Asia Oriental: **BTS** lideró 59 días en el ranking combinado (y todos los días en Line Music de Japón), mientras **RESCENE** encabezó las preferencias en Corea del Sur y **aespa** reinó en China.
+Los datos de 143 días del ***Global-K Chart*** de **Melon** (Corea, China y Japón) revelan la diversidad del K-Pop en Asia Oriental. Durante años, muchos analistas occidentales trataron a la región como un único bloque homogéneo, pero las métricas combinadas demuestran lo diferenciados que son estos tres mercados estratégicos.
+
+## BTS arrasa en el acumulado y en Line Music de Japón
+
+En lo más alto de la tabla regional se ubicó **BTS**. Tras su regreso con el álbum ***Arirang***, el grupo obtuvo el número 1 diario integrado durante **59 de los 143 días** medidos, impulsado por un dominio absoluto en Japón, donde encabezó **Line Music todos los días** del periodo analizado.
+
+## Tres países, tres gustos claramente distintos
+
+Al observar el desglose nacional más allá del promedio regional, la brecha de preferencias queda al descubierto:
+
+- **Corea del Sur — El impulso local de RESCENE:** El grupo femenino de sello mediano **RESCENE** lideró las tendencias domésticas, reflejando el gusto del público coreano por un pop melódico y de atmósfera soñadora.
+- **China — El reinado futurista de aespa:** **aespa**, de SM Entertainment, encabezó los registros chinos gracias a sus conceptos visuales vanguardistas, producción de sintetizadores metálicos y carisma escénico.
+- **Japón — Lealtad duradera del fandom:** El respaldo diario ininterrumpido a BTS confirma cómo las giras sostenidas y las bases de fans intergeneracionales sostienen al segundo mercado musical del mundo.
+
+Para los sellos que preparan lanzamientos en 2027, el informe de Melon deja una conclusión clara: conquistar Asia Oriental ya no consiste en aplicar una campaña uniforme, sino en dominar tres ecosistemas de oyentes muy distintos.

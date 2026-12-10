@@ -104,12 +104,36 @@ Big 4 대형 기획사의 초대형 컴백이 쏟아지는 11월 차트에서 �
 
 <!-- jp -->
 
-2026年終盤のガールズグループ戦線で最も輝くシンデレラストーリーを描いているのが**RESCENE**です。中小レーベル**THE MUZEエンターテインメント**所属の5人組は、大阪・京セラドームの**2026 MAMA Awards**で**「Best of Next」**を受賞したのに続き、4thミニアルバム***『PULSE』***のタイトル曲**「With」**でSBS**『人気歌謡』複数冠**を達成しました。
+2026年終盤、音楽的アイデンティティがいまもなお巨大資本のマーケティング予算を上回り得るという証明が必要だったとすれば、**RESCENE**がアジア最大級のステージでそれを鮮やかに示してみせました。**THE MUZEエンターテインメント**所属の5人組ガールズグループは、大阪で開催された**2026 MAMA Awards**にて**「Best of Next」**を受賞。さらに4thミニアルバム***『PULSE』***のタイトル曲**「With」**で、SBS**『人気歌謡』複数冠**という快進撃を続けています。
 
-大手事務所の大型カムバックがひしめく11月に、洗練された幻想的ポップサウンドと確かな楽曲力で地上波1位を重ねるRESCENEの躍進は、2027年のさらなる飛躍を強く予感させます。
+## 批評家と地上波チャートの双方を制する躍進
+
+K-POPのBig 4以外のアーティストにとって、地上波音楽番組で1位トロフィーを1度獲得するだけでもキャリアを象徴する節目です。大型リリースがひしめく11月の激戦カレンダーのなかで『人気歌謡』のトロフィーを複数重ね、同時に京セラドームでMAMAの栄冠を受け取ったことは、RESCENEが「隠れた名グループ」から正真正銘のメインストリームの有力候補へ飛躍したことを物語っています。
+
+## 「香り×サウンド」の独自方程式
+
+初期の口コミヒット曲*「LOVE ATTACK」*から『PULSE』収録の*「With」*に至るまで、RESCENEは浮遊感のあるシンセサイザー、澄んだボーカルハーモニー、そして香りをモチーフにした視覚的ストーリーテリングによって、一貫性の高い美学を築いてきました。
+
+- **小手先の流行より一貫性：** ショート動画の流行を追って路線を迷走させるのではなく、カムバックのたびに何度でも聴きたくなる独自の音色を強化しています。
+- **自然なデジタルの持続力：** 一般リスナーの間での高いプレイリスト定着率と口コミが、国内音楽番組での安定したデジタルスコアを支えています。
+- **2027年へのグローバル滑走路：** 2026 MAMAでの注目は、日本や東南アジア、欧米のK-POPコミュニティにおける認知度を一気に高める推進力となっています。
+
+RESCENEの11月の快進撃は、激戦の第5世代ガールズグループ市場において、確かな楽曲力こそが最大の武器であることを証明しています。
 
 <!-- es -->
 
-**RESCENE** protagoniza uno de los grandes triunfos independientes de 2026. El quinteto de **The Muze Entertainment** ganó el premio **"Best of Next"** en los **MAMA Awards 2026** en Osaka y encadena varias victorias en ***Inkigayo*** con **"With"**, sencillo principal de su cuarto miniálbum ***PULSE***.
+Si a finales de 2026 hacía falta una prueba de que la identidad musical todavía puede brillar por encima de los presupuestos de los grandes conglomerados, **RESCENE** acaba de entregarla en los mayores escenarios de Asia. Recién coronado con el premio **"Best of Next"** en los **MAMA Awards 2026** en Osaka, el quinteto femenino de **The Muze Entertainment** extiende una notable racha de múltiples victorias en ***Inkigayo*** de SBS con **"With"**, tema principal de su cuarto miniálbum ***PULSE***.
 
-Gracias a una identidad sonora soñadora y coherente desde *"LOVE ATTACK"* hasta *"With"*, RESCENE demuestra que la calidad musical sigue abriendo puertas frente a los gigantes de la industria.
+## Conquistando tanto a la crítica como a las listas televisivas
+
+Para un grupo fuera de las Big 4 del K-Pop, conseguir un solo trofeo en un programa musical de televisión abierta ya representa un hito decisivo. Acumular varias victorias en *Inkigayo* en medio de un noviembre repleto de lanzamientos —mientras recibían un trofeo MAMA en el Kyocera Dome— demuestra que RESCENE dejó atrás la etiqueta de "joya oculta" para competir de lleno en la escena principal.
+
+## La fórmula "aroma y sonido"
+
+Desde su éxito inicial *"LOVE ATTACK"* hasta *"With"* en *PULSE*, RESCENE ha construido una estética sumamente coherente basada en sintetizadores atmosféricos, armonías vocales luminosas y una narrativa visual inspirada en las fragancias:
+
+- **Consistencia frente a los trucos pasajeros:** Cada regreso refuerza una firma sonora reconocible y adictiva en lugar de cambiar de rumbo para perseguir tendencias fugaces.
+- **Sólido recorrido digital orgánico:** La alta retención en playlists y el boca a boca entre oyentes casuales impulsan sus fuertes puntajes digitales en los programas coreanos.
+- **Impulso global hacia 2027:** El foco de los MAMA 2026 otorga a RESCENE visibilidad inmediata en Japón, el Sudeste Asiático y las comunidades occidentales de K-Pop.
+
+El ascenso de RESCENE en noviembre confirma que, en la competitiva quinta generación femenina, una composición musical inconfundible sigue siendo el gran factor igualador.

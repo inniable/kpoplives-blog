@@ -98,10 +98,44 @@ Paired with **ILLIT** logging a third consecutive week on the U.S. **Billboard 2
 
 <!-- jp -->
 
-2026年11月25日、第4世代を代表するK-POPボーイズグループが日本市場で圧倒的な存在感を放ちました。**Stray Kids**が日本ミニアルバム***『SUIATSU』***を発売し迫力のミュージックビデオを公開した一方、**TOMORROW X TOGETHER（TXT）**は9thミニアルバム***『PERFECT STORM』***で**オリコン週間アルバム15作連続1位**（韓国初動172万枚超）という歴史的記録を樹立しました。
+日本のフィジカルおよびストリーミングチャートは、年末のK-POP勢にとって依然として最重要の主戦場です。**2026年11月25日**、第4世代を代表する2組のボーイズグループがその理由を鮮やかに証明しました。
 
-米国ビルボード200で3週連続チャートインを続けるILLITの健闘とも相まって、年末のK-POPは日米両市場で力強い成長軌道を描いています。
+## Stray Kids、日本ミニアルバム『SUIATSU』をリリース
+
+メンバーのフィリックスが韓国政府のグローバルキャンペーン『2026韓服ウェーブ』の顔を務めるなど濃密な11月のスケジュールを締めくくる形で、**Stray Kids**は11月25日に日本ニューミニアルバム***『SUIATSU』***を公式リリースし、力強い公式ミュージックビデオも公開しました。
+
+- **日本のSTAYに向けた年末作：** 膨大な日本のSTAYファンダムに向けて制作された本作は、Stray Kidsならではの圧倒的な音圧とエネルギッシュなアイデンティティをそのまま年末商戦のウィンドウへと送り込みます。
+- **映像との連動展開：** Stray Kids Japan Official YouTubeチャンネルでのMV公開により、リリース当日から高い話題性を確保しています。
+
+## TXT、オリコン週間15作連続1位の歴史的快挙
+
+同じ集計サイクルで、**TOMORROW X TOGETHER（TXT）**は記念碑的なマイルストーンを達成しました。
+
+- **15作連続オリコン首位：** 9thミニアルバム***『PERFECT STORM』***が日本の**オリコン週間アルバムランキングで15作連続1位**を獲得しました。
+- **韓国でも圧倒的フィジカル記録：** 韓国国内では初動売上**172万枚**を記録し、日韓両市場での盤石な購買力を示しています。
+
+## 12月に向かう日米両輪のモメンタム
+
+同週に**ILLIT**が『BREAK EVEN』で米国**ビルボード200**に3週連続チャートイン（同週メインアルバムチャート唯一のK-POPガールズグループ）を果たしたことも加わり、2026年11月下旬は成熟した二大エンジン市場の姿を浮き彫りにしています。トップアーティストたちが日本での厚いフィジカル支持と北米での長期ストリーミング持久力を同時に実現しています。
 
 <!-- es -->
 
-El 25 de noviembre de 2026 reafirmó el dominio de la cuarta generación del K-Pop en Japón. **Stray Kids** estrenó su miniálbum japonés ***SUIATSU*** junto a su videoclip oficial, mientras **TXT** extendió su histórica racha a **15 números 1 consecutivos en Oricon** con ***PERFECT STORM***, que además superó 1,72 millones de copias en Corea durante su primera semana.
+Las listas de ventas físicas y streaming de Japón siguen siendo uno de los terrenos más sólidos para el K-Pop en la recta final del año, y el **25 de noviembre de 2026**, dos potencias masculinas de la cuarta generación lo dejaron claro.
+
+## Stray Kids estrena su miniálbum japonés 'SUIATSU'
+
+Cerrando un intenso calendario de noviembre —en el que Felix también protagonizó la campaña global *2026 Hanbok Wave*—, **Stray Kids** lanzó oficialmente el 25 de noviembre su nuevo miniálbum japonés ***SUIATSU*** junto a un contundente videoclip oficial.
+
+- **Pensado para su público en Japón:** Creado específicamente para su enorme base de fans japonesa (STAY), el lanzamiento traslada la identidad sonora intensa y característica del grupo directamente a la temporada comercial navideña.
+- **Impulso audiovisual:** El videoclip publicado en Stray Kids Japan Official YouTube acompaña el estreno desde el primer día.
+
+## TXT alcanza su histórico 15.º número 1 consecutivo en Oricon
+
+En el mismo ciclo de listas, **TOMORROW X TOGETHER (TXT)** consolidó un hito extraordinario en el mercado asiático:
+
+- **Racha récord en Japón:** Su noveno miniálbum, ***PERFECT STORM***, logró el **15.º número 1 consecutivo en la lista semanal de álbumes de Oricon**.
+- **Solidez en Corea:** A esa marca se suman **1,72 millones de copias vendidas** en su primera semana en Corea del Sur.
+
+## Doble motor de crecimiento rumbo a diciembre
+
+Sumado a la tercera semana consecutiva de **ILLIT** en el **Billboard 200** de Estados Unidos con *BREAK EVEN* (como único grupo femenino de K-Pop en la lista principal esa semana), el cierre de noviembre de 2026 refleja un mercado maduro de doble motor: los principales actos combinan una lealtad física masiva en Japón con permanencia sostenida en streaming en Norteamérica.

@@ -80,20 +80,45 @@ Hosting an anniversary pop-up right inside the agency's landmark headquarters re
 
 <!-- ko -->
 
-2026 MAMA Awards에서 **'RedRed'**로 올해의 노래 대상을 거머쥐며 올해 최대 파란을 일으킨 **빅히트 뮤직** 신예 보이그룹 **CORTIS(코르티스)**가 수상의 기쁨을 팬들과 직접 나누는 오프라인 축제를 엽니다.
+**2026 MAMA Awards**에서 **'RedRed'**로 올해의 노래 대상을 거머쥐며 올해 최대 파란 중 하나를 일으킨 **빅히트 뮤직(BigHit Music)** 신예 보이그룹 **CORTIS(코르티스)**가 일주일도 지나지 않아 팬들을 소속사의 본거지로 초대합니다.
 
-### 용산 하이브 사옥 1층에서 만나는 팬덤 1주년
+## 하이브 사옥에서 맞이하는 팬덤 1주년
 
-빅히트 뮤직은 **2026년 12월 1일부터 6일까지** 서울 용산 **하이브(HYBE) 사옥 1층**에서 ***'COER 1st Anniversary POP-UP'***을 개최한다고 공식 발표했습니다. 공식 팬덤 1주년을 기념하는 이번 공간에서는 **멤버들이 직접 디자인에 참여한 굿즈**와 새롭게 선보이는 **스페셜 협업 캐릭터**가 팬들을 맞이합니다.
+빅히트 뮤직은 **2026년 12월 1일부터 6일까지** 서울 용산 **하이브(HYBE) 사옥 1층**에서 ***'COER 1st Anniversary POP-UP'***을 개최한다고 공식 발표했습니다. 이번 팝업은 팀의 공식 팬덤 탄생 1주년을 기념하는 오프라인 이벤트로 마련되었습니다.
 
-### 시상식 화제성을 코어 팬덤 결속으로
+- **멤버 참여형 한정 굿즈:** 팬들의 소장 가치를 높이기 위해 CORTIS 멤버들이 직접 디자인에 참여한 다채로운 공식 머천다이즈가 현장에서 공개됩니다.
+- **스페셜 협업 캐릭터:** 팬덤 1주년을 맞아 새롭게 선보이는 특별 협업 캐릭터도 함께 공개되어 컬렉터와 글로벌 팬들의 높은 관심이 예상됩니다.
 
-대형 시상식 대상 수상 직후 소속사 사옥 1층을 팬들을 위한 체험형 기념 공간으로 개방하는 행보는, 디지털 히트와 수상의 열기를 곧바로 오프라인 팬덤 충성도로 전환하는 하이브식 루키 브랜딩의 정수를 보여줍니다.
+## 시상식 화제성을 오프라인 커뮤니티와 팬덤 충성도로
+
+소속사를 대표하는 랜드마크 사옥 1층에서 직접 1주년 팝업을 여는 행보는, 바이럴 디지털 히트곡과 대형 시상식 대상 트로피의 화제성을 곧바로 만지고 공유할 수 있는 오프라인 팬 공간으로 전환하는 하이브 특유의 신인 육성 전략을 잘 보여줍니다. 12월 초 서울을 찾는 해외 K-POP 팬들에게도 용산 하이브 로비는 또 한 번 필수 순례 코스로 자리매김할 전망입니다.
 
 <!-- jp -->
 
-2026 MAMA Awardsで「RedRed」が今年の歌に輝いたBigHit Musicの新星**CORTIS**が、**12月1日〜6日**にソウル・龍山の**HYBE本社1階**で***『COER 1st Anniversary POP-UP』***を開催します。メンバー自身のデザインによるグッズや特別コラボキャラクターを通じ、大賞受賞の熱気をそのままファンダムとの絆へ昇華させます。
+**2026 MAMA Awards**で**「RedRed」**が今年の歌（Song of the Year）を受賞し、今年最大のサプライズのひとつを巻き起こした**BigHit Music**の注目ボーイズグループ**CORTIS**が、受賞から1週間も経たないうちにファンを所属事務所のホームグラウンドへと招きます。
+
+## HYBE本社で祝うファンダム1周年
+
+BigHit Musicは、**2026年12月1日から6日まで**ソウル・龍山の**HYBE本社1階**にて***『COER 1st Anniversary POP-UP』***を開催すると公式発表しました。グループの公式ファンダム誕生1周年を祝う今回のポップアップでは、コレクターやファンの心をつかむ特別なアイテムや企画が用意されています。
+
+- **メンバーデザインの限定グッズ：** メンバー自身がデザインを手掛けた特別グッズがラインナップされ、ファンにとって記念性の高い公式限定アイテムが会場に勢揃いします。
+- **特別コラボキャラクターの公開：** 公式ファンダム1周年企画に合わせて新たに制作されたスペシャルコラボキャラクターも披露され、コレクターやファンの間で大きな注目を集めています。
+
+## 授賞式の熱狂をリアルなコミュニティの絆へ
+
+所属事務所を象徴するランドマークである本社の1階ロビーを開放して記念ポップアップを実施する動きは、デジタルでのバイラルヒットや大型授賞式での栄冠を、即座に触れて共有できるリアルなファン空間へと結びつけるHYBEならではのルーキー育成戦略を鮮明に映し出しています。12月初旬にソウルを訪れる海外ファンにとっても、龍山のHYBE本社は再び外せないK-POPの聖地となりそうです。
 
 <!-- es -->
 
-Días después de sorprender ganando Canción del Año con **"RedRed"** en los MAMA 2026, **CORTIS** (BigHit Music) abrirá el ***"COER 1st Anniversary POP-UP"*** del **1 al 6 de diciembre** en la sede de **HYBE** en Seúl, con productos diseñados por los integrantes y un personaje especial para celebrar su primer año junto a los fans.
+Menos de una semana después de protagonizar una de las mayores sorpresas del año al ganar Canción del Año con **"RedRed"** en los **MAMA Awards 2026**, el grupo revelación de **BigHit Music**, **CORTIS**, invita a sus seguidores directamente a su casa matriz.
+
+## Celebrando su primer aniversario en la sede de HYBE
+
+BigHit Music anunció oficialmente el ***"COER 1st Anniversary POP-UP"***, que abrirá sus puertas del **1 al 6 de diciembre de 2026** en la planta baja de la sede central de **HYBE** en Yongsan, Seúl. Pensado para conmemorar el primer aniversario del fandom oficial del grupo, el espacio reunirá atractivos pensados para coleccionistas:
+
+- **Mercancía diseñada por los integrantes:** Los propios miembros de CORTIS participaron en el diseño de los artículos exclusivos disponibles durante la semana del evento.
+- **Personaje colaborativo especial:** La tienda temporal presentará además un nuevo personaje de colaboración creado especialmente para celebrar este primer año junto a la comunidad.
+
+## Convertir el impacto de los premios en comunidad física
+
+Organizar un pop-up de aniversario dentro de la emblemática sede de la agencia refleja la estrategia característica de HYBE para impulsar a sus nuevos talentos: transformar el éxito digital y los trofeos en experiencias tangibles y compartibles que fortalecen la lealtad del fandom. Para los fans internacionales que visiten Seúl a comienzos de diciembre, el vestíbulo de HYBE volverá a ser una parada imprescindible.

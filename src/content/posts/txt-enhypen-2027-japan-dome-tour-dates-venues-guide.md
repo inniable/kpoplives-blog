@@ -84,52 +84,73 @@ Winter 2026–2027 belongs to 4th-generation dome powerhouses in Japan, with bot
 
 <!-- ko -->
 
-2026년 12월부터 2027년 2월까지 일본 4대 돔을 뜨겁게 달굴 **TXT**와 **엔하이픈(ENHYPEN)**의 일본 돔 투어 일정을 정리했습니다.
+2026년 겨울부터 2027년 초까지 일본 대형 공연장은 4세대 K-POP 돔 투어 강자들이 주도합니다. **투모로우바이투게더(TXT)**의 `<STEAL THE WIND>` 투어와 **엔하이픈(ENHYPEN)**의 `'BLOOD SAGA'` 투어가 모두 2026년 12월부터 2027년 2월 사이 도쿄·오사카·후쿠오카·나고야 일본 4대 돔 일정을 확정했습니다.
 
-## TXT — `<STEAL THE WIND>` 일본 돔 투어
-- **후쿠오카 (미즈호 PayPay 돔):** 2026년 12월 19일(토) ~ 20일(일)
-- **도쿄 (도쿄돔):** 2027년 1월 7일(목) ~ 8일(금)
-- **오사카 (교세라 돔):** 2027년 1월 30일(토) ~ 31일(일)
-- **아이치 (반테린 돔 나고야):** 2027년 2월 20일(토) ~ 21일(일)
+## TXT — `<STEAL THE WIND>` 일본 4대 돔 일정
 
-## ENHYPEN — `'BLOOD SAGA'` 일본 돔 투어
-- **도쿄 (도쿄돔):** 2026년 12월 1일(화) ~ 2일(수)
-- **아이치 (반테린 돔 나고야):** 2026년 12월 26일(토) ~ 27일(일)
-- **후쿠오카 (미즈호 PayPay 돔):** 2027년 2월 6일(토) ~ 7일(일)
-- **오사카 (교세라 돔):** 2027년 2월 19일(금) ~ 20일(토)
+- **후쿠오카 (미즈호 PayPay 돔 후쿠오카):** 2026년 12월 19일(토) ~ 12월 20일(일)
+- **도쿄 (도쿄돔):** 2027년 1월 7일(목) ~ 1월 8일(금)
+- **오사카 (교세라 돔 오사카):** 2027년 1월 30일(토) ~ 1월 31일(일)
+- **아이치·나고야 (반테린 돔 나고야):** 2027년 2월 20일(토) ~ 2월 21일(일)
+
+## ENHYPEN — `'BLOOD SAGA'` 일본 4대 돔 일정
+
+- **도쿄 (도쿄돔):** 2026년 12월 1일(화) ~ 12월 2일(수)
+- **아이치·나고야 (반테린 돔 나고야):** 2026년 12월 26일(토) ~ 12월 27일(일)
+- **후쿠오카 (미즈호 PayPay 돔 후쿠오카):** 2027년 2월 6일(토) ~ 2월 7일(일)
+- **오사카 (교세라 돔 오사카):** 2027년 2월 19일(금) ~ 2월 20일(토)
+
+## 2026~2027 겨울 일본 돔 투어 핵심 관전 포인트
+
+- **동일 4대 거점 순회:** 두 팀 모두 도쿄돔, 교세라 돔 오사카, 미즈호 PayPay 돔 후쿠오카, 반테린 돔 나고야 등 일본 4개 핵심 돔을 각 도시 2회씩 순회합니다.
+- **연말·신년 릴레이 흥행:** 12월 1~2일 엔하이픈의 도쿄돔 포문을 시작으로 12월 중·하순 후쿠오카·나고야 공연이 이어지고, 2027년 1~2월에는 양 팀이 도쿄·오사카·후쿠오카·나고야를 오가며 겨울 시즌을 완성합니다.
 
 <!-- jp -->
 
-2026年12月から2027年2月にかけて開催される**TOMORROW X TOGETHER（TXT）**と**ENHYPEN**の日本4大ドームツアー日程一覧です。
+2026年冬から2027年初頭にかけての日本公演シーンは、第4世代K-POPのドーム級グループが主役を担います。**TOMORROW X TOGETHER（TXT）**の`<STEAL THE WIND>`と**ENHYPEN**の`'BLOOD SAGA'`が、いずれも2026年12月から2027年2月にかけて東京・大阪・福岡・名古屋の日本4大ドームツアー日程を確定させました。
 
-## TXT『WORLD TOUR <STEAL THE WIND> IN JAPAN』
+## TXT『WORLD TOUR <STEAL THE WIND> IN JAPAN』日程・会場
+
 | 都市 | 会場 | 日程 |
 | :--- | :--- | :--- |
 | **福岡** | みずほPayPayドーム福岡 | 2026年12月19日（土）・20日（日） |
 | **東京** | 東京ドーム | 2027年1月7日（木）・8日（金） |
 | **大阪** | 京セラドーム大阪 | 2027年1月30日（土）・31日（日） |
-| **愛知** | バンテリンドーム ナゴヤ | 2027年2月20日（土）・21日（日） |
+| **愛知（名古屋）** | バンテリンドーム ナゴヤ | 2027年2月20日（土）・21日（日） |
 
-## ENHYPEN『WORLD TOUR 'BLOOD SAGA' IN JAPAN』
+## ENHYPEN『WORLD TOUR 'BLOOD SAGA' IN JAPAN』日程・会場
+
 | 都市 | 会場 | 日程 |
 | :--- | :--- | :--- |
 | **東京** | 東京ドーム | 2026年12月1日（火）・2日（水） |
-| **愛知** | バンテリンドーム ナゴヤ | 2026年12月26日（土）・27日（日） |
+| **愛知（名古屋）** | バンテリンドーム ナゴヤ | 2026年12月26日（土）・27日（日） |
 | **福岡** | みずほPayPayドーム福岡 | 2027年2月6日（土）・7日（日） |
 | **大阪** | 京セラドーム大阪 | 2027年2月19日（金）・20日（土） |
 
+## 2026〜2027年冬ドームツアーのポイント
+
+- **同一4大ドームでの開催：** 両グループともに東京ドーム、京セラドーム大阪、みずほPayPayドーム福岡、バンテリンドーム ナゴヤの4会場で各都市2日間公演を実施します。
+- **年末から2月までの連続スケジュール：** 12月1日・2日のENHYPEN東京ドーム公演を皮切りに、年末の福岡・名古屋公演を経て、2027年1月・2月の最終公演まで日本の冬を彩ります。
+
 <!-- es -->
 
-**TXT** y **ENHYPEN** lideran la temporada invernal de estadios domo en Japón entre diciembre de 2026 y febrero de 2027.
+La temporada invernal de 2026–2027 pertenece a las grandes potencias de la cuarta generación del K-Pop en los estadios domo de Japón. Tanto **TOMORROW X TOGETHER (TXT)** con `<STEAL THE WIND>` como **ENHYPEN** con `'BLOOD SAGA'` han confirmado recorridos de cuatro ciudades entre diciembre de 2026 y febrero de 2027.
 
-## TXT — `<STEAL THE WIND>` en Japón
-- **Fukuoka (Mizuho PayPay Dome):** 19 y 20 de diciembre de 2026
-- **Tokio (Tokyo Dome):** 7 y 8 de enero de 2027
-- **Osaka (Kyocera Dome):** 30 y 31 de enero de 2027
-- **Nagoya (Vantelin Dome):** 20 y 21 de febrero de 2027
+## TOMORROW X TOGETHER — `<STEAL THE WIND>` en Japón
+
+- **Fukuoka (Mizuho PayPay Dome Fukuoka):** 19 (sáb) y 20 (dom) de diciembre de 2026
+- **Tokio (Tokyo Dome):** 7 (jue) y 8 (vie) de enero de 2027
+- **Osaka (Kyocera Dome Osaka):** 30 (sáb) y 31 (dom) de enero de 2027
+- **Aichi / Nagoya (Vantelin Dome Nagoya):** 20 (sáb) y 21 (dom) de febrero de 2027
 
 ## ENHYPEN — `'BLOOD SAGA'` en Japón
-- **Tokio (Tokyo Dome):** 1 y 2 de diciembre de 2026
-- **Nagoya (Vantelin Dome):** 26 y 27 de diciembre de 2026
-- **Fukuoka (Mizuho PayPay Dome):** 6 y 7 de febrero de 2027
-- **Osaka (Kyocera Dome):** 19 y 20 de febrero de 2027
+
+- **Tokio (Tokyo Dome):** 1 (mar) y 2 (mié) de diciembre de 2026
+- **Aichi / Nagoya (Vantelin Dome Nagoya):** 26 (sáb) y 27 (dom) de diciembre de 2026
+- **Fukuoka (Mizuho PayPay Dome Fukuoka):** 6 (sáb) y 7 (dom) de febrero de 2027
+- **Osaka (Kyocera Dome Osaka):** 19 (vie) y 20 (sáb) de febrero de 2027
+
+## Claves del calendario domo 2026–2027
+
+- **Cuatro sedes emblemáticas compartidas:** Ambos grupos visitarán Tokyo Dome, Kyocera Dome Osaka, Mizuho PayPay Dome Fukuoka y Vantelin Dome Nagoya con dos fechas en cada ciudad.
+- **Continuidad de diciembre a febrero:** ENHYPEN abre el ciclo en Tokio los días 1 y 2 de diciembre de 2026, mientras TXT cierra su ruta en Nagoya el 20 y 21 de febrero de 2027.

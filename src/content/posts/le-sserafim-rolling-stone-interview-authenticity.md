@@ -80,20 +80,45 @@ For global pop audiences accustomed to candid Western pop stars, vulnerability b
 
 <!-- ko -->
 
-4세대 K-POP 걸그룹 가운데 **르세라핌(LE SSERAFIM)**만큼 글로벌 SNS 시대의 극단적인 스포트라이트와 악성 여론의 파도를 정면으로 맞은 팀도 드뭅니다. 2026년 11월 하순 공개된 미국 유력 음악지 **롤링스톤(Rolling Stone)**과의 솔직한 인터뷰에서 멤버들은 그 치열했던 시간을 통과한 뒤 찾아온 단단한 변화—**"온라인 악플에서 벗어나 예술적 성취와 진정성에 집중하기로 했다"**는 메시지를 전했습니다.
+4세대 K-POP 걸그룹 가운데 **르세라핌(LE SSERAFIM)**만큼 현대 인터넷 문화의 극심한 반동을 정면으로 겪은 팀도 드뭅니다. 바이럴을 탄 대형 페스티벌 관련 기사부터 집요한 소셜미디어 악성 여론 공세까지 숱한 파고를 지나온 5인조 그룹은, 2026년 11월 말 미국 ***롤링스톤(Rolling Stone)***과의 솔직한 인터뷰에서 그 시선을 정면으로 마주하며 의식적인 태도 변화를 밝혔습니다. 바로 **온라인 악플을 내려놓고 오직 예술적 성취와 진정성에 집중하기로 했다**는 선언입니다.
 
-### 침묵 대신 주체적 언어로 답하는 4세대
+## 서사의 주도권을 되찾다
 
-과거 K-POP 아이돌이 악성 댓글 앞에서도 침묵하거나 완벽한 모습만 보이도록 요구받았다면, 르세라핌이 서구 대표 음악 매체를 통해 온라인 비난에 흔들리지 않겠다는 내면의 기준을 당당히 밝힌 것은 의미 있는 전환점입니다.
+사이버 불링 앞에서도 아이돌이 침묵을 지키도록 길러지던 산업 관행을 돌아보면, 르세라핌이 서구 대표 음악 매체를 통해 담담하고 분명하게 입장을 밝힌 것은 의미 있는 문화적 진화입니다. 멤버들은 온라인상의 적대감이 존재하지 않는 척 외면하거나 댓글 창에 휘둘려 다음 창작 방향을 정하는 대신, 최근의 성장을 다음과 같은 기준으로 설명했습니다.
 
-### 완벽함보다 오래가는 '진정성의 힘'
+- **내부적 예술 기준 확립:** 외부의 소음이 아닌 스스로 납득할 수 있는 음악적 완성도와 퍼포먼스 성장을 중심에 두었습니다.
+- **리스너와의 솔직한 연결:** 꾸며낸 완벽함보다 음악을 듣는 팬들과 진심으로 교감하는 태도를 선택했습니다.
 
-글로벌 팝 리스너들은 흠 없는 이미지보다 상처를 딛고 성장하는 아티스트의 솔직함에 훨씬 깊게 공감합니다. `'FEARLESS'`라는 팀의 정체성을 실제 내면의 회복 탄력성으로 증명해 낸 르세라핌의 이번 고백은, 앞으로 펼쳐질 다음 챕터에 더욱 단단한 신뢰를 더하고 있습니다.
+## 완벽함보다 멀리 가는 '진정성의 힘'
+
+솔직한 서구 팝스타들에게 익숙한 글로벌 팝 관객에게는 매끈한 홍보 문구보다 상처와 회복을 드러내는 용기가 더 깊은 충성도를 만듭니다. `'I'm Fearless'`라는 팀의 정체성을 현실의 정서적 회복 탄력성과 맞물리게 한 르세라핌은, 격동의 시기를 다음 글로벌 시대를 여는 단단한 토대로 바꾸어 놓고 있습니다.
 
 <!-- jp -->
 
-SNS時代の激しい称賛と批判の波を正面から受け止めてきた**LE SSERAFIM**が、米音楽誌**『ローリングストーン』**のインタビューで率直な胸の内を明かしました。メンバーは「ネット上の悪意ある中傷に心を奪われる段階は乗り越えた」と語り、これからはアーティストとしての充実感と誠実な表現に集中する決意を示しています。完璧さ以上に等身大のレジリエンスが共感を呼ぶ現代、彼女たちの言葉は世界中のファンに強い印象を残しました。
+第4世代K-POPグループの中でも、バイラルなフェスティバルをめぐる見出しから容赦ないSNS上の集中批判まで、現代のインターネット文化がもたらす激しい反動を**LE SSERAFIM**ほど正面から経験してきたグループは多くありません。2026年11月下旬に掲載された米音楽誌***『ローリングストーン』***の率直なインタビューで、5人組はその厳しい視線に真正面から向き合い、**「ネット上のヘイトを手放し、芸術的充実感と誠実さに真っすぐ集中する」**という意識的な思考の転換を明かしました。
+
+## 物語の主導権を自ら取り戻す
+
+サイバーブリングやネット中傷に直面してもアイドルが沈黙を保つよう訓練されてきた従来の業界において、LE SSERAFIMが欧米を代表する音楽メディアに対し率直な言葉で語ったことは意義深い文化的進化を示しています。メンバーはインターネット上の敵意を存在しないものとして無視したり、コメント欄の反応に次のクリエイティブな一歩を左右されたりするのではなく、近年の変化を以下の明確な軸で語りました。
+
+- **内発的な芸術基準の重視：** 外部の雑音ではなく、自らの音楽的納得感とアーティストとしての成長を判断の中心に据えています。
+- **リスナーとの誠実な対話：** 取り繕った態度ではなく、音楽を通じて聴き手と正直につながり続ける姿勢を強調しました。
+
+## 完璧さよりも遠くへ届く「誠実さの力」
+
+率直な欧米のポップスターの言葉に慣れた世界のポップ音楽ファンにとって、洗練された広報用スクリプトよりも弱さや葛藤を語る姿こそが深い忠誠心を育みます。「I'm Fearless」というグループのブランドを現実世界の精神的レジリエンスと結びつけたLE SSERAFIMは、激動の時期を次なるグローバル時代を築く確かな礎へと変えつつあります。
 
 <!-- es -->
 
-En una entrevista sincera con ***Rolling Stone***, **LE SSERAFIM** reflexionó sobre cómo atravesó intensas oleadas de críticas en redes sociales. El quinteto explicó que ha decidido dejar atrás el peso del odio digital para enfocarse en la plenitud creativa y la autenticidad, consolidando una madurez artística que conecta profundamente con el público global.
+Pocos grupos de la cuarta generación del K-Pop han experimentado los vaivenes de la cultura digital moderna con tanta intensidad como **LE SSERAFIM**, desde titulares virales en festivales hasta oleadas implacables de ataques en redes sociales. En una entrevista franca publicada a finales de noviembre de 2026 en ***Rolling Stone***, el quinteto abordó ese escrutinio de frente y reveló un cambio deliberado de mentalidad: **dejar atrás el odio en línea para concentrarse de lleno en la plenitud artística y la autenticidad**.
+
+## Recuperar el control del relato
+
+En una industria donde históricamente se esperaba que los idols guardaran silencio ante el ciberacoso, la disposición de LE SSERAFIM a hablar sin rodeos en una cabecera musical occidental clave marca una evolución cultural relevante. Lejos de fingir que la hostilidad no existe o permitir que las secciones de comentarios dicten su siguiente paso creativo, las integrantes explicaron su proceso desde dos ejes claros:
+
+- **Estándares artísticos propios:** Priorizan la satisfacción creativa y el crecimiento real sobre la aprobación unánime en internet.
+- **Conexión honesta con el público:** Apuestan por un vínculo transparente con quienes escuchan su música.
+
+## Por qué la autenticidad llega más lejos que la perfección
+
+Para las audiencias globales habituadas a estrellas pop occidentales sinceras, mostrar vulnerabilidad genera una lealtad más profunda que cualquier guion pulido. Al alinear su identidad (*"I'm Fearless"*) con una resiliencia emocional genuina, LE SSERAFIM transforma una etapa turbulenta en la base de su próxima era internacional.

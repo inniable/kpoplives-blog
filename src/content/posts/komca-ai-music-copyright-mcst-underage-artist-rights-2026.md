@@ -96,12 +96,40 @@ K-POP이 글로벌 팝 수출과 AI 엔터테크의 최전선에 서 있는 만�
 
 <!-- jp -->
 
-生成AIが音楽制作の現場を大きく変える中、韓国は**人間の著作権保護・デジタル肖像権・未成年アーティストの福祉**をめぐり、世界に先駆けたルール整備を進めています。
+生成AIが世界の音楽制作の現場を大きく変える中、韓国はどのエンターテインメント市場よりも速いスピードで、**人間の創作者による著作者性・デジタル肖像権・未成年パフォーマーの福祉**に関する明確な法的ルールの整備を進めています。
 
-**韓国音楽著作権協会（KOMCA）**は新規楽曲登録時にAI使用の有無と人間の実質的寄与を厳格に審査し、虚偽申告には印税凍結などの制裁を科す体制を強化。さらに**文化体育観光部**は未成年パフォーマーの実態調査と、契約終了後のAI音声・肖像権を巡る標準契約の見直しを進めています。K-POPの法整備は今後の国際基準のモデルケースとして注目されています。
+## KOMCAによるAI透明性と人間寄与の厳格審査
+
+韓国の現行著作権法では、著作権は「人間の思想および感情を表現した創作物」を保護対象としており、100% AIによって生成された楽曲は印税分配の対象になりません。生成音楽プラットフォームの急拡大を受けてこの境界を徹底するため、**韓国音楽著作権協会（KOMCA）**は新規楽曲登録時に厳格な確認手続きを導入しました。
+
+- **人間寄与の証明とAI使用の開示義務：** 登録申請者は人間による創作的寄与を証明し、制作過程でAIを補助的に使用した場合（過半が人間の創作であるケースを含む）は使用したツールやプロンプトまで透明に開示する必要があります。
+- **虚偽申告への厳罰：** AIの利用を隠蔽したり虚偽の申告を行ったりした場合、即時の印税支払い凍結、既払い分の返還請求（クローバック）、および協会による制裁措置が科されます。
+
+## 未成年アーティスト保護と契約終了後のAI音声権
+
+政策レベルでは、*ジャパンタイムズ*やブルームバーグなどの海外メディアが報じた通り、韓国の**文化体育観光部（MCST）**が未成年パフォーマーを対象とした業界横断の包括的な福祉実態調査を推進しています。
+
+- **労働環境とメンタルヘルスの保護：** 労働時間や心身のケアに関する安全基準の点検が業界全体で進められています。
+- **契約終了後のデジタル複製権の見直し：** 規制当局は標準専属契約書における契約終了後の氏名・肖像・AI音声複製権に関する条項を精査しており、若手アーティストが自身の声の永続的なデジタルクローン権まで手放すことがないよう制度的歯止めを検討しています。
+
+K-POPがグローバルなポップ輸出とAIエンターテインメント技術の最前線に位置しているからこそ、2026年後半にソウルで策定される法的枠組みは、ロサンゼルスから東京に至る世界のレコード会社や法整備担当者から注視されています。
 
 <!-- es -->
 
-Mientras la inteligencia artificial generativa transforma la producción musical, Corea del Sur lidera la creación de reglas claras sobre **autoría humana, derechos de voz digital y bienestar de artistas menores**.
+Mientras la inteligencia artificial generativa transforma la producción musical a nivel mundial, Corea del Sur avanza más rápido que casi cualquier otro mercado del entretenimiento para establecer reglas claras sobre **autoría humana, derechos de imagen digital y bienestar de artistas menores de edad**.
 
-La asociación **KOMCA** exige declaraciones estrictas sobre el uso de IA y contribución humana al registrar obras —congelando regalías ante omisiones—, mientras el **Ministerio de Cultura** impulsa encuestas integrales de bienestar para menores y revisa las cláusulas contractuales sobre clonación digital de voz e imagen.
+## La línea firme de KOMCA sobre transparencia e IA
+
+Bajo la Ley de Derechos de Autor de Corea del Sur, el copyright protege únicamente expresiones creativas del pensamiento y la emoción humanos, lo que significa que las pistas generadas en un 100 % por IA no califican para el reparto de regalías. Para hacer cumplir ese límite ante el auge de plataformas musicales generativas, la **Asociación de Derechos de Autor Musicales de Corea (KOMCA)** implementó estrictas normas de verificación en sus registros:
+
+- **Certificación de autoría humana y declaración de uso:** Quienes solicitan el registro deben acreditar autoría humana sustancial y declarar con transparencia cualquier asistencia de IA —incluyendo herramientas y *prompts* cuando se emplee como apoyo junto a una creación mayoritariamente humana—.
+- **Sanciones ante omisiones:** Ocultar el uso de IA conlleva de inmediato la congelación de regalías, la devolución de montos cobrados y sanciones internas de la asociación.
+
+## Protección a artistas menores y derechos de voz tras el contrato
+
+En el ámbito de políticas públicas, medios internacionales como *The Japan Times* y Bloomberg destacaron que el **Ministerio de Cultura, Deportes y Turismo (MCST)** de Corea del Sur impulsa encuestas integrales de bienestar en toda la industria para artistas menores de edad.
+
+- **Jornadas laborales y salud mental:** La revisión oficial abarca condiciones de trabajo, horarios y salvaguardas psicológicas para jóvenes intérpretes.
+- **Límites a la clonación digital poscontrato:** Los reguladores examinan las cláusulas de los contratos exclusivos estándar sobre el uso del nombre, la imagen y la replicación vocal mediante IA tras finalizar el contrato, evitando que los artistas jóvenes cedan clones digitales perpetuos de su voz.
+
+Al operar el K-Pop en la vanguardia tanto de las exportaciones musicales globales como de la tecnología de entretenimiento con IA, el marco legal que Seúl redacta a finales de 2026 es seguido de cerca por discográficas y legisladores desde Los Ángeles hasta Tokio.

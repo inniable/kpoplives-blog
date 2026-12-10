@@ -96,8 +96,40 @@ WM엔터테인먼트 소속 **온앤오프(ONF)**는 **12월 2일** 발매되는
 
 <!-- jp -->
 
-年末の大型リリースが集中する中、中堅ボーイズグループの**ONF**と**DKB**が巧みな差別化戦略で注目を集めています。WMエンターテインメントの**ONF**は、第1世代の名曲Fin.K.Lの「White」をリメイクした冬スペシャル盤**『White』**（12月2日発売）の心温まるティーザーを公開。一方、Braveエンターテインメントの**DKB**は**11月25日**に日本1stフルアルバム**『1 or 8』**を発売し、日本でのライブ・ファンダム基盤をさらに強化しています。
+11月下旬から12月にかけてのK-POPリリースカレンダーは、年末授賞式やBig 4（大手4社）のホリデー企画がひしめく激戦期です。そんな喧騒のなかでも、実力派の中堅ボーイズグループである**ONF**と**DKB**は、的確なポジショニングによって独自の存在感を際立たせています。
+
+## ONF、第1世代の名曲「White」を温かく再構築
+
+11月25日、WMエンターテインメント所属の**ONF**は、**12月2日**にリリース予定の冬スペシャルアルバム***『White』***に向けて、居心地のよいクリスマス・ホームパーティーをコンセプトにしたティーザーを公開しました。今作は第1世代レジェンド**Fin.K.L**の象徴的なウィンターアンセムのリメイクです。
+
+- **世代を超えたノスタルジー：** 誰もが知る冬の定番曲に、ONFならではの緻密で演劇的なボーカルアレンジを掛け合わせています。
+- **12月プレイリストへの最適化：** 感情豊かなハーモニーと季節感あふれる世界観で、韓国国内の年末ストリーミング需要を的確に捉える構成です。
+
+## DKB、日本1stフルアルバム『1 or 8』で現地基盤を強化
+
+同じ11月25日、Braveエンターテインメントの自主制作パフォーマンスグループ**DKB**は、**日本1stアルバム『1 or 8』**を正式リリースしました。
+
+- **フルアルバムへの本格投資：** 日本語オリジナル・スタジオアルバムを届けることで、熱心な現地ファンとの結びつきを一層深めています。
+- **韓国外での収益サイクル：** 競争が過密な韓国の年末音楽番組サイクルの外側で、冬のショーケースやツアー収益を押し上げる戦略的布石となっています。
+
+米ビルボード200で『BLOW UP』のロングランを続ける**P1Harmony**とともに、ONFとDKBの取り組みは、中堅レーベルが季節性・ボーカル力・ターゲット地域戦略を研ぎ澄ますことで力強く飛躍できることを証明しています。
 
 <!-- es -->
 
-En plena temporada navideña, **ONF** y **DKB** demuestran el ingenio de las agencias medianas. **ONF** adelantó su álbum especial ***White*** (2 de diciembre), una cálida reinterpretación del clásico invernal de Fin.K.L, mientras **DKB** lanzó el **25 de noviembre** su primer álbum japonés ***1 or 8*** para consolidar su base de seguidores en el mercado nipón.
+El final de noviembre y diciembre suelen ser los meses más saturados del calendario del K-Pop, dominados por las ceremonias de premios y los proyectos navideños de las cuatro grandes agencias. Aun así, dos grupos masculinos veteranos de sellos medianos, **ONF** y **DKB**, están demostrando cómo un posicionamiento inteligente permite destacar entre tanto ruido.
+
+## ONF reinventa un clásico invernal de primera generación
+
+El 25 de noviembre, **ONF** (WM Entertainment) presentó los acogedores adelantos de fiesta navideña en casa para su álbum especial de invierno ***White***, cuyo lanzamiento está previsto para el **2 de diciembre**.
+
+- **Nostalgia intergeneracional:** Al reinterpretar el emblemático tema invernal de la legendaria agrupación de primera generación **Fin.K.L.**, ONF une el recuerdo colectivo con su reconocida precisión y teatralidad vocal.
+- **Diseñado para diciembre:** Se trata de una fórmula pensada directamente para conquistar las listas de reproducción navideñas en Corea del Sur.
+
+## DKB sube de nivel en Japón con '1 or 8'
+
+Ese mismo 25 de noviembre, **DKB** —grupo de actuación y autoproducción de Brave Entertainment— publicó su **primer álbum japonés, *1 or 8***.
+
+- **Conexión local profunda:** Apostar por un álbum de estudio completo en japonés fortalece el vínculo con su público fiel en Japón.
+- **Ingresos más allá del circuito coreano:** Esta estrategia impulsa sus presentaciones de invierno y giras fuera del congestionado calendario de programas musicales en Corea.
+
+Junto al sólido recorrido de **P1Harmony** en el Billboard 200 de Estados Unidos con *BLOW UP*, ONF y DKB prueban que las agencias medianas prosperan cuando apuestan por la estacionalidad, el oficio vocal y mercados regionales específicos.

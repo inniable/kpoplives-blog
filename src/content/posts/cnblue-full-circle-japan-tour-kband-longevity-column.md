@@ -92,8 +92,24 @@ FNC엔터테인먼트 소속으로 일본 인디즈 길거리 공연과 소극�
 
 <!-- jp -->
 
-2026年、韓国では次世代バンドの台頭が話題を集めていますが、その礎を築いた**CNBLUE**が東京・愛知・大阪を巡る***『CNBLUE AUTUMN TOUR 2026 -FULL CIRCLE-』***を完走し、揺るがぬライブバンドの真価を示しました。路上ライブやライブハウスから叩き上げた演奏力、自作曲の厚み、そして温かい日本語MCは、これから世界を目指す後輩Kバンドにとって最高の羅針盤であり続けています。
+2026年、韓国の音楽メディアは「Kバンド・ルネサンス」の到来を盛んに報じ、クリエイター発のヒットメーカーQWERやEBS『Hello Rookie』出身の骨太なインディーズ新人の躍進に注目しています。そんな中、11月下旬、ジャンルの草分け的存在である**CNBLUE**が東京・愛知・大阪を巡る***『CNBLUE AUTUMN TOUR 2026 -FULL CIRCLE-』***を完走し、今後控える日本でのコラボステージやドーム公演へと勢いをつけながら、「本物のバンドの長寿」とは何かを静かに示しました。
+
+## アルゴリズムではなく楽器で築いた16年
+
+15年以上前に**FNCエンターテインメント**からデビューしたCNBLUEは、最初からアリーナを埋める存在だったわけではありません。日本の路上ライブやライブハウスで泥臭く腕を磨いた草の根の経験が、現在のツアーDNAに深く刻まれています。
+
+- **バズより深い楽曲カタログ：** 16年間にわたり積み上げてきた自作曲のポップロック・アンセムがあるからこそ、観客は1曲の流行サビだけでなく、ライブ全体を通じた感情的な物語を求めて会場へ足を運びます。
+- **生演奏ならではの化学反応：** 生の演奏力と流暢な日本語MCが一生モノの信頼を生む日本のコンサート文化において、台本のないアンコールのジャム演奏は、同期音源やバッキングトラックでは決して再現できない熱量を生み出します。
+- **2026年の新人バンドへの道標：** 海外での成長を目指す若い韓国バンドにとって、今回の『FULL CIRCLE』完走は、20年続くキャリアへの最短ルートが依然として「楽器を鳴らし、地道にツアーを重ね、毎晩会場を魅了し続けること」であるという力強い証明となっています。
 
 <!-- es -->
 
-En pleno renacimiento de las bandas coreanas en 2026, los veteranos **CNBLUE** completaron con éxito su gira japonesa ***FULL CIRCLE*** por Tokio, Aichi y Osaka. Su trayectoria de 16 años demuestra a las nuevas generaciones que las composiciones propias y el dominio instrumental en directo construyen carreras internacionales mucho más duraderas que cualquier tendencia pasajera.
+En 2026, la prensa musical surcoreana celebra sin descanso el llamado "renacimiento de las bandas coreanas", destacando fenómenos nacidos de creadores como QWER y a nuevos talentos indie surgidos de EBS *Hello Rookie*. Sin embargo, a finales de noviembre, uno de los pioneros del género recordó al público cómo se construye una trayectoria duradera: **CNBLUE** cerró su gira ***CNBLUE AUTUMN TOUR 2026 -FULL CIRCLE-*** por **Tokio, Aichi y Osaka**, tomando impulso hacia próximos escenarios colaborativos y conciertos en domos en Japón.
+
+## Construidos con instrumentos, no con algoritmos
+
+Debutando hace más de década y media bajo **FNC Entertainment**, CNBLUE forjó su oficio tocando en las calles y pequeños live houses de Japón antes de encabezar grandes arenas. Ese aprendizaje desde abajo dejó una huella permanente en su ADN escénico:
+
+- **Profundidad de catálogo frente a picos virales:** Dieciséis años de himnos pop-rock propios permiten que el público acuda a vivir un arco emocional completo, más allá de un único estribillo de moda.
+- **Química en directo sin filtros:** En la cultura de conciertos japonesa —donde la destreza instrumental y la cercanía en el idioma local construyen lealtad de por vida—, sus improvisaciones espontáneas en los bises resultan imposibles de imitar con pistas pregrabadas.
+- **Hoja de ruta para los debutantes de 2026:** Para las bandas jóvenes que buscan crecer fuera de Corea, la gira *FULL CIRCLE* confirma que el camino hacia una carrera de veinte años sigue pasando por enchufar los instrumentos, girar sin descanso y ganarse cada sala noche tras noche.

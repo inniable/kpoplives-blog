@@ -96,8 +96,28 @@ That shift from "chasing a trend" to "refining your individuality" is why K-Beau
 
 <!-- jp -->
 
-欧米の画一的な流行を追う時代から、韓国発の**「自分に似合う美しさ（What Suits Me）」**を探求する時代へ。パーソナルカラー診断や肌質に寄り添うスキンケア、そしてメンバーごとの個性を最大限に活かすK-POPのスタイリング哲学は、欧米Z世代の価値観と深く共鳴し、一過性のブームを超えた世界的ライフスタイル基準となっています。
+長年にわたり、世界のファッションとビューティー業界はトップダウンで動いてきました。一部の欧米のランウェイが毎シーズンひとつの「最旬」シルエットや濃いコントゥアリング・メイクを打ち出し、世界中の消費者がそれをそのまま模倣することが求められてきたのです。2026年、韓国はその構図を静かに覆し、世界で最も強靭な文化輸出品のひとつへと育て上げました。
+
+## 「テンプレートの模倣」から「自分らしさの発見」へ
+
+北米や欧州で続く**Kスタイル**と**Kビューティー**の力強い成長の核には、文化研究者たちが注目するシンプルながら奥深い哲学、**『自分に似合う美しさ（What Suits Me）』**があります。画一的な美の基準を押し付けるのではなく、ソウルのビューティー・スタイリング文化はまず個人への問いかけから始まります。
+
+- **パーソナルカラー診断：** 1本のリップや1着のコートを選ぶ前に、スプリングウォーム、サマークール、オータムミュート、ウィンターディープといった自身の固有トーンを見極めます。
+- **肌本来の健康を重視するルーティン：** 厚塗りで隠すメイクよりも、肌のバリア機能や保湿、一人ひとりに合わせた毎日のスキンケアを優先します。
+- **生きたルックブックとしてのK-POP：** ひとつのカムバック活動の中で5人から13人のメンバーがそれぞれ異なるスタイリング・パレット体現するため、世界のファンは「美しさはひとつの型ではなく、自分の個性との調和である」という感覚を自然に受け入れています。
+
+「流行を追いかける」ことから「自分の個性を磨く」ことへの転換こそが、KビューティーとKスタイルが一過性のバズを超え、Z世代にとって永続的なグローバル・ライフスタイル哲学となった理由です。
 
 <!-- es -->
 
-Frente a las tendencias uniformes tradicionales, el **K-Style** y el **K-Beauty** conquistan a la Generación Z global con una filosofía clara: ***"What Suits Me"***. A través del análisis de color personal, el cuidado cutáneo a medida y la diversidad estética del K-Pop, Corea ha convertido el autocuidado individualizado en un estándar cultural duradero.
+Durante décadas, la moda y la belleza globales funcionaron de arriba hacia abajo: unas cuantas pasarelas occidentales dictaban cada temporada una silueta única o un maquillaje cargado de contorno, y los consumidores de todo el mundo debían copiarlo. En 2026, Corea del Sur ha invertido en silencio esa fórmula hasta convertirla en una de sus exportaciones culturales más sólidas.
+
+## De copiar un molde a descubrir lo propio
+
+En el centro del auge sostenido del **K-Style** y el **K-Beauty** en Norteamérica y Europa reside una filosofía tan sencilla como influyente destacada por analistas culturales: ***"What Suits Me"*** ("lo que me queda bien"). En lugar de imponer una estética uniforme, el ecosistema coreano de belleza y estilismo parte de una pregunta personal:
+
+- **Análisis de color personal:** Identificar si una persona resplandece mejor en tonos *Spring Warm*, *Summer Cool*, *Autumn Mute* o *Winter Deep* antes de elegir un labial o un abrigo.
+- **Rituales centrados en la piel:** Priorizar la salud de la barrera cutánea, la hidratación y el cuidado diario a medida por encima de capas pesadas de maquillaje que ocultan el rostro.
+- **El K-Pop como *lookbook* vivo:** Dado que los grupos presentan entre cinco y trece paletas de estilismo distintas en una misma etapa de regreso, los fans globales asimilan con naturalidad que la belleza no responde a un solo molde, sino a la armonía con los rasgos propios.
+
+Ese paso de "perseguir una tendencia" a "perfeccionar la individualidad" explica por qué el K-Beauty y el K-Style han sobrevivido a modas pasajeras, consolidándose como una filosofía duradera de estilo de vida para la Generación Z.

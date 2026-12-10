@@ -104,8 +104,36 @@ K-POP이 열어젖힌 글로벌 무대 위로, 이제 한국의 중소 소비재
 
 <!-- jp -->
 
-K-POPの経済効果はライブ動員やCD売上だけにとどまりません。2026年11月下旬、ソウル聖水洞で開催された***『K-Brand GLOW WEEK』***には、**ウォルマート・カナダ**を含む世界数十カ国の流通バイヤーが訪れ、韓国の中小Kビューティー・ファッション企業と直接商談を行いました。K-POPファンダムが生んだ圧倒的なブランド信頼が、いまや中小消費財の記録的な輸出ラッシュへと直結しています。
+K-POPの経済規模を測る際、アナリストはスタジアム公演のチケット売上やCD販売枚数に注目しがちです。しかし2026年11月下旬、ソウル・**聖水洞（ソンスドン）**の赤レンガ倉庫が並ぶ街並みを舞台に開催された***『K-Brand GLOW WEEK』***は、韓流経済の新たな核心が「実体ある消費財輸出」にあることを鮮明に映し出しました。
+
+## ソウル最先端エリアが世界のB2B輸出ハブへ
+
+韓国の文化的モメンタムを実需の貿易へと直結させる目的で企画された『K-Brand GLOW WEEK』には、**ウォルマート・カナダ（Walmart Canada）**をはじめとする世界数十カ国の流通バイヤーが集結しました。Kビューティー、インディーズファッション、ライフスタイル雑貨を手掛ける機動力ある**韓国の中小企業（SME）**と海外大手小売のバイヤーが、聖水洞の現場で直接商談を行う画期的な場となりました。
+
+## 韓国の中小ブランドが世界の店頭棚を勝ち取る3つの理由
+
+かつて北米や欧州の量販店に商品を並べるには、財閥系企業並みの巨額な広告予算が不可欠でした。しかし2026年、K-POPのデジタル生態系はその参入障壁を完全に覆しています。
+
+- **すでに形成された消費者需要：** K-POPアイドルや聖水洞ポップアップのVlogを通じて、クリーン成分の韓国セラムやリップティントがTikTokで拡散された結果、海外バイヤーの側が「次のブレイク候補となる韓国SME」を探しに来る構図が生まれています。
+- **圧倒的な製品開発スピード：** 独立系の韓国コスメ・ビューティーテック企業は数年単位ではなく数カ月単位で処方を刷新し、2026年も韓国の消費財輸出は過去最高記録を更新し続けています。
+- **聖水洞ならではの現場証明：** 活気あふれるポップアップ街にバイヤーを招くことで、海外幹部がZ世代の行列を自分の目で確かめた上で発注書にサインできる環境が整っています。
+
+K-POPが開いた世界の扉をくぐり抜け、韓国の中小ビューティー・ライフスタイル企業はいま、世界の主要スーパーマーケットの棚へと力強く進出し始めています。
 
 <!-- es -->
 
-Más allá de discos y estadios, ***K-Brand GLOW WEEK*** en **Seongsu-dong** demostró en noviembre de 2026 cómo el fenómeno K-Pop impulsa la economía real: pymes coreanas de K-Beauty y moda se reunieron cara a cara con gigantes como **Walmart Canadá**, transformando la admiración cultural global en exportaciones récord.
+Cuando los analistas calculan el impacto económico del K-Pop, suelen fijarse únicamente en entradas de estadios y discos físicos. Sin embargo, a finales de noviembre de 2026, uno de los capítulos más reveladores de la economía *Hallyu* no ocurrió dentro de una arena, sino entre los antiguos almacenes de ladrillo rojo de **Seongsu-dong**, en Seúl, durante ***K-Brand GLOW WEEK***.
+
+## Transformando el barrio más vibrante de Seúl en un centro de exportación B2B
+
+Diseñado para convertir el impulso cultural surcoreano en comercio minorista tangible, *K-Brand GLOW WEEK* reunió en Seongsu-dong a compradores internacionales de decenas de países —entre ellos gigantes norteamericanos como **Walmart Canadá**— para conectarlos directamente con ágiles **pequeñas y medianas empresas (pymes)** coreanas de K-Beauty, moda independiente y artículos de estilo de vida.
+
+## Por qué las marcas coreanas independientes conquistan los estantes globales
+
+Históricamente, entrar en las grandes cadenas minoristas de Norteamérica o Europa exigía presupuestos publicitarios propios de conglomerados. En 2026, el ecosistema digital del K-Pop ha invertido esa barrera por tres razones clave:
+
+- **Demanda previa consolidada:** Cuando los idols de K-Pop y los vlogs de pop-ups en Seúl popularizan sérums de ingredientes limpios o tintes labiales coreanos en TikTok, los compradores minoristas llegan ya buscando la próxima pyme revelación.
+- **Velocidad de innovación:** Los fabricantes independientes de cosmética y tecnología de belleza iteran fórmulas en cuestión de meses y no de años, impulsando récords históricos de exportación de bienes de consumo surcoreanos.
+- **Prueba física en Seongsu:** Recibir a ejecutivos extranjeros en medio del bullicioso circuito de tiendas efímeras permite que presencien de primera mano las filas de la Generación Z antes de firmar órdenes de compra.
+
+El K-Pop abrió la puerta global, y ahora las pymes coreanas de belleza y estilo de vida avanzan directamente hacia los pasillos de los supermercados más grandes del mundo.

@@ -80,18 +80,36 @@ Southeast Asia is home to some of the youngest, most digitally connected retail 
 
 <!-- ko -->
 
-글로벌 럭셔리 패션·뷰티 하우스들이 동남아시아 주요 도시의 플래그십 행사나 신제품 런칭을 단숨에 도시 전체의 축제로 바꾸고 싶을 때 꺼내 드는 가장 확실한 카드가 있습니다. 바로 **K-POP 아이돌과 한국 톱 배우의 현장 출격**입니다.
+유럽과 미국의 럭셔리 하우스들이 동남아시아 플래그십 오픈 행사를 도시 전체의 문화적 순간으로 바꾸고 싶을 때, 점점 더 자주 꺼내 드는 하나의 공식이 있습니다. 바로 **한국 스타들을 현지에 초청하는 것**입니다. 2026년 11월 하순 필리핀 **마닐라**에서는 **ENHYPEN의 제이크·성훈·정원**을 비롯해 한국 대표 배우 **한소희·이도현**이 브랜드 공식 석상에 연이어 등장하며 현장을 뜨거운 대중 축제로 바꿔놓았습니다.
 
-### 마닐라 현장이 증명한 K-스타 리테일 파워
+## 마닐라·방콕·자카르타가 K-리테일 호황을 이끄는 이유
 
-2026년 11월 하순 필리핀 **마닐라**에서는 **ENHYPEN의 제이크·성훈·정원**을 비롯해 배우 **한소희·이도현**이 글로벌 브랜드 프로모션 행사에 잇따라 등장해 쇼핑몰을 가득 메운 현지 인파와 매체 스포트라이트를 독점했습니다.
+동남아시아는 세계에서 가장 젊고 디지털 연결성이 높은 리테일 시장 중 하나이며, K-POP과 K-드라마를 향한 열기도 독보적입니다. ENHYPEN 멤버들과 같은 아이돌이 마닐라의 핵심 쇼핑몰에 모습을 드러내면 글로벌 브랜드는 즉각적인 세 가지 성과를 거두게 됩니다.
 
-마닐라·방콕·자카르타로 대표되는 동남아 핵심 소비 시장은 세계에서 가장 젊은 인구 구조와 폭발적인 한류 팬덤이 교차하는 곳입니다. K-스타가 현장에 서는 순간 발생하는 압도적인 오프라인 집객력과 동남아 전역으로 번지는 실시간 SNS 바이럴은, 글로벌 럭셔리 브랜드가 동남아 마케팅의 최전선에 한국 아티스트를 세우는 가장 현실적인 이유입니다.
+- **압도적인 오프라인 유입:** 수천 명의 엔진(ENGENE)과 일반 쇼핑객이 테이프 커팅 행사 몇 시간 전부터 다층 구조의 럭셔리 아트리움을 가득 메웁니다.
+- **동남아 전역으로 번지는 SNS 확산 속도:** 마닐라 현장에서 팬들이 직접 촬영한 영상 클립은 몇 분 만에 필리핀은 물론 인도네시아, 태국, 싱가포르 실시간 트렌드를 동시에 장악합니다.
+- **카테고리를 넘나드는 후광 효과:** K-POP 아이돌과 K-드라마 주연 배우들이 같은 럭셔리 리테일 일정에 함께 오르면서, 전통 패션 하우스들은 동남아에서 가장 빠르게 성장하는 Gen-Z 소비층과 즉각적인 접점을 확보합니다.
 
 <!-- jp -->
 
-欧米ラグジュアリーブランドが東南アジア市場で圧倒的な話題を生む切り札として、K-POPアイドルと韓国トップ俳優の存在感が際立っています。2026年11月下旬のフィリピン・マニラでは、**ENHYPENのジェイク・ソンフン・ジョンウォン**や**ハン・ソヒ、イ・ドヒョン**がブランドイベントに登場し現地メディアとファンを熱狂させました。若年消費層の厚い東南アジアにおいて、Kスターは最強のリアル集客エンジンとなっています。
+欧米のラグジュアリーブランドが東南アジアでの旗艦店オープンを都市全体を巻き込む文化的イベントへと昇華させたいとき、いまやますます定番となっている戦略があります。それは**韓国スターを現地に招くこと**です。2026年11月下旬のフィリピン・**マニラ**では、**ENHYPENのジェイク、ソンフン、ジョンウォン**に加え、人気韓国俳優の**ハン・ソヒ**と**イ・ドヒョン**がブランドイベントに登場し、熱狂的な公開スペクタクルを生み出す鮮明な事例となりました。
+
+## マニラ、バンコク、ジャカルタがKリテールを牽引する理由
+
+東南アジアは地球上で最も若年層比率が高く、デジタルでの結びつきが強い小売市場のひとつであり、K-POPと韓国ドラマへの熱量は他の地域の追随を許しません。ENHYPENのメンバーのようなトップアイドルをマニラの主要ショッピングモールに迎えることで、世界のラグジュアリーブランドは次の3つの成果を即座に手にできます。
+
+- **比類のないリアル集客力：** 数千人規模のENGENE（ファンダム）や一般の買い物客が、テープカットのセレモニーが始まる数時間前から複数フロアにわたる高級モールのアトリウムを埋め尽くします。
+- **地域全体への高速SNS拡散：** マニラでファンが撮影した動画クリップは、公開からわずか数分のうちにフィリピン国内だけでなくインドネシア、タイ、シンガポールでも同時にトレンド入りを果たします。
+- **カテゴリーを超えた波及効果：** K-POPアイドルと韓国ドラマの主演俳優が同じラグジュアリー・リテールのプロモーション日程に名を連ねることで、伝統あるファッションハウスも東南アジアで最も急速に成長するZ世代消費層との即時的な親和性を獲得できるのです。
 
 <!-- es -->
 
-A finales de noviembre de 2026, **Manila** confirmó el poder comercial de la ola coreana en el Sudeste Asiático: **Jake, Sunghoon y Jungwon de ENHYPEN**, junto a **Han So-hee y Lee Do-hyun**, desataron multitudes en eventos de marcas internacionales de moda y belleza, demostrando por qué las casas de lujo eligen a las estrellas coreanas para conquistar a la Generación Z regional.
+Cuando las casas de lujo europeas y estadounidenses buscan convertir una apertura insignia en el Sudeste Asiático en un acontecimiento cultural para toda la ciudad, recurren cada vez más a una misma fórmula: **llevar estrellas coreanas**. A finales de noviembre de 2026, **Manila** ofreció un caso elocuente cuando **Jake, Sunghoon y Jungwon de ENHYPEN** —junto a los reconocidos actores **Han So-hee y Lee Do-hyun**— transformaron sus apariciones de marca en auténticos espectáculos multitudinarios.
+
+## Por qué Manila, Bangkok y Yakarta lideran el auge del K-Retail
+
+El Sudeste Asiático alberga algunos de los mercados minoristas más jóvenes y conectados del planeta, con un entusiasmo incomparable por el K-Pop y los K-Dramas. Llevar a integrantes de ENHYPEN a los principales centros comerciales de Manila aporta tres resultados inmediatos para las firmas globales:
+
+- **Afluencia física inigualable:** Miles de fans (ENGENEs) y compradores llenan atrios de lujo de varios pisos horas antes del corte de cinta.
+- **Velocidad viral regional:** Los videos grabados por fans en Manila se vuelven tendencia en minutos de forma simultánea en Filipinas, Indonesia, Tailandia y Singapur.
+- **Efecto halo transversal:** Cuando idols de K-Pop y figuras de K-Drama coinciden en el mismo calendario comercial, las casas de moda tradicionales logran relevancia directa ante la clase consumidora Gen-Z de mayor crecimiento regional.

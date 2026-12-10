@@ -100,8 +100,40 @@ K-POP 콘서트와 서울 K-콘텐츠 위크를 계기로 방한한 글로벌 Ge
 
 <!-- jp -->
 
-かつての明洞でのシートマスクまとめ買い時代は終わり、2026年のソウルKビューティーは**AI肌診断・パーソナルカラー相談・K-POPコラボ**が融合した「パーソナライズ体験」へ進化しました。オリーブヤングの大型フェスや聖水・江南のポップアップは、単なる買い物ではなく自分だけのセルフケア哲学を学ぶ場となり、SNSを通じて世界のリテール基準を塗り替えています。
+10年前、ソウルにおけるKビューティー観光の定番コースは単純明快でした。明洞を歩き、割引価格のシートマスクをカゴいっぱいに詰め込んで空港へ向かうというものです。しかし2026年後半、その常識は完全に過去のものとなりました。**オリーブヤングの大型フェスティバル**や、**聖水洞（ソンスドン）・江南（カンナム）**に並ぶ建築的なポップアップ空間を通じて、ソウルはビューティーショッピングを**「テクノロジーを活用したパーソナライズされたセルフケアの聖地巡礼」**へと進化させています。
+
+## 「ボトル」ではなく「メソッド」を売る体験設計
+
+K-POPコンサートやK-Content Weekに合わせて訪韓する海外のZ世代観光客は、ありきたりな土産物を求めなくなりました。彼らが列を作るのは、個々の肌に最適化された体験型コンテンツです。
+
+- **AI肌診断とパーソナルカラー分析：** 店舗内でAIによる精密な肌解析や1対1のパーソナルカラー診断、さらにはカスタムセラムの調合バーまで体験できます。
+- **一生モノのケア知識：** 画一的なトレンドを押し付けるのではなく、自分の肌トーンやバリア機能の状態をどう読み解くかを教えることで、帰国後も続く深いブランド信頼を築いています。
+
+## K-POPポップアップが生み出すバイラル循環
+
+このリテール革命をさらに加速させているのが、K-POPファンダム文化とのシームレスな融合です。
+
+- **推し活とビューティーの交差点：** ENHYPEN、ATEEZ、Stray Kids、NewJeansメンバーらラグジュアリービューティーのアンバサダーや人気グループと連動した聖水洞の限定ポップアップは、新製品発表会を写真映えするカルチャーイベントへと変貌させます。
+- **ショート動画による拡散ループ：** AI肌診断のスコアカードやカスタムシェードのパレット、限定チャームは即座にTikTokやInstagramのリール動画として投稿され、帰国後数週間経ってからの越境EC注文へと直結しています。
+
+実店舗を「個人のスタイルを発見する体験型ラボ」へと再構築したソウルは、化粧品そのものだけでなく、ストリーミング時代におけるオフライン小売の新たな世界標準を発信しています。
 
 <!-- es -->
 
-Atrás quedó la época de llenar maletas con mascarillas genéricas en Myeong-dong. En 2026, los festivales de **Olive Young** y los pop-ups de **Seongsu y Gangnam** combinan **diagnósticos cutáneos con IA**, asesorías de color personal y colaboraciones K-Pop, convirtiendo a Seúl en el laboratorio mundial del retail experiencial.
+Hace diez años, el turismo de K-Beauty en Seúl seguía un guion sencillo: recorrer Myeong-dong, llenar una cesta con mascarillas faciales en oferta y dirigirse al aeropuerto. A finales de 2026, esa fórmula ha quedado obsoleta. A través de los **megafestivales de Olive Young** y los innovadores espacios efímeros en **Seongsu-dong** y **Gangnam**, Seúl ha transformado el comercio de belleza en una **peregrinación personalizada de autocuidado asistida por tecnología**.
+
+## Vender la metodología, no solo el frasco
+
+Los visitantes internacionales de la Generación Z —muchos llegados a Seúl por conciertos de K-Pop o la *K-Content Week*— rara vez buscan recuerdos genéricos. En su lugar, hacen fila por experiencias interactivas a medida:
+
+- **Diagnósticos cutáneos con IA y asesoría de color:** Las tiendas ofrecen análisis de piel impulsados por inteligencia artificial, sesiones individuales de colorimetría personal y barras de mezcla de sérums personalizados.
+- **Confianza duradera:** En vez de imponer tendencias uniformes, las marcas coreanas enseñan al visitante a interpretar su propio tono y la salud de su barrera cutánea, creando un vínculo que viaja de regreso a casa.
+
+## El circuito de retroalimentación entre pop-ups y K-Pop
+
+Lo que potencia esta revolución minorista es su integración natural con la cultura fandom del K-Pop:
+
+- **Fandom, fragancias y cuidado facial:** Pop-ups en Seongsu vinculados a grupos como ENHYPEN, ATEEZ, Stray Kids o integrantes de NewJeans y embajadores de belleza de lujo convierten cada lanzamiento en un evento cultural fotogénico.
+- **Amplificación en formato corto:** Cada tarjeta de puntaje de piel por IA, paleta de tonos a medida o amuleto de edición limitada se transforma en contenido inmediato para TikTok e Instagram Reels, impulsando pedidos globales de comercio electrónico semanas después del vuelo de vuelta.
+
+Al convertir las tiendas físicas en laboratorios interactivos de estilo personal, Seúl no solo exporta cosméticos, sino un nuevo referente mundial para el comercio presencial en la era del streaming.

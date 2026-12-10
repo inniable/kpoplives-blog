@@ -104,18 +104,36 @@ With December's broadcast just weeks away, *"Afterglow"* is poised to become one
 
 <!-- jp -->
 
-2026年末のアジア音楽シーンを彩るビッグコラボレーションが実現します。**Pledisエンターテインメント**は、**SEVENTEENのジョンハン**と日本の人気歌手・俳優**山田涼介**によるコラボシングル**「Afterglow」**を**12月14日**にリリースすると正式発表しました。
+2026年末のアジア音楽シーンを彩る大型の日韓クロスオーバーが実現します。**Pledisエンターテインメント**は、**SEVENTEENのジョンハン**と日本の人気歌手・俳優である**山田涼介**によるコラボレーションシングル**「Afterglow」**を、**2026年12月14日**にデジタルリリースすると正式発表しました。
 
-### 12月9日『FNS歌謡祭』で待望の初披露
+## 12月9日『FNS歌謡祭』でのプライムタイム初披露
 
-リリースに先駆け、二人は**12月9日**放送のフジテレビ系**『FNS歌謡祭』**で「Afterglow」を初ライブ披露します。年末のゴールデンタイム音楽特番を起点とするプロモーションは、双方のファンダムだけでなく幅広いお茶の間層へ届ける強力な起爆剤となります。
+単なる配信リリースにとどまらず、今回のプロジェクトは日本屈指の年末大型音楽特番をプロモーションの軸に据えています。ジョンハンと山田涼介は、配信解禁5日前の**12月9日**に放送されるフジテレビ系**『FNS歌謡祭』**へ出演し、「Afterglow」を待望のライブ初披露する予定です。両アーティストのファンダムにとって、リリース直前に生放送で特別なステージを共有できる貴重な機会となります。
 
-K-POPとJ-POPのトップスターがオリジナル楽曲で真正面からタッグを組む今回のプロジェクトは、2026年末の日韓ポップ交流を象徴するハイライトとなりそうです。
+## K-POP×J-POPのデュエットがアジアのポップ市場を変える理由
+
+日本国内でトップクラスのセールスを誇るSEVENTEENのメンバーであるジョンハンと、J-POPや映画・テレビドラマで圧倒的な国民的認知度を誇る山田涼介のタッグは、進化するアジア音楽ビジネスの新たな戦略を体現しています。
+
+- **日本語版カバーを超えたオリジナル共作：** 既存の韓国語曲を日本語で再録する従来型のアプローチではなく、企画段階から日韓両市場のテレビ・配信チャートを見据えてオリジナルの日韓コラボシングルを共同制作しています。
+- **年末特番によるお茶の間への浸透：** 伝統ある日本の地上波大型音楽番組で初披露することで、熱心なアイドルファン層を超えた幅広い一般視聴者へのリーチを最大化します。
+- **ボーカルの化学反応への期待：** ジョンハンならではの繊細で透明感ある歌声と、山田涼介のドラマチックな表現力がどのように溶け合うのか、両国のリスナーから熱い視線が注がれています。
+
+12月の放送まで残り数週間となる中、「Afterglow」は2026年を締めくくる日韓ポップ交流の象徴的な一曲として注目を集めています。
 
 <!-- es -->
 
-Una gran colaboración entre Corea y Japón marcará el cierre musical de 2026. **Pledis Entertainment** confirmó que **Jeonghan de SEVENTEEN** y la estrella japonesa **Ryosuke Yamada** lanzarán el sencillo conjunto **"Afterglow"** el próximo **14 de diciembre**.
+Un gran cruce musical entre Corea y Japón se prepara para iluminar la televisión de fin de año en 2026. **Pledis Entertainment** confirmó oficialmente que **Jeonghan**, integrante de **SEVENTEEN**, y el cantante y actor japonés **Ryosuke Yamada** unirán fuerzas en el sencillo colaborativo **"Afterglow"**, cuyo lanzamiento digital está programado para el **14 de diciembre de 2026**.
 
-### Estreno en vivo en el FNS Music Festival
+## Estreno en horario estelar en el FNS Music Festival
 
-Cinco días antes del lanzamiento digital, ambos artistas interpretarán el tema por primera vez el **9 de diciembre** en el prestigioso ***FNS Music Festival*** de Japón. Esta alianza refleja una nueva etapa en la que el K-Pop y el J-Pop crean sencillos originales pensados desde el inicio para brillar en ambos mercados.
+En lugar de depender únicamente de un estreno en plataformas digitales, la estrategia de lanzamiento gira en torno a una de las transmisiones musicales más vistas de Japón al cierre del año. Jeonghan y Yamada interpretarán **"Afterglow"** por primera vez en vivo el **9 de diciembre** en el prestigioso ***FNS Music Festival*** de Fuji TV, brindando a ambos fandoms un momento televisivo de alto perfil cinco días antes de su llegada al streaming.
+
+## Por qué los duetos K-Pop × J-Pop están redefiniendo el pop asiático
+
+SEVENTEEN figura ya entre los actos K-Pop más vendedores de Japón, mientras que Ryosuke Yamada goza de un enorme reconocimiento masivo en el J-Pop, el cine y los dramas televisivos. La unión de ambos artistas refleja una nueva hoja de ruta regional:
+
+- **Más allá de las adaptaciones al japonés:** En lugar de limitarse a regrabar éxitos coreanos en japonés, las agencias están cocreando sencillos originales pensados desde el primer día para conquistar la televisión y las listas de streaming de ambos mercados.
+- **Impulso de fin de año:** Debutar en una transmisión japonesa emblemática maximiza el descubrimiento en hogares de todo el país más allá del público habitual de los grupos idol.
+- **Química vocal:** Los seguidores de ambos artistas ya anticipan cómo se fundirá el timbre delicado y etéreo de Jeonghan con la entrega pop dramática de Yamada.
+
+A pocas semanas de la emisión de diciembre, *"Afterglow"* se perfila como uno de los momentos musicales más representativos entre Corea y Japón para despedir 2026.

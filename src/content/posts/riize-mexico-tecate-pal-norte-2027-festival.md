@@ -80,20 +80,54 @@ With guitar-driven funk hooks (*"Get A Guitar,"* *"Boom Boom Bass"*) and crisp, 
 
 <!-- ko -->
 
-라틴아메리카 최대 음악 축제의 문이 5세대 K-POP 보이그룹에게 활짝 열렸습니다. **SM엔터테인먼트 소속 라이즈(RIIZE)**가 **2027년 3월 26일** 멕시코 몬테레이에서 개막하는 초대형 음악 페스티벌 ***Tecate Pa'l Norte*** 첫날 메인 라인업에 **유일한 K-POP 아티스트**로 공식 합류했습니다.
+라틴아메리카 최대 규모 음악 축제의 무대가 5세대 K-POP 보이그룹을 향해 활짝 열렸습니다. **SM엔터테인먼트 소속 라이즈(RIIZE)**가 **2027년 3월 26일** 멕시코 몬테레이에서 막을 올리는 초대형 음악 페스티벌 ***Tecate Pa'l Norte*** 첫날 메인 라인업에 **유일한 K-POP 아티스트**로 공식 합류했습니다.
 
-### 코첼라·롤라팔루자를 넘어 중남미 페스티벌 심장부로
+## 코첼라·롤라팔루자를 넘어 라틴아메리카로 향한 K-POP
 
-매년 수십만 명의 관객을 모으는 `Tecate Pa'l Norte`는 록·라틴팝·일렉트로닉 정상급 스타들이 집결하는 중남미 대표 페스티벌입니다. 북미 페스티벌 중심이던 K-POP의 해외 축제 진출이 이제 세계에서 가장 뜨거운 팬덤 성장세를 보이는 멕시코와 라틴아메리카로 본격 확장되고 있음을 보여줍니다.
+매년 멕시코 몬테레이에서 열리는 `Tecate Pa'l Norte`는 록, 라틴 팝, 일렉트로닉, 얼터너티브 장르를 아우르며 수십만 명의 열정적인 관객을 끌어모으는 중남미 대표 페스티벌입니다. 그동안 K-POP의 서구권 페스티벌 공략이 미국 코첼라(Coachella)나 롤라팔루자(Lollapalooza)에 집중되어 왔다면, 이번 라이즈의 합류는 전략적 방향 전환을 뜻합니다.
 
-### 야외 페스티벌에 최적화된 '이모셔널 팝'
+- **유일한 K-POP 메인 라인업:** 글로벌 록·라틴·팝 헤드라이너들이 포진한 첫날 메인 라인업에서 K-POP 아티스트로는 유일하게 이름을 올렸습니다.
+- **폭발적인 중남미 팬덤 지표:** 라틴아메리카는 전 세계에서도 K-POP 스트리밍 성장세와 공연 열기가 가장 뜨거운 핵심 시장으로 꼽힙니다.
 
-경쾌한 기타 리프와 베이스 그루브가 살아 있는 라이즈의 대표곡들은 야외 페스티벌 관객의 떼창과 호응을 끌어내기에 최적의 에너지를 갖추고 있습니다. 오프닝 데이 유일한 K-POP 주자로 나서는 라이즈가 중남미 대중에게 어떤 강렬한 인상을 남길지 기대가 모입니다.
+## 야외 페스티벌에 최적화된 '이모셔널 팝'과 퍼포먼스
+
+라이즈 고유의 '이모셔널 팝(Emotional Pop)' 카탈로그는 야외 대형 페스티벌 환경에서 진가를 발휘할 구성을 갖추고 있습니다.
+
+- **기타·베이스 중심의 펑키한 사운드:** `'Get A Guitar'`, `'Boom Boom Bass'` 등 경쾌한 기타 리프와 그루브가 돋보이는 히트곡은 록과 밴드 사운드에 익숙한 페스티벌 관객의 호응을 이끌어내기에 적합합니다.
+- **절도 있고 역동적인 퍼포먼스:** 탄탄한 라이브 에너지와 군무가 결합된 무대를 통해, 개막일 현장을 찾은 수만 명의 중남미 신규 리스너들에게 강렬한 첫인상을 남길 절호의 기회를 맞았습니다.
 
 <!-- jp -->
 
-中南米最大級の音楽フェスに第5世代K-POPの波が到達します。SMエンターテインメントの**RIIZE**が、**2027年3月26日**にメキシコ・モンテレイで開幕する***『Tecate Pa'l Norte』***の初日メインラインナップに**K-POP唯一のアーティスト**として出演決定。ギターやベースが際立つ爽快なサウンドで、ラテンアメリカの巨大な音楽ファン層を魅了する絶好の舞台となります。
+中南米最大級の音楽フェスの門戸が、第5世代K-POPボーイズグループに向けて大きく開かれました。**SMエンターテインメント所属のRIIZE**が、**2027年3月26日**にメキシコ・モンテレイで開幕する大型音楽フェス***『Tecate Pa'l Norte』***の初日メインラインナップに、**K-POP勢として唯一のアーティスト**として出演することが正式に発表されました。
+
+## コーチェラやロラパルーザの先へ——中南米フェスへの戦略的シフト
+
+毎年モンテレイで開催される『Tecate Pa'l Norte』は、ロック、ラテンポップ、エレクトロニック、オルタナティブなど多彩なジャンルの熱狂的な音楽ファンを数十万人規模で動員するラテンアメリカ屈指の大型フェスです。これまでK-POPの欧米フェス進出は米国中心でしたが、今回の抜擢は新たな転換点を示しています。
+
+- **メインラインナップ唯一のK-POPアクト：** 世界のロック・ラテン・ポップのヘッドライナーが並ぶ初日ラインナップの中で、K-POPグループとして単独で選出されました。
+- **急成長するラテンアメリカ市場：** 中南米はK-POPのストリーミング成長率とライブ熱量が世界トップクラスを誇る重要地域であり、現地ファン層への直接アピールにつながります。
+
+## 野外ステージで映える「エモーショナル・ポップ」の魅力
+
+RIIZEが掲げる「エモーショナル・ポップ」の楽曲群は、開放的な野外フェスの空気感と高い親和性を持っています。
+
+- **ギター＆ベースが主役のファンキーなフック：** 「Get A Guitar」や「Boom Boom Bass」に象徴される爽快なギターリフとグルーヴは、多様な音楽ファンが集うフェス会場でも自然に体を揺らす魅力を備えています。
+- **躍動感あふれるパフォーマンス：** キレのあるシンクロダンスとエネルギッシュな生歌により、初日の夜に集まる数万人の新たなリスナーを虜にする絶好の機会となります。
 
 <!-- es -->
 
-**RIIZE** llevará el K-Pop de quinta generación a uno de los escenarios más masivos de Latinoamérica. El grupo de SM Entertainment fue confirmado para el **26 de marzo de 2027**, día inaugural de ***Tecate Pa'l Norte*** en Monterrey, México, como el **único representante del K-Pop** en el cartel principal. Con su sonido vibrante de guitarras y bajos, el grupo tiene la oportunidad perfecta de conquistar a cientos de miles de asistentes mexicanos y latinoamericanos.
+Los escenarios de festivales más grandes de América Latina se abren paso para la quinta generación del K-Pop. **RIIZE**, grupo masculino de **SM Entertainment**, ha sido confirmado oficialmente para la jornada inaugural del **26 de marzo de 2027** del gigante festival mexicano ***Tecate Pa'l Norte*** en Monterrey, consolidándose como el **único acto K-Pop** en el cartel principal.
+
+## Más allá de Coachella y Lollapalooza: el giro hacia Latinoamérica
+
+Celebrado cada año en Monterrey, *Tecate Pa'l Norte* reúne a cientos de miles de asistentes apasionados por el rock, el pop latino, la electrónica y la música alternativa. Durante años, el desembarco festivalero del K-Pop se concentró en Estados Unidos con citas como Coachella y Lollapalooza, por lo que la presencia de RIIZE marca un giro estratégico decisivo.
+
+- **Representación exclusiva:** RIIZE figura como el único grupo de K-Pop dentro de una alineación principal encabezada por referentes globales del rock, el pop y la música latina.
+- **Un mercado en auge:** Latinoamérica destaca entre las regiones con mayor crecimiento en streaming y entusiasmo por los conciertos de K-Pop en todo el mundo.
+
+## Energía diseñada para festivales al aire libre
+
+El repertorio de "pop emocional" de RIIZE encaja de forma natural con la vibra masiva de un escenario abierto.
+
+- **Riffs de guitarra y bajo contagiosos:** Éxitos con sello funk como *"Get A Guitar"* y *"Boom Boom Bass"* conectan con públicos diversos más allá del fandom tradicional.
+- **Coreografías atléticas y presencia escénica:** Actuar en la noche de apertura brinda al grupo una plataforma inigualable para conquistar en vivo a decenas de miles de nuevos oyentes en México y toda la región.

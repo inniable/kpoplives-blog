@@ -81,19 +81,45 @@ Following major K-Pop award shows in Japan, Thailand, and Indonesia, bringing th
 
 <!-- ko -->
 
-대한민국 대표 대중음악 시상식 **'2027 골든디스크 어워즈'**가 내년 1월 **베트남 하노이**로 무대를 옮겨 글로벌 축제를 펼칩니다. 주최 측은 **Vietnam Exposition Center**에서 열리는 양일 공연의 1차 라인업을 공식 발표했습니다.
+대한민국 최장수 대중음악 시상식 **'2027 골든디스크 어워즈(Golden Disc Awards)'**가 내년 **1월** **베트남 하노이**로 무대를 옮겨 글로벌 음악 축제를 펼칩니다. 주최 측은 **Vietnam Exposition Center**에서 이틀간 열리는 이번 시상식의 1차 출연 라인업을 공식 발표하며, 5세대 대세 루키와 4세대 대표 솔로 아티스트를 아우르는 화려한 조합을 예고했습니다.
 
-### 1일 차 CORTIS·ZEROBASEONE, 2일 차 TXT 연준 솔로 무대
+## 1일 차 CORTIS·ZEROBASEONE, 2일 차 TXT 연준 솔로 출격
 
-- **1일 차:** 빌보드 200 차트인 EP `'GREENGREEN'`과 2026 MAMA 올해의 노래 대상으로 최고 주가를 올리고 있는 신예 **CORTIS(코르티스)**와 탄탄한 글로벌 팬덤을 보유한 **ZEROBASEONE(제로베이스원)**이 포문을 엽니다.
-- **2일 차:** 오사카 2026 MAMA에서 베스트 남자 아티스트상을 거머쥔 **TXT 연준**이 단독 솔로 무대로 하노이 밤을 달굽니다.
+공개된 1차 라인업은 양일 모두 글로벌 팬덤의 화력을 실감할 수 있는 무대로 꾸려집니다.
 
-일본·태국·인도네시아에 이어 베트남 하노이로 대형 시상식이 확장된 것은, 동남아에서 가장 젊은 스트리밍·공연 성장 시장으로 부상한 베트남을 향한 K-POP 산업의 전략적 포석을 잘 보여줍니다.
+- **1일 차(오프닝 나이트):** 빌보드 200 차트에 진입한 EP *'GREENGREEN'*과 2026 MAMA 어워즈 올해의 노래 수상을 거머쥐며 올가을 기록적인 돌풍을 일으킨 신예 보이그룹 **CORTIS(코르티스)**가 출격합니다. 여기에 탄탄한 글로벌 팬층을 보유한 **ZEROBASEONE(제로베이스원)**이 합류해 개막일 밤을 빛냅니다.
+- **2일 차(둘째 날):** 오사카에서 열린 2026 MAMA 어워즈에서 베스트 남자 아티스트상을 수상한 **투모로우바이투게더(TOMORROW X TOGETHER) 연준**이 단독 솔로 무대로 하노이 관객과 만나며 압도적인 퍼포먼스를 선보일 예정입니다.
+
+## 하노이 개최가 보여주는 2027년 K-POP 글로벌 전략
+
+그동안 일본, 태국, 인도네시아 등 아시아 주요 거점에서 대형 K-POP 시상식이 이어진 가운데, 하노이의 초대형 전시장인 Vietnam Exposition Center로 무대를 넓힌 결정은 상징성이 큽니다. 베트남은 동남아시아에서도 가장 젊은 인구 구조와 가파른 스트리밍·콘서트 성장세를 보이는 핵심 시장으로 부상하고 있으며, 이번 하노이 개최는 2027년 K-POP 라이브 투어와 시상식 확장의 전략적 방향성을 선명하게 보여줍니다.
 
 <!-- jp -->
 
-韓国を代表する音楽授賞式***『2027ゴールデンディスクアワード』***が2027年1月にベトナム・ハノイのVietnam Exposition Centerで開催されます。第1弾ラインナップとして、1日目に**CORTIS**と**ZEROBASEONE**、2日目に**TXTヨンジュン**のソロステージが決定。東南アジアの新興ハブ・ベトナムでの開催に早くも熱い視線が集まっています。
+韓国で最も長い歴史を誇る音楽授賞式***『2027ゴールデンディスクアワード（Golden Disc Awards）』***が、2027年1月に**ベトナム・ハノイ**の**Vietnam Exposition Center**で2日間にわたり開催されます。主催者はこのほど第1弾出演ラインナップを公式発表し、第5世代の新星グループと第4世代を代表するソロアーティストが共演する豪華な顔ぶれを明らかにしました。
+
+## 1日目・2日目の注目ラインナップ
+
+初日から2日目まで、グローバルな注目を集めるステージが予定されています。
+
+- **1日目（オープニングナイト）：** EP『GREENGREEN』でのビルボード200チャートインと、2026 MAMA Awardsでの「今年の歌」受賞という歴史的な秋を駆け抜けた新鋭ボーイズグループ**CORTIS**が登場。さらに絶大な人気を誇る**ZEROBASEONE**とともに開幕の夜を力強く彩ります。
+- **2日目（ナイト2）：** 大阪で開催された2026 MAMA Awardsでベスト男性アーティスト賞に輝いた**TOMORROW X TOGETHER（TXT）のヨンジュン**が、ハノイのステージで特別なソロパフォーマンスを披露します。
+
+## 2027年K-POP戦略におけるハノイ開催の意義
+
+これまで日本、タイ、インドネシアなどで開催されてきた大型K-POP授賞式が、新たにハノイの大規模展示会場へ進出することは大きな意味を持ちます。ベトナムは東南アジアの中でも若年層比率が高く、音楽ストリーミングとライブ市場が急成長している注目エリアです。今回のハノイ開催は、2027年に向けたK-POPの東南アジア展開とライブ市場拡大の現在地を鮮やかに映し出しています。
 
 <!-- es -->
 
-Los ***Golden Disc Awards 2027*** llegarán en enero al **Vietnam Exposition Center de Hanói**. El primer adelanto del cartel reúne a **CORTIS** y **ZEROBASEONE** en la noche inaugural y a **Yeonjun de TXT** en solitario en la segunda jornada, consolidando a Vietnam como plaza clave para los grandes espectáculos del K-Pop.
+La ceremonia musical con mayor trayectoria de Corea del Sur, los ***Golden Disc Awards 2027***, trasladará su escenario en **enero de 2027** a **Hanói, Vietnam**. Los organizadores revelaron oficialmente la primera ola de artistas confirmados para las dos noches de gala en el **Vietnam Exposition Center**, apostando por una combinación de figuras emergentes de quinta generación y el poder solista de la cuarta generación.
+
+## Lo más destacado de la primera y segunda jornada
+
+El primer adelanto del cartel reparte grandes atractivos entre ambas noches de espectáculo:
+
+- **Noche inaugural (Día 1):** El grupo revelación **CORTIS** —impulsado por un otoño histórico que unió la entrada de su EP *GREENGREEN* en el Billboard 200 con el premio a Canción del Año en los MAMA Awards 2026— compartirá la apertura junto a los favoritos del público **ZEROBASEONE**.
+- **Segunda noche (Día 2):** **Yeonjun**, integrante de **TOMORROW X TOGETHER (TXT)**, llegará a Hanói para ofrecer un escenario en solitario dedicado, poco después de conquistar el galardón a Mejor Artista Masculino en los MAMA Awards 2026 celebrados en Osaka.
+
+## Por qué Hanói es clave en la estrategia K-Pop de 2027
+
+Tras el paso de grandes premios del K-Pop por Japón, Tailandia e Indonesia, llevar los Golden Disc Awards al enorme recinto ferial de Hanói refleja el rápido ascenso de Vietnam como uno de los mercados de streaming y conciertos más jóvenes y dinámicos del Sudeste Asiático, consolidando su peso en el circuito en vivo de 2027.

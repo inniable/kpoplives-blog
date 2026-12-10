@@ -104,16 +104,36 @@ With its first trailer already sparking discussion across film and fandom commun
 
 <!-- jp -->
 
-ハリウッド大手スタジオによるK-POP映画化がいよいよ本格化します。**パラマウント・ピクチャーズ**は、ソウルを舞台にした青春音楽ドラマ***『K-Pop: The Debut』***の公式予告編とポスターを初公開し、**2027年2月26日**の劇場公開を発表しました。
+ハリウッド大手スタジオによるK-POPの本格映画化が、いよいよ全国のシネコンへと広がります。**パラマウント・ピクチャーズ（Paramount Pictures）**は、ソウルを舞台にした青春音楽ドラマ***『K-Pop: The Debut』***の公式予告編とポスターを初公開し、**2027年2月26日**に劇場公開することを発表しました。
 
-### ソウルの練習生システムを描く青春ミュージカル
+## ソウルの練習生システムを描く青春の旅路
 
-物語は、韓国系アメリカ人の若者がソウルへ渡り、過酷なレッスンや審査を乗り越えながらデビューを目指す成長ストーリー。従来のライブフィルムやドキュメンタリーを超え、一般の映画ファンをも巻き込むハリウッド主流ジャンルとしてのK-POPの可能性を示す意欲作として注目を集めています。
+予告編では、韓国系アメリカ人の歌手志望者が韓国へ渡り、シビアなダンススタジオでのレッスンやボーカル評価、そしてソウルのアイドル育成システム特有の精神的プレッシャーに立ち向かう姿が描かれています。オリジナルのポップサウンドと異文化に飛び込む成長物語を掛け合わせ、K-POPの舞台裏の規律を往年のハリウッド・ダンス映画や音楽ドラマの系譜へと接続しています。
+
+## メジャースタジオがK-POP映画に賭ける理由
+
+これまで劇場で上映されるK-POP作品といえば、既存ファン向けのコンサートフィルムやツアードキュメンタリーが中心でした。パラマウントがオリジナル脚本の実写劇場長編を送り出す背景には、より大きな商業的野心があります。
+
+- **世代を超えた劇場訴求力：** ディアスポラの青春物語とスタジアム級の振付を組み合わせることで、熱心なK-POPファンだけでなく一般の映画観客にも訴求します。
+- **サウンドトラックとの相乗効果：** 映画のために制作されたオリジナル楽曲は、公開週末前からTikTokやSpotifyでの発見・拡散を後押しします。
+- **グローバルなソフトパワー：** ソウルの練習室やストリートカルチャー、音楽産業を全米・世界のワイドリリース作品の中心に据えることで、K-POPは世界のポップシネマの定番ジャンルとして定着しつつあります。
+
+初予告編の公開直後から映画業界とファンダム双方で話題を呼んでおり、2027年初頭で最も注目されるポップカルチャー作品のひとつになりそうです。
 
 <!-- es -->
 
-Hollywood lleva el universo del K-Pop a la gran pantalla con una ambiciosa producción de estudio. **Paramount Pictures** reveló el primer tráiler y póster de ***K-Pop: The Debut***, un drama musical ambientado en Seúl que llegará a los cines el **26 de febrero de 2027**.
+La apuesta de Hollywood por el K-Pop llega oficialmente a las grandes salas de cine. **Paramount Pictures** presentó el primer tráiler y póster oficiales de ***K-Pop: The Debut***, un drama musical juvenil ambientado en Seúl cuyo estreno en cines está programado para el **26 de febrero de 2027**.
 
-### Del cine-concierto al gran estreno comercial
+## El viaje por el sistema de aprendices en Seúl
 
-La historia sigue a una aspirante coreano-estadounidense que viaja a Corea del Sur para enfrentarse al exigente sistema de aprendices. Más allá de los documentales de gira, esta apuesta confirma que el K-Pop ya forma parte del cine musical global de gran presupuesto.
+El adelanto presenta a una joven aspirante a cantante coreano-estadounidense que viaja a Corea del Sur para enfrentarse a exigentes estudios de coreografía, evaluaciones vocales y la presión emocional del circuito de entrenamiento en Seúl. Al combinar producción pop original con el choque cultural de descubrir un nuevo entorno, la película sitúa la disciplina detrás del K-Pop junto a los clásicos dramas musicales y de baile de Hollywood.
+
+## Por qué los grandes estudios apuestan por el cine K-Pop
+
+Durante años, la presencia teatral del K-Pop se limitó principalmente a películas de conciertos y documentales de gira dirigidos a seguidores ya consolidados. Un largometraje de ficción guionizado por un estudio mayor refleja una ambición comercial mucho más amplia:
+
+- **Atractivo intergeneracional en salas:** Unir un relato juvenil de la diáspora con coreografías de nivel estadio invita tanto al público general como a los fans más fieles.
+- **Sinergia con la banda sonora:** Las canciones originales creadas para el cine suelen impulsar el descubrimiento en TikTok y Spotify mucho antes del fin de semana de estreno.
+- **Poder blando global:** Llevar las salas de ensayo, la cultura urbana y la industria musical de Seúl al centro de un estreno amplio de Paramount consolida al K-Pop dentro del cine pop mundial.
+
+Con su primer tráiler ya generando conversación entre comunidades cinéfilas y de fans, *K-Pop: The Debut* se perfila como uno de los estrenos de cultura pop más observados de comienzos de 2027.

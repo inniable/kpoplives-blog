@@ -86,15 +86,40 @@ ATEEZ가 개척한 글로벌 투어링 모델처럼, **P1Harmony**는 **북미�
 
 <!-- jp -->
 
-競争が激化する2026年のK-POPシーンにおいて、Big 4の巨大な資本なしで息の長い海外人気を築くことは容易ではありません。**P1Harmony（FNC）**と**Billlie（MYSTIC STORY）**は、その確かな2つの答えを示しています。
+情報過多ともいえる2026年のK-POPカレンダーにおいて、1週間だけバイラルな話題をさらうことは可能でも、Big 4のような巨大なマーケティング資本なしに何年も存在感を保ち続けることこそが真の試金石です。中堅シーンを代表する**P1Harmony**（FNCエンターテインメント）と**Billlie**（MYSTIC STORY）は、長期戦で勝ち抜くための見事な手本を示しています。
 
-- **P1Harmonyの道（海外ツアーの積み上げ）：** 北米を中心とした精力的なライブ活動で現地ファンとの直接的な絆を強め、揺るぎないツアー基盤を確立。
-- **Billlieの道（唯一無二の世界観）：** 映画的なミステリー物語とジャンル横断のサウンドで、活動期を超えて愛されるアート性を貫いています。
+## 戦略1：都市ごとに会場を制するライブ力（P1Harmony）
 
-11月の新人ブランド評判で**ALPHA DRIVE ONE**ら次世代ルーキーも台頭する中、結局のところ長期的な武器になるのは「他に代えがたい個性」なのです。
+ATEEZが切り開いたツアー主導の道を継ぐように、**P1Harmony**は**北米およびグローバルのライブステージ**へ徹底的に投資してきました。
+
+- **現場での直接的な絆：** 韓国国内のチャートでの爆発的ヒットを待つのではなく、海外ファンのもとへ自ら足を運び、対面で熱量を届ける道を選びました。
+- **強固なツアー経済：** ライブ会場の熱狂がリピートでのアルバム購買につながり、安定したツアー収益基盤を生み出しています。
+
+## 戦略2：唯一無二のアートワールドを構築する（Billlie）
+
+一方、**Billlie**はMYSTIC STORYのもとで、**妥協のないコンセプト表現**という対照的なアプローチを貫いています。
+
+- **インディーズSFミステリーのような連続性：** どのミニアルバムも長編物語の1章のように設計され、ジャズテイストのポップ、ロックリフ、緻密な振付を融合させています。
+- **活動期を超える支持：** 音楽評論家や海外ファンがプロモーション終了後も繰り返し聴き返す作品性を確立しました。
+
+さらに2026年11月中旬の新人ブランド評判ランキングでは、実績ある第5世代グループと並んで**ALPHA DRIVE ONE**などの新鋭も浮上しており、ツアーの底力であれ世界観の構築であれ、揺るぎないオリジナリティこそがK-POP最強の通貨であることが証明されています。
 
 <!-- es -->
 
-En el competitivo calendario del K-Pop de 2026, sostener relevancia internacional sin el presupuesto de las Big 4 exige una visión clara. **P1Harmony** (FNC Entertainment) y **Billlie** (Mystic Story) representan dos estrategias ejemplares.
+En el hiperactivo calendario del K-Pop de 2026, conseguir un titular viral durante una semana es posible; mantenerse vigente año tras año sin el poderío de marketing de las Big 4 es la verdadera prueba. Dos referentes de agencias medianas, **P1Harmony** (FNC Entertainment) y **Billlie** (Mystic Story), ofrecen una clase magistral sobre cómo ganar a largo plazo.
 
-Mientras P1Harmony construyó una base leal a golpe de giras constantes en Norteamérica y el extranjero, Billlie apostó por una narrativa conceptual cinematográfica y una producción musical arriesgada que conquista a la crítica. Junto al ascenso de nuevos rookies como **ALPHA DRIVE ONE** en los rankings de reputación de noviembre, confirman que la autenticidad es la moneda más fuerte del K-Pop.
+## Estrategia 1: Conquistar cada sala, ciudad por ciudad (P1Harmony)
+
+Siguiendo la ruta de giras abierta por ATEEZ, **P1Harmony** ha invertido sin descanso en los **escenarios en vivo de Norteamérica y el circuito internacional**.
+
+- **Conexión cara a cara:** En lugar de esperar un golpe de suerte en las listas domésticas, salieron al encuentro directo de su público extranjero.
+- **Economía de gira sólida:** La energía de sus conciertos se traduce en compradores recurrentes de álbumes y en una base comercial estable fuera de Corea.
+
+## Estrategia 2: Construir un mundo artístico inconfundible (Billlie)
+
+**Billlie** optó por un camino igual de definido: una **propuesta conceptual sin concesiones** bajo el sello Mystic Story.
+
+- **Narrativa de misterio:** Cada miniálbum funciona como un capítulo de ciencia ficción independiente, combinando pop con tintes de jazz, riffs de rock y coreografías intrincadas.
+- **Valor duradero:** Críticos musicales y fans internacionales regresan a su catálogo mucho después de que concluyen los ciclos promocionales.
+
+Mientras tanto, los rankings de reputación de marca para rookies de mediados de noviembre de 2026 muestran el ascenso de nuevos aspirantes como **ALPHA DRIVE ONE** junto a nombres ya asentados de la quinta generación, confirmando que, ya sea mediante el rigor de las giras o la creación de universos propios, la originalidad sigue siendo la moneda más valiosa del K-Pop.
