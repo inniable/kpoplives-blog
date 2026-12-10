@@ -16,8 +16,9 @@ readTimeKo: "7분 소요"
 readTimeJp: "読了目安 7分"
 readTimeEs: "7 min de lectura"
 tags: ["Japan Dome Tour", "Tokyo Dome", "K-Pop Industry", "IU", "ENHYPEN", "TXT", "Stray Kids", "Column"]
-coverImage: "/images/cover-world-tour.webp"
-coverAlt: "K-Pop Japan Dome and National Stadium 2026-2027 tour boom editorial column cover"
+coverImage: "/images/cover-iu-stadium-dome-2026.webp"
+coverAlt: "IU performing live on stage during her stadium concert — 2026-2027 K-Pop Japan dome & stadium rush column cover"
+coverCredit: "Photo by Selfiepod / Wikimedia Commons (CC BY 4.0)"
 featured: true
 summaryEn: "Between late 2026 and spring 2027, K-Pop is experiencing its densest-ever Japan dome and stadium rush—from the 2026 Music Bank Global Festival at Tokyo's National Stadium and BIGBANG's 20th-anniversary domes to ENHYPEN and TXT's four-dome circuits, Stray Kids' stadium shows, and IU's historic April 2027 Tokyo Dome debut as the first Korean female soloist. This column explains the structural economics behind Japan's touring dominance (Seoul venue bottlenecks, urban dome infrastructure, high-margin merchandise and fanclubs) alongside the honest flip side: weak-yen economics and rising VIP ticket prices are pushing Japanese K-Pop fans from casual multi-stanning into deliberate 'oshi selection.'"
 summaryKo: "2026년 겨울부터 2027년 봄까지 K-POP 역사상 가장 촘촘한 '일본 돔·스타디움 러시'가 펼쳐지고 있습니다. 도쿄 국립경기장 뮤직뱅크 페스티벌, BIGBANG 20주년 돔투어, ENHYPEN·TXT 4대 돔, Stray Kids 스타디움, 그리고 아이유(IU)의 한국 여성 솔로 최초 도쿄돔(2027년 4월)까지 이어지는 현상의 이면을 분석합니다. 서울 공연장 부족과 일본의 압도적인 투어 수익 구조라는 '빛'과 함께, 엔저 및 VIP 티켓값 상승으로 일본 팬들이 '진짜 최애 1팀만 골라 가는(推し活選別)' 시대로 접어든 현실을 냉정하게 짚었습니다."
