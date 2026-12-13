@@ -1,6 +1,6 @@
 ---
 title: "2026 KBS Song Festival 'PLAYVERSE' (Dec 18): Full 28-Act Lineup, MCs Choo Young-woo & Bang Ji-min, Hulu/KBS World Watch Guide—And Why Seoul's Lineup Hits Different"
-titleKo: "도쿄엔 스타디움, 서울엔 2천석 아레나? 2026 KBS 가요대축제 'PLAYVERSE'(12/18) 전 출연진·MC·시청방법 총정리 & 에디터의 시선"
+titleKo: "도쿄엔 스타디움, 서울엔 라이브 강자 총출동 — 2026 KBS 가요대축제 'PLAYVERSE'(12/18) 전 출연진·MC·시청방법 총정리 & 에디터의 시선"
 titleJp: "【12/18生放送】2026 KBS歌謡祭『PLAYVERSE』全出演者28組・MC・Hulu＆KBS World視聴方法まとめ——国立競技場とは別次元の“実力派ラインアップ”に注目"
 titleEs: "2026 KBS Song Festival 'PLAYVERSE' (18 dic): cartel completo de 28 artistas, MCs, cómo verlo en Hulu/KBS World y por qué Seúl sorprende este año"
 description: "Complete guide to the 2026 KBS Song Festival 'PLAYVERSE' on Friday, December 18 at Seoul's KBS Arena: MCs Choo Young-woo & izna's Bang Ji-min, full lineup (Kim Jae-joong, CL, Jay Park, MAMAMOO, TXT, NMIXX, KISS OF LIFE, tripleS, MEOVV, BESTie), Hulu & KBS World streaming, plus our candid take on the Tokyo vs. Seoul split."
@@ -70,7 +70,7 @@ sources:
 
 Wait—didn't KBS just ship 25 of K-Pop's biggest stadium idols to Tokyo's National Stadium for the [2026 Music Bank Global Festival in Japan](/posts/2026-music-bank-global-festival-japan-lineup-mcs-hulu-watch-guide/)?
 
-So when KBS announced that its domestic **2026 KBS Song Festival (*Gayo Daechukje*)** would return to Seoul's modest **KBS Arena** on **Friday, December 18**, plenty of Korean fans raised an eyebrow. Yet look past the venue size at the actual 28-act roster under this year's **"PLAYVERSE"** banner, and something surprising jumps out: **KBS accidentally built the boldest, most vocal-heavy cross-generation lineup of the entire 2026 year-end season.**
+So when KBS announced that its domestic **2026 KBS Song Festival (*Gayo Daechukje*)** would return to Seoul's compact **KBS Arena** on **Friday, December 18**—continuing the two-track Tokyo/Seoul split that began after the 2023 public backlash over overseas year-end broadcasts—the contrast in venue scale was impossible to ignore. Yet look past the arena size at the actual 28-act roster under this year's **"PLAYVERSE"** banner, and something surprising jumps out: **KBS built the boldest, most vocal-heavy cross-generation lineup of the entire 2026 year-end season.**
 
 ## 1. Quick Broadcast & Streaming Guide (Dec 18, 2026)
 
@@ -90,7 +90,7 @@ So when KBS announced that its domestic **2026 KBS Song Festival (*Gayo Daechukj
 
 ## 3. INNIS's Take: The Honest Catch Behind Tokyo Stadium vs. Seoul Arena
 
-Let's not sugarcoat the elephant in the room: **Korean fans have every right to feel irritated that KBS exported its 50,000-seat stadium spectacle to Tokyo while shrinking the Seoul broadcast into KBS Arena.** Financially, we already know why—Japanese stadium tickets pay the bills in ways a free domestic broadcast never can.
+Let's look honestly at how KBS split its year-end calendar since the 2023 controversy over holding its year-end festival in Japan: **the massive stadium-scale spectacle went to Tokyo's National Stadium, while the domestic Seoul broadcast settled into the much more compact KBS Arena.** Financially, the logic is obvious—Japanese stadium tickets fund large-scale touring production in ways a domestic TV broadcast cannot.
 
 **Here is the twist, though:** because the December 18 Seoul show isn't chasing stadium pyro and Big-4 headliner politics, KBS booked **live-mic killers**. Putting **Kim Jae-joong, CL, MAMAMOO, Soyeon, NMIXX, and KISS OF LIFE** under one roof—plus a nostalgic reunion stage from **BESTie**—means Friday night could quietly deliver **the best raw live vocals of December 2026**. Between Tokyo's stadium spectacle and Seoul's vocal clash, which lineup actually wins for you?
 
@@ -98,7 +98,7 @@ Let's not sugarcoat the elephant in the room: **Korean fans have every right to 
 
 잠깐, KBS가 바로 며칠 전(12/12~13) [도쿄 국립경기장 뮤직뱅크](/ko/posts/2026-music-bank-global-festival-japan-lineup-mcs-hulu-watch-guide/)에 25팀의 대형 스타디움 아이돌을 전부 데려가지 않았나?
 
-그래서 **12월 18일(금)** 열리는 국내 본방송 **'2026 KBS 가요대축제(PLAYVERSE)'**가 서울 강서구 **KBS 아레나**로 돌아온다고 했을 때, 적지 않은 국내 팬들이 *"도쿄엔 5만 석 스타디움, 서울엔 2천 석 아레나냐"*며 고개를 갸웃했습니다. 그런데 막상 공개된 **28팀 라인업**을 뜯어보면 이야기가 확 달라집니다. **화려한 스타디움 불꽃 대신, 올 연말 가장 독한 '라이브 실력파·세대 대통합' 판이 짜여버렸기 때문입니다.**
+2023년 '가요대축제 일본 개최' 논란 이후 KBS는 일본 대형 공연(*뮤직뱅크 글로벌 페스티벌*)과 국내 연말 방송(*KBS 가요대축제*)을 이원화해 운영해 왔습니다. 올해도 **도쿄 국립경기장**과 **서울 강서구 KBS 아레나**의 규모 차이는 여전히 눈에 띄지만, 막상 **12월 18일(금) 서울 'PLAYVERSE' 28팀 라인업**을 뜯어보면 이야기가 달라집니다. **스타디움 규모 대신, 올 연말 가장 독한 '라이브 실력파·세대 대통합' 판을 짜놓았기 때문입니다.**
 
 ## 1. 한눈에 보는 2026 KBS 가요대축제 방송·시청 가이드
 
@@ -118,7 +118,7 @@ Let's not sugarcoat the elephant in the room: **Korean fans have every right to 
 
 ## 3. 에디터의 시선: '도쿄 스타디움 vs 서울 아레나' 편성의 진짜 쟁점
 
-솔직히 짚고 넘어가야 합니다. **수익성이 보장되는 대형 스타디움 축제는 일본 도쿄에 열어두고, 정작 국내 연말 무대는 소규모 아레나로 축소한 편성**에 국내 팬들이 서운함을 느끼는 건 지극히 당연합니다.
+2023년 일본 개최 논란 이후 자리 잡은 이원화 구조를 냉정히 보면, **수익성이 높은 대형 스타디움 축제는 일본 투어로 돌리고 국내 본방송은 실내 아레나로 차별화**하는 전략이 이제 완전히 굳어졌습니다. 규모 면에서는 아쉬움이 남을 수 있는 대목입니다.
 
 **하지만 반전은 무대의 결에 있습니다.** 도쿄가 '대형 팬덤 집결'에 초점을 맞췄다면, 12월 18일 서울 KBS 아레나는 **김재중·CL·마마무·소연·NMIXX·키스오브라이프**처럼 마이크 하나만 쥐여줘도 무대를 찢는 **진짜 라이브 강자들**로 꽉 채웠습니다. 규모는 도쿄가 압도적이지만, **'귀가 가장 즐거운 연말 무대'**는 의외로 이번 주 금요일 서울에서 터질지도 모릅니다. 여러분은 도쿄 스타디움파인가요, 서울 라이브파인가요?
 
