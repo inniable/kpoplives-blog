@@ -16,7 +16,7 @@ readTimeKo: "6분 소요"
 readTimeJp: "読了目安 6分"
 readTimeEs: "6 min de lectura"
 tags: ["KBS Song Festival 2026", "PLAYVERSE", "TXT", "NMIXX", "Kim Jae-joong", "MAMAMOO", "CL", "KISS OF LIFE", "Hulu"]
-coverImage: "/images/cover-2026-christmas-2027-newyear-kpop-concerts.webp"
+coverImage: "/images/cover-kbs-gayo-2026-playverse.webp"
 coverAlt: "2026 KBS Song Festival PLAYVERSE year-end K-Pop concert stage backdrop"
 featured: true
 summaryEn: "Less than a week after KBS packed 25 mega-idols into Tokyo's National Stadium for Music Bank Japan, the network returns home to Seoul's intimate KBS Arena on Friday, December 18 for the 2026 KBS Song Festival ('PLAYVERSE'). Hosted by actor Choo Young-woo and izna's Bang Ji-min (featuring a joint MC stage), the ~28-act bill skips stadium spectacle in favor of a wild, vocal-heavy generational collision: Kim Jae-joong, CL, Jay Park, MAMAMOO, Soyeon, TXT, Yeonjun, NMIXX, KISS OF LIFE, tripleS, MEOVV, izna, KiiiKiii, and viral-revival act BESTie. Fans in Japan can stream live via Hulu Japan or KBS World."

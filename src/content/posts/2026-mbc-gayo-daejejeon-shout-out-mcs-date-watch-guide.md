@@ -16,7 +16,7 @@ readTimeKo: "6분 소요"
 readTimeJp: "読了目安 6分"
 readTimeEs: "6 min de lectura"
 tags: ["MBC Gayo Daejejeon 2026", "SHOUT OUT", "SHINee Minho", "aespa Karina", "TWS Dohoon", "Muniverse", "Year-End K-Pop"]
-coverImage: "/images/cover-world-tour.webp"
+coverImage: "/images/cover-mbc-gayo-2026-shout-out.webp"
 coverAlt: "2026 MBC Gayo Daejejeon SHOUT OUT New Year's Eve K-Pop broadcast stage"
 featured: true
 summaryEn: "Closing out K-Pop's 2026 broadcast calendar on Thursday, December 31 at 8:50 PM KST, the '2026 MBC Gayo Daejejeon: SHOUT OUT' unites three generations of hosts: SHINee's Minho (making history as the first male idol to host four consecutive years), aespa's Karina (making her year-end festival MC debut), and TWS's Dohoon. Built around cross-generational tribute stages, the show airs live on MBC TV in Korea and streams globally via Muniverse."
