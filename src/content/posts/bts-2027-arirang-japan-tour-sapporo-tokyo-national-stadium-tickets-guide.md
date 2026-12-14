@@ -96,11 +96,18 @@ Fresh off dominating [Billboard's 2026 Year-End Top 10 K-Pop Tours Boxscore](/po
 
 All tickets for the 2027 Japan extension are allocated by lottery in three primary waves:
 
-| Priority Wave | Eligibility | Application Window (JST) |
-| :--- | :--- | :--- |
-| **1st — Fastest Pre-Sale** | **BTS JAPAN OFFICIAL FANCLUB** members who purchase eligible *BTS The 5th Album 'ARIRANG'* CD via designated stores *(requires order number + FC ID)* | **Thu, Jan 7, 2027 (13:00) – Thu, Jan 14, 2027 (23:59)** |
-| **2nd — Japan FC Lottery** | **BTS JAPAN OFFICIAL FANCLUB** members | **Wed, Jan 27, 2027 (13:00) – Mon, Feb 1, 2027 (23:59)** |
-| **3rd — Mobile FC Lottery** | **BTS JAPAN OFFICIAL MOBILE** members | **Starts Wed, Feb 10, 2027 (13:00)** |
+| Priority Wave | Eligibility | Application Window (JST) | Results & Payment (JST) |
+| :--- | :--- | :--- | :--- |
+| **1st — Fastest Pre-Sale** | **BTS JAPAN OFFICIAL FANCLUB** members who purchase eligible *BTS The 5th Album 'ARIRANG'* CD via designated stores *(requires order number + FC ID)* | **Thu, Jan 7 (13:00) – Thu, Jan 14, 2027 (23:59)** | **Results & Payment:** Jan 29 (18:00) – Feb 1 (23:00) |
+| **2nd — Japan FC Lottery** | **BTS JAPAN OFFICIAL FANCLUB** members | **Wed, Jan 27 (13:00) – Mon, Feb 1, 2027 (23:59)** | **Results & Payment:** Feb 12 (18:00) – Feb 15 (23:00) |
+| **3rd — Mobile FC Lottery** | **BTS JAPAN OFFICIAL MOBILE** members | **Wed, Feb 10 (13:00) – Mon, Feb 15, 2027 (23:59)** | **Results & Payment:** Feb 26 (18:00) – Feb 28 (23:00) |
+
+### Critical Official Lottery Rules (Do Not Miss!)
+- **In-Store Cash/Convenience Payment Only:** Payment for all three lottery waves is accepted **ONLY at Lawson or Ministop convenience stores inside Japan** (*no credit card or other payment methods accepted*—overseas fans must plan accordingly).
+- **Ticket Limit & Companion Membership Rules:** Up to **4 tickets per show** per member across all tiers.
+  - **VVIP / VIP:** Up to 2nd choice per show; **both the applicant AND all companions must be active members** (Japan FC for Waves 1–2; Mobile FC for Wave 3).
+  - **SS / S / A:** Up to 3rd choice per show; **non-member companions are allowed**.
+- **Separate Application Pages:** `[VVIP / VIP]` and `[SS / S / A]` use **separate application pages**. Each member may apply once to *both* pages per show (maximum 1 winning tier per show; duplicate wins for the same show across different waves are automatically disqualified).
 
 ## 3. Official Seat Tiers, Prices (Tax Included) & Perks
 
@@ -142,11 +149,18 @@ Booking **seven nights at Japan National Stadium**—a venue so tightly capped f
 
 ## 2. 일본 티켓 선행 추첨 일정 (전 석 추첨제)
 
-| 차수 | 응모 자격 | 접수 기간 (일본 시간) |
-| :--- | :--- | :--- |
-| **1차 — 최속 선행** | **일본 공식 FC 회원** 중 지정 스토어에서 정규 5집 `'ARIRANG'` CD 구매자 *(주문번호 + FC 회원정보 필요)* | **2027년 1월 7일(목) 13:00 ~ 1월 14일(목) 23:59** |
-| **2차 — 일본 FC 선행** | **BTS JAPAN OFFICIAL FANCLUB** 회원 | **2027년 1월 27일(수) 13:00 ~ 2월 1일(월) 23:59** |
-| **3차 — 모바일 선행** | **BTS JAPAN OFFICIAL MOBILE** 회원 | **2027년 2월 10일(수) 13:00 ~** |
+| 차수 | 응모 자격 | 접수 기간 (일본 시간) | 당첨 발표 · 입금 기간 |
+| :--- | :--- | :--- | :--- |
+| **1차 — 최속 선행** | **일본 공식 FC 회원** 중 지정 스토어에서 정규 5집 `'ARIRANG'` CD 구매자 *(주문번호 + FC 회원정보 필요)* | **1월 7일(목) 13:00 ~ 1월 14일(목) 23:59** | **1월 29일(금) 18:00 ~ 2월 1일(월) 23:00** |
+| **2차 — 일본 FC 선행** | **BTS JAPAN OFFICIAL FANCLUB** 회원 | **1월 27일(수) 13:00 ~ 2월 1일(월) 23:59** | **2월 12일(금) 18:00 ~ 2월 15일(월) 23:00** |
+| **3차 — 모바일 선행** | **BTS JAPAN OFFICIAL MOBILE** 회원 | **2월 10일(수) 13:00 ~ 2월 15일(월) 23:59** | **2월 26일(금) 18:00 ~ 2월 28일(일) 23:00** |
+
+### ⚠️ 공식 응모·입금 필수 주의사항 (원정팬 필독)
+- **입금 방법 한정:** 1~3차 모두 **일본 국내 로손(LAWSON) · 미니스톱(MINISTOP) 매장에서만 입금 가능**하며, 신용카드 등 기타 결제 수단은 선택 불가합니다.
+- **매수 제한 및 동행자 규정 (1회원 1공연당 최대 4매):**
+  - **[VVIP석 / VIP석]:** 1공연당 최대 제2희망까지 응모 가능 / **신청자·동행자 전원 회원 필수** *(1·2차는 일본 FC 회원, 3차는 모바일 회원)*.
+  - **[SS석 / S석 / A석]:** 1공연당 최대 제3희망까지 응모 가능 / **동행자는 비회원도 가능**.
+- **신청 페이지 분리:** `[VVIP/VIP]`와 `[SS/S/A]`는 신청 페이지가 다르며, 1공연당 양쪽 각각 1회씩 응모할 수 있습니다(당첨은 1공연당 1석종만, 타 선행에서 이미 당첨된 동일 공연은 낙선 처리).
 
 ## 3. 좌석 등급별 공식 티켓 가격 & 특전 (세금 포함)
 
@@ -188,11 +202,18 @@ Booking **seven nights at Japan National Stadium**—a venue so tightly capped f
 
 ## 2. チケット先行抽選スケジュール（全席抽選制）
 
-| 先行ステップ | 対象条件 | 受付期間 |
-| :--- | :--- | :--- |
-| **① 最速：CD購入者先行** | **BTS JAPAN OFFICIAL FANCLUB会員**かつ対象ストアで『ARIRANG』CD購入者（※注文番号が必要） | **2027年1月7日（木）13:00 〜 1月14日（木）23:59** |
-| **② JAPAN FC会員先行** | **BTS JAPAN OFFICIAL FANCLUB** 会員 | **2027年1月27日（水）13:00 〜 2月1日（月）23:59** |
-| **③ MOBILE会員先行** | **BTS JAPAN OFFICIAL MOBILE** 会員 | **2027年2月10日（水）13:00 〜** |
+| 先行ステップ | 対象条件 | 受付期間 | 当落発表・入金期間 |
+| :--- | :--- | :--- | :--- |
+| **① 最速：CD購入者先行** | **JAPAN FC会員**＋対象ストアで『ARIRANG』CD購入者（※注文番号必須） | **1/7(木) 13:00 〜 1/14(木) 23:59** | **1/29(金) 18:00 〜 2/1(月) 23:00** |
+| **② JAPAN FC会員先行** | **BTS JAPAN OFFICIAL FANCLUB** 会員 | **1/27(水) 13:00 〜 2/1(月) 23:59** | **2/12(金) 18:00 〜 2/15(月) 23:00** |
+| **③ MOBILE会員先行** | **BTS JAPAN OFFICIAL MOBILE** 会員 | **2/10(水) 13:00 〜 2/15(月) 23:59** | **2/26(金) 18:00 〜 2/28(日) 23:00** |
+
+### ⚠️ 申込み・入金の重要ルールまとめ
+- **入金方法：** 全先行とも**日本国内のローソン・ミニストップ店舗でのみ入金可能**（その他決済方法は選択不可）。
+- **枚数制限（1会員1公演につき4枚まで）：**
+  - **【VVIP席／VIP席】** 最大第2希望まで申込可／**申込者・同行者ともに会員必須**（①②はJAPAN FC会員、③はMOBILE会員）。
+  - **【SS席／S席／A席】** 最大第3希望まで申込可／**同行者は非会員でも申込可能**。
+- **申込ページ別枠：** `[VVIP/VIP]`と`[SS/S/A]`は申込ページが異なり、1公演につき各1回ずつ申込可能（当選は1公演1席種まで／他先行で当選済みの同一公演は落選対象）。
 
 ## 3. 席種別チケット料金（税込）＆特典一覧
 
@@ -231,9 +252,11 @@ El **14 de diciembre de 2026**, **BTS** anunció oficialmente **9 conciertos adi
 ## 2. Fechas de sorteo y precios oficiales de entradas
 
 Todas las entradas se asignan por sorteo en tres fases principales:
-1. **Preventa más rápida (FC + compra de CD `'ARIRANG'`):** del **7 de enero (13:00 JST) al 14 de enero de 2027 (23:59 JST)**.
-2. **Sorteo BTS JAPAN OFFICIAL FANCLUB:** del **27 de enero al 1 de febrero de 2027**.
-3. **Sorteo BTS JAPAN OFFICIAL MOBILE:** desde el **10 de febrero de 2027 (13:00 JST)**.
+1. **Preventa más rápida (FC + compra de CD `'ARIRANG'`):** solicitud del **7 al 14 de enero**; resultados y pago del **29 de enero al 1 de febrero de 2027**.
+2. **Sorteo BTS JAPAN OFFICIAL FANCLUB:** solicitud del **27 de enero al 1 de febrero**; resultados y pago del **12 al 15 de febrero de 2027**.
+3. **Sorteo BTS JAPAN OFFICIAL MOBILE:** solicitud del **10 al 15 de febrero**; resultados y pago del **26 al 28 de febrero de 2027**.
+
+**Reglas clave oficiales:** pago permitido **únicamente en tiendas Lawson o Ministop dentro de Japón** (sin otros métodos); límite de **4 entradas por concierto**; para **VVIP/VIP** tanto el solicitante como los acompañantes deben ser miembros del club correspondiente, mientras que **SS/S/A** admite acompañantes no miembros (páginas de solicitud separadas, hasta 1 categoría ganadora por show).
 
 **Precios oficiales (impuestos incluidos):**
 - **VVIP:** **¥65,000** *(prueba de sonido previa + mercancía exclusiva)*
