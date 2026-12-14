@@ -1,14 +1,15 @@
 ---
-title: "2026 MBC Gayo Daejejeon 'SHOUT OUT' (Dec 31): MCs Minho, Karina & Dohoon, Broadcast Time, Muniverse Global Streaming & Year-End Comparison"
-titleKo: "민호 4년 연속·카리나 첫 연말 MC — '2026 MBC 가요대제전: 샤라웃(SHOUT OUT)' 일정·MC·시청방법 총정리 & 연말 3사 비교"
-titleJp: "【12/31生放送】2026 MBC歌謡大祭典『SHOUT OUT』MC（SHINeeミンホ・aespaカリナ・TWSドフン）・放送時間・視聴方法まとめ"
-titleEs: "2026 MBC Gayo Daejejeon 'SHOUT OUT' (31 dic): MCs Minho, Karina y Dohoon, horario, cómo verlo en Muniverse y comparativa de fin de año"
-description: "Complete guide to the 2026 MBC Gayo Daejejeon 'SHOUT OUT' airing Thursday, December 31, 2026 at 8:50 PM KST: confirmed MCs SHINee's Minho (4th straight year), aespa's Karina (year-end MC debut), and TWS's Dohoon, venues, Muniverse global streaming, and how MBC's New Year's Eve show stacks up against KBS and SBS."
-descriptionKo: "2026년 12월 31일(목) 밤 8시 50분 생방송 '2026 MBC 가요대제전: 샤라웃(SHOUT OUT)' 완벽 가이드. 남자 아이돌 최초 4년 연속 MC 민호(샤이니), 연말 첫 메인 MC 카리나(에스파), 도훈(TWS) 3MC 조합과 테마, MBC·뮤니버스 글로벌 시청 방법, KBS·SBS 연말 가요대전 비교까지 정리했습니다."
-descriptionJp: "2026年12月31日（木）20:50生放送『2026 MBC歌謡大祭典：SHOUT OUT』完全まとめ。4年連続MCのSHINeeミンホ、年末初MCのaespaカリナ、TWSドフンの3MC体制、テーマ解説、MBC・Muniverse・KNTV視聴ガイド、KBS・SBSとの違いまで徹底解説。"
-descriptionEs: "Guía completa del 2026 MBC Gayo Daejejeon 'SHOUT OUT' el 31 de diciembre a las 20:50 KST: presentadores confirmados (Minho de SHINee, Karina de aespa y Dohoon de TWS), concepto, dónde verlo en directo por Muniverse y comparativa con KBS y SBS."
+title: "2026 MBC Gayo Daejejeon 'SHOUT OUT' (Dec 31): Full 37-Act Lineup (Stray Kids, aespa, IVE, ENHYPEN, TXT, RIIZE, PLAVE), MCs Minho·Karina·Dohoon & Watch Guide"
+titleKo: "총 37팀 확정! '2026 MBC 가요대제전: 샤라웃(SHOUT OUT)' 전체 라인업(스키즈·에스파·아이브·엔하이픈·TXT·플레이브·리센느)·MC·시청방법 총정리"
+titleJp: "【全37組確定】2026 MBC歌謡大祭典『SHOUT OUT』出演者一覧（スキズ・aespa・IVE・ENHYPEN・TXT・RIIZE・PLAVE・RESCENE）・MC・視聴方法まとめ"
+titleEs: "2026 MBC Gayo Daejejeon 'SHOUT OUT' (31 dic): cartel completo de 37 artistas (Stray Kids, aespa, IVE, ENHYPEN, TXT, PLAVE), MCs y cómo verlo"
+description: "Updated with the full 37-act official lineup for the 2026 MBC Gayo Daejejeon 'SHOUT OUT' (Dec 31, 8:50 PM KST): Stray Kids, aespa, IVE, ENHYPEN, TXT, Yeonjun, ATEEZ, ITZY, NMIXX, RIIZE, BOYNEXTDOOR, TWS, PLAVE, Billlie, RESCENE, tripleS, Dynamic Duo, plus MCs Minho, Karina & Dohoon and Muniverse streaming."
+descriptionKo: "2026년 12월 31일(목) 밤 8시 50분 생방송 '2026 MBC 가요대제전: 샤라웃(SHOUT OUT)' 공식 37팀 전체 라인업 업데이트! 스트레이 키즈·에스파·아이브·엔하이픈·TXT·연준·에이티즈·라이즈·보이넥스트도어·TWS·플레이브·빌리·리센느·다이나믹 듀오와 3MC(민호·카리나·도훈), 뮤니버스 시청 방법 총정리."
+descriptionJp: "2026年12月31日（木）20:50生放送『2026 MBC歌謡大祭典：SHOUT OUT』全37組の公式ラインアップ解禁！Stray Kids・aespa・IVE・ENHYPEN・TXT・ATEEZ・RIIZE・TWS・NCT WISH・NEXZ・PLAVE・Billlie・RESCENEら全出演者、MC3名、Muniverse＆KNTV視聴方法まとめ。"
+descriptionEs: "Actualizado con el cartel oficial completo de 37 artistas del 2026 MBC Gayo Daejejeon 'SHOUT OUT' (31 dic, 20:50 KST): Stray Kids, aespa, IVE, ENHYPEN, TXT, ATEEZ, RIIZE, PLAVE, Billlie, RESCENE, MCs Minho, Karina y Dohoon, y streaming en Muniverse."
 category: "news"
 pubDate: 2026-12-14
+updatedDate: 2026-12-14
 author: "INNIS"
 authorRole: "K-Pop Music Critic & Live Desk"
 readTime: "6 min read"
@@ -94,11 +95,14 @@ While [KBS split its calendar between Tokyo's National Stadium and Seoul's KBS A
 - **Karina (aespa) — First Year-End Main MC Role:** After dominating 2025–2026 charts and global fashion campaigns, Karina steps into her first year-end network festival main host slot—instantly giving MBC's broadcast mainstream visual gravity across Korea, Japan, and global social feeds.
 - **Dohoon (TWS) — Live-Show Continuity:** Fresh off hosting duties on *Show! Music Core*, Dohoon represents MBC's 5th-generation bridge and keeps the MC booth connected to the younger fandoms driving live streaming numbers.
 
-## 3. Theme (`SHOUT OUT`) & Performer Lineup Status
+## 3. Official Full 37-Act Lineup (Updated Dec 14)
 
-MBC's 2026 theme, **`SHOUT OUT`**, centers on artists openly paying tribute to the songs they love and the senior or peer musicians who shaped their careers. Expect **cross-generation and cross-genre collaboration stages**—historically MBC's strongest differentiator compared to standard comeback medley broadcasts.
+MBC's 2026 theme, **`SHOUT OUT`**, centers on artists openly paying tribute to the songs they love and the senior or peer musicians who shaped their careers. On December 14, MBC officially unveiled the **complete 37-act roster** spanning stadium headliners, virtual idols, mid-size standouts, and Korean hip-hop/indie icons:
 
-As of December 14, MBC has confirmed the date, theme, streaming structure, and 3 MCs, with the **full performing artist lineup rolling out sequentially ahead of December 31**. Bookmark this guide—we will update the complete performer roster and special collaboration stages the moment MBC drops them.
+- **Global Headliners & 4th-Gen Powerhouses:** **Stray Kids**, **TOMORROW X TOGETHER (TXT)**, **Yeonjun (TXT)**, **ENHYPEN**, **aespa**, **IVE**, **ATEEZ**, **ITZY**, **NMIXX**, **Soyeon ((G)I-DLE)**, **fromis_9**
+- **5th-Gen & Rising Boy/Girl Groups:** **RIIZE**, **BOYNEXTDOOR**, **TWS**, **NCT WISH**, **NEXZ**, **KickFlip**, **xikers**, **Hearts2Hearts**, **izna**, **MEOVV**, **KiiiKiii**, **CORTIS**, **ALLDAY PROJECT**, **ALPHA DRIVE ONE**
+- **Mid-Size Standouts & Virtual Pioneers:** **PLAVE**, **Billlie**, **RESCENE**, **tripleS**
+- **Hip-Hop, Vocal & Next-Wave Acts:** **Dynamic Duo**, **Choi Yu-ree**, **A2O LITE**, **A2O SOUL**, **AND2BLE**, **IDID**, **LNGSHOT**, **TUIDE**
 
 ## 4. Comparing Korea's Big 3 Year-End Music Festivals (2026)
 
@@ -136,11 +140,14 @@ Let's be honest about the trade-off: unlike SBS's two-day KINTEX mega-festival o
 - **카리나 (에스파) — 연말 가요제 첫 메인 MC:** 데뷔 이후 처음으로 지상파 연말 가요제 메인 마이크를 잡습니다. 국내외 화제성과 비주얼 파급력을 단숨에 끌어올리는 핵심 카드입니다.
 - **도훈 (TWS) — 5세대 현장감:** *쇼! 음악중심* MC로 다진 생방송 순발력을 바탕으로, 10~20대 팬덤과 선배 세대를 자연스럽게 잇는 역할을 맡습니다.
 
-## 3. 콘셉트 `샤라웃(SHOUT OUT)`과 출연진 공개 일정
+## 3. 공식 확정 37팀 전체 라인업 (12월 14일 업데이트)
 
-올해 테마 **'샤라웃(SHOUT OUT)'**은 K-POP 아티스트들이 자신이 사랑한 명곡과 영감을 준 선배·동료 뮤지션에게 직접 찬사와 존경을 보내는 무대를 뜻합니다. MBC 가요대제전이 매년 가장 강점을 보여온 **세대 초월·장르 초월 합동 스페셜 무대**가 핵심 관전 포인트입니다.
+올해 테마 **'샤라웃(SHOUT OUT)'**은 K-POP 아티스트들이 자신이 사랑한 명곡과 영감을 준 선배·동료 뮤지션에게 찬사와 존경을 보내는 합동·스페셜 무대로 꾸며집니다. 12월 14일 공식 공개된 **총 37팀 전체 출연진**입니다:
 
-12월 14일 현재 방송 일정·테마·3MC·시청 채널이 먼저 공개되었으며, **전체 출연 아티스트 라인업과 스페셜 콜라보 목록은 12월 중순~하순 순차 발표**됩니다. 공식 라인업이 뜨는 즉시 이 페이지 표에 바로 업데이트해 드립니다.
+- **글로벌 톱티어 & 4세대 핵심:** **스트레이 키즈(Stray Kids)**, **투모로우바이투게더(TXT)**, **연준(TXT)**, **엔하이픈(ENHYPEN)**, **에스파(aespa)**, **아이브(IVE)**, **에이티즈(ATEEZ)**, **있지(ITZY)**, **엔믹스(NMIXX)**, **소연((여자)아이들)**, **프로미스나인(fromis_9)**
+- **5세대 & 차세대 대세 그룹:** **라이즈(RIIZE)**, **보이넥스트도어(BOYNEXTDOOR)**, **투어스(TWS)**, **NCT WISH**, **NEXZ**, **킥플립(KickFlip)**, **싸이커스(xikers)**, **하츠투하츠(Hearts2Hearts)**, **이즈나(izna)**, **미야오(MEOVV)**, **키키(KiiiKiii)**, **코르티스(CORTIS)**, **ALLDAY PROJECT**, **ALPHA DRIVE ONE**
+- **중소 실력파 & 버추얼 강자:** **플레이브(PLAVE)**, **빌리(Billlie)**, **리센느(RESCENE)**, **트리플에스(tripleS)**
+- **힙합·보컬 & 신예:** **다이나믹 듀오**, **최유리**, **A2O LITE**, **A2O SOUL**, **AND2BLE**, **IDID**, **LNGSHOT**, **TUIDE(튜이드)**
 
 ## 4. 2026 연말 지상파 3사 가요대전 한눈에 비교
 
@@ -178,11 +185,14 @@ Let's be honest about the trade-off: unlike SBS's two-day KINTEX mega-festival o
 - **カリナ（aespa）— 年末歌謡祭メインMC初挑戦：** 圧倒的な話題性と華やかさを誇るカリナの大抜擢により、韓国国内だけでなく日本・グローバルSNSでの注目度が一気に跳ね上がっています。
 - **ドフン（TWS）— 生放送のフレッシュな機動力：** 音楽番組MCで培ったテンポ感で、第5世代ファン層と先輩アーティストの架け橋を担います。
 
-## 3. テーマ『SHOUT OUT』と出演者ラインアップ公開予定
+## 3. 公式確定！全37組の出演者ラインアップ（12月14日更新）
 
-2026年のテーマ**『SHOUT OUT（シャウトアウト）』**は、アーティスト自身が愛する名曲や影響を受けた憧れの先輩へ敬意とエールを送るスペシャル企画です。MBC歌謡大祭典の代名詞ともいえる**世代・ジャンルを超えたコラボステージ**に最大の期待が集まります。
+2026年のテーマ**『SHOUT OUT（シャウトアウト）』**のもと、12月14日に**全37組の豪華ラインアップ**が正式発表されました。
 
-12月14日現在、日程・テーマ・3MC・配信体制が発表されており、**全出演アーティストおよびスペシャルコラボ詳細は12月下旬に向けて順次公開予定**です。公式発表があり次第、本記事のリストも随時アップデートします。
+- **トップグループ＆実力派：** **Stray Kids**、**TOMORROW X TOGETHER（TXT）**、**ヨンジュン（TXT）**、**ENHYPEN**、**aespa**、**IVE**、**ATEEZ**、**ITZY**、**NMIXX**、**ソヨン（(G)I-DLE）**、**fromis_9**
+- **第5世代＆話題の注目組：** **RIIZE**、**BOYNEXTDOOR**、**TWS**、**NCT WISH**、**NEXZ**、**KickFlip**、**xikers**、**Hearts2Hearts**、**izna**、**MEOVV**、**KiiiKiii**、**CORTIS**、**ALLDAY PROJECT**、**ALPHA DRIVE ONE**
+- **中堅実力派＆バーチャル：** **PLAVE**、**Billlie**、**RESCENE**、**tripleS**
+- **ヒップホップ・ボーカル＆ルーキー：** **Dynamic Duo**、**チェ・ユリ（Choi Yu-ree）**、**A2O LITE**、**A2O SOUL**、**AND2BLE**、**IDID**、**LNGSHOT**、**TUIDE**
 
 ## 4. 編集部の視点：スタジアム級ではなくても「大晦日」は強い
 
@@ -205,11 +215,13 @@ Mientras [KBS dividió su calendario entre Tokio y Seúl](/es/posts/2026-kbs-son
 | **Emisión en Corea** | **MBC TV** y plataformas digitales oficiales de MBC |
 | **Streaming global** | **Muniverse** (plataforma global de MBC con vinculación solidaria) |
 
-## 2. Concepto `SHOUT OUT` y estado del cartel
+## 2. Cartel oficial completo de 37 artistas (actualizado el 14 de diciembre)
 
-El tema **`SHOUT OUT`** gira en torno a artistas que rinden homenaje a las canciones y referentes musicales que marcaron sus carreras, apostando por **colaboraciones especiales entre distintas generaciones y géneros**.
+Bajo el lema **`SHOUT OUT`** —centrado en homenajes y colaboraciones intergeneracionales—, MBC anunció oficialmente los **37 actos confirmados**:
 
-A fecha del 14 de diciembre, MBC ya oficializó la fecha, el concepto, los tres presentadores y la transmisión global en **Muniverse**; el **cartel completo de artistas participantes se anunciará de forma escalonada antes del 31 de diciembre** y lo actualizaremos aquí en cuanto se publique.
+- **Cabezas de cartel y referentes:** **Stray Kids**, **TXT**, **Yeonjun**, **ENHYPEN**, **aespa**, **IVE**, **ATEEZ**, **ITZY**, **NMIXX**, **Soyeon ((G)I-DLE)** y **fromis_9**.
+- **5.ª generación y nueva ola:** **RIIZE**, **BOYNEXTDOOR**, **TWS**, **NCT WISH**, **NEXZ**, **KickFlip**, **xikers**, **Hearts2Hearts**, **izna**, **MEOVV**, **KiiiKiii**, **CORTIS**, **ALLDAY PROJECT** y **ALPHA DRIVE ONE**.
+- **Destacados independientes, virtuales y otros géneros:** **PLAVE**, **Billlie**, **RESCENE**, **tripleS**, **Dynamic Duo**, **Choi Yu-ree**, **A2O LITE**, **A2O SOUL**, **AND2BLE**, **IDID**, **LNGSHOT** y **TUIDE**.
 
 ## 3. La mirada de INNIS: menos estadio, más ritual televisivo
 
