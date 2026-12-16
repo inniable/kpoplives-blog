@@ -1,14 +1,15 @@
 ---
 title: "RIIZE 2027 Live Schedule: Coachella Status, Tecate Pa'l Norte, Japan & Q1 Album Guide"
 titleKo: "라이즈(RIIZE) 2027 라이브·페스티벌 일정 총정리 — 코첼라 여부, 멕시코 공연 및 정규 2집"
-titleJp: "RIIZE ライブ 2027 日程・Coachella出演有無・日本公演・2ndフルアルバムまとめ"
+titleJp: "【最新】RIIZE ライブ 2027 日程・日本公演・アルバム予定まとめ"
 titleEs: "RIIZE Tour y Festivales 2027: Coachella, Tecate Pa'l Norte, fechas confirmadas y nuevo álbum"
 description: "Complete 2027 guide for RIIZE: confirmed March 26 Tecate Pa'l Norte festival date in Mexico, Q1 2027 2nd full album plans, and clarification on Coachella 2027 and Japan tour rumors."
 descriptionKo: "라이즈(RIIZE)의 2027년 3월 26일 멕시코 Tecate Pa'l Norte 페스티벌 확정 일정, 2027년 1분기 정규 2집 준비 현황, 코첼라 2027 및 일본 투어 여부를 한눈에 정리했습니다."
-descriptionJp: "RIIZEの2027年最新スケジュールまとめ。3月26日のメキシコ『Tecate Pa'l Norte』出演、2027年Q1の2ndフルアルバム準備状況に加え、Coachella 2027や日本公演の最新確認情報を解説します。"
+descriptionJp: "【12月最新】RIIZE ライブ 2027の確定日程（3/26メキシコフェス）、日本単独公演の発表状況、2027年Q1の2ndフルアルバム予定を1分で確認できます。"
 descriptionEs: "Guía 2027 de RIIZE: fecha confirmada en Tecate Pa'l Norte (26 de marzo en México), planes de su segundo álbum para el Q1 de 2027 y aclaración sobre Coachella y gira en Japón."
 category: "news"
 pubDate: 2026-12-02
+updatedDate: 2026-12-16
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"

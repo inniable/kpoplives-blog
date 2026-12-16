@@ -2,13 +2,14 @@
 title: "Did ILLIT's Moka Return from Hiatus? Official Timeline, Belift Lab Statement & 2027 Outlook"
 titleKo: "아일릿(ILLIT) 모카 활동 복귀 여부·날짜·빌리프랩 공식입장 총정리 (2026–2027)"
 titleJp: "ILLIT Mokaは活動復帰した？休養からの復帰日・最新状況まとめ【2027】"
-titleEs: "¿Ya regresó Moka de ILLIT de su hiatus? Fecha, comunicado oficial y estado actual (2027)"
+titleEs: "Moka de ILLIT ya regresó de hiatus: fechas y plan 2027"
 description: "Yes—ILLIT's Moka announced her gradual return on November 27, 2026, followed by Belift Lab's official confirmation on November 28. Here is the full hiatus timeline and what to expect heading into 2027."
 descriptionKo: "아일릿 모카가 2026년 11월 27일 위버스로 직접 복귀를 알렸고, 11월 28일 빌리프랩이 점진적 활동 재개를 공식 확인했습니다. 휴식기 타임라인과 2027년 완전체 전망을 정리했습니다."
 descriptionJp: "ILLITのモカは2026年11月27日にWeverseで復帰を報告し、28日にBelift Labが段階的な活動再開を公式発表しました。休養の経緯から2027年の5人完全体スケジュール展望まで解説します。"
-descriptionEs: "Sí: Moka de ILLIT anunció su regreso gradual el 27 de noviembre de 2026 en Weverse y Belift Lab lo confirmó el 28 de noviembre. Consulta la cronología completa y qué esperar rumbo a 2027."
+descriptionEs: "¡Sí! Moka de ILLIT confirmó su regreso gradual tras su hiatus el 27–28 de nov 2026 (Weverse y Belift Lab). Fechas oficiales, estado actual y agenda 2027."
 category: "news"
 pubDate: 2026-12-02
+updatedDate: 2026-12-16
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
