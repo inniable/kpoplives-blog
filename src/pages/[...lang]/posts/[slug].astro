@@ -40,14 +40,29 @@ const loc = getPostLocalized(post, lang);
 const t = UI[lang];
 const { html: articleHtml, isFallbackEn } = extractLangHtml(post.rendered?.html, lang);
 
+const currentTags = new Set(data.tags.map((tag) => tag.toLowerCase()));
 const relatedPosts = (await getCollection('posts'))
   .filter((p) => p.id !== post.id)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 3);
+  .map((p) => {
+    const sharedTags = p.data.tags.reduce(
+      (acc, tag) => acc + (currentTags.has(tag.toLowerCase()) ? 3 : 0),
+      0
+    );
+    const sameCategory = p.data.category === data.category ? 1 : 0;
+    return { post: p, score: sharedTags + sameCategory };
+  })
+  .sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    return b.post.data.pubDate.valueOf() - a.post.data.pubDate.valueOf();
+  })
+  .slice(0, 3)
+  .map((entry) => entry.post);
 
 const site = Astro.site ?? new URL('https://kpoplives.net');
 const articleUrl = new URL(ensureTrailingSlash(Astro.url.pathname), site).toString();
 const imageUrl = new URL(data.coverImage, site).toString();
+const aboutUrl = new URL(localizePath(lang, '/about'), site).toString();
+const publisherLogoUrl = new URL('/images/kpoplives-avatar.jpg', site).toString();
 
 // Rich JSON-LD Structured Data for Google SEO + AI Search (GEO)
 const jsonLdList: Array<Record<string, unknown>> = [
@@ -65,11 +80,21 @@ const jsonLdList: Array<Record<string, unknown>> = [
       '@type': 'Person',
       name: data.author,
       jobTitle: data.authorRole,
+      url: aboutUrl,
     },
     publisher: {
       '@type': 'Organization',
       name: 'KPOP LIVES',
       url: site.toString(),
+      logo: {
+        '@type': 'ImageObject',
+        url: publisherLogoUrl,
+      },
+      sameAs: [
+        'https://x.com/kpoplives_net',
+        'https://www.threads.net/@innisdesk',
+        'https://www.instagram.com/kpoplivesdesk/',
+      ],
     },
     keywords: data.tags.join(', '),
   },

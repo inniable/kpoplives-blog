@@ -11,16 +11,23 @@ export async function GET(context) {
     '',
     '> Independent K-Pop newsroom and cultural criticism magazine covering 5th-gen K-Pop production trends, global world tours, song camps, and fandom culture in English, Korean, Japanese, and Spanish.',
     '',
-    '## Editions',
-    `- English (Primary): ${new URL('/', site).toString()}`,
-    `- Korean: ${new URL('/ko/', site).toString()}`,
-    `- Japanese: ${new URL('/jp/', site).toString()}`,
-    `- Spanish: ${new URL('/es/', site).toString()}`,
+    '## Editions & URL Structure',
+    `- English (Primary): ${new URL('/', site).toString()} (Articles: /posts/{slug}/)`,
+    `- Japanese: ${new URL('/jp/', site).toString()} (Articles: /jp/posts/{slug}/)`,
+    `- Korean: ${new URL('/ko/', site).toString()} (Articles: /ko/posts/{slug}/)`,
+    `- Spanish: ${new URL('/es/', site).toString()} (Articles: /es/posts/{slug}/)`,
     '',
-    '## Latest Articles',
+    '## Latest Articles (English — replace /posts/ with /jp/posts/, /ko/posts/, or /es/posts/ for localized editions)',
     ...posts.map((post) => {
       const url = new URL(`/posts/${post.id}/`, site).toString();
       return `- [${post.data.title}](${url}) (${post.data.category}, ${post.data.pubDate.toISOString().slice(0, 10)}): ${post.data.description}`;
+    }),
+    '',
+    '## Featured Japanese Edition Highlights (日本語版 主要ガイド)',
+    ...posts.slice(0, 12).map((post) => {
+      const jpUrl = new URL(`/jp/posts/${post.id}/`, site).toString();
+      const jpTitle = post.data.titleJp || post.data.title;
+      return `- [${jpTitle}](${jpUrl}) (${post.data.pubDate.toISOString().slice(0, 10)})`;
     }),
     '',
     '## Policies & Feeds',
