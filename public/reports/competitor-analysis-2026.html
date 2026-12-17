@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>KPOP LIVES 경쟁사 정량 비교 분석 리포트 (2026.12.17)</title>
+  <style>
+    :root {
+      --navy: #0f172a; --dark: #161c30; --slate: #334155; --muted: #64748b;
+      --bg: #f1f5f9; --white: #ffffff; --border: #e2e8f0;
+      --pink: #db2777; --purple: #7c3aed; --gold: #d97706; --teal: #0d9488; --red: #dc2626; --blue: #2563eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--navy); line-height: 1.55; padding: 12px; }
+    .topbar { position: sticky; top: 0; z-index: 20; background: var(--navy); color: #fff; padding: 10px 14px; border-radius: 12px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(15,23,42,.2); }
+    .topbar strong { font-size: 13px; }
+    .btn-dl { background: var(--pink); color: #fff; text-decoration: none; font-size: 12px; font-weight: 700; padding: 6px 11px; border-radius: 8px; white-space: nowrap; }
+    .slide { background: var(--white); border-radius: 14px; padding: 18px 16px; margin-bottom: 14px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(15,23,42,.05); border-top: 4px solid var(--pink); }
+    .slide.cover { background: linear-gradient(135deg, #0f172a, #1e1b4b); color: #fff; border-top: 5px solid var(--pink); }
+    .tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--pink); letter-spacing: .04em; margin-bottom: 4px; }
+    .cover .tag { background: var(--pink); color: #fff; padding: 3px 9px; border-radius: 6px; margin-bottom: 10px; }
+    h1 { font-size: 21px; line-height: 1.3; margin-bottom: 10px; }
+    h2 { font-size: 17px; line-height: 1.35; margin-bottom: 6px; color: var(--navy); }
+    .sub { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+    .cover .sub { color: #cbd5e1; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; margin-top: 12px; }
+    .kpi { background: rgba(255,255,255,.08); border: 1px solid rgba(168,85,247,.5); border-radius: 10px; padding: 10px; }
+    .kpi small { color: #f472b6; font-size: 11px; font-weight: 700; display: block; }
+    .kpi strong { font-size: 14px; display: block; margin: 2px 0; }
+    .kpi span { font-size: 11px; color: #cbd5e1; }
+    .card-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 720px) { .card-grid.two { grid-template-columns: 1fr 1fr; } .card-grid.three { grid-template-columns: 1fr 1fr 1fr; } body { max-width: 980px; margin: 0 auto; padding: 20px; } }
+    .card { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px; border-left: 4px solid var(--navy); }
+    .card.pink { border-left-color: var(--pink); }
+    .card.teal { border-left-color: var(--teal); }
+    .card.blue { border-left-color: var(--blue); }
+    .card.red { border-left-color: var(--red); background: #fef2f2; }
+    .card.gold { border-left-color: var(--gold); background: #fffbeb; }
+    .card.purple { border-left-color: var(--purple); background: #f5f3ff; }
+    .card h3 { font-size: 13.5px; margin-bottom: 6px; }
+    ul { padding-left: 16px; font-size: 12.5px; color: var(--slate); }
+    li { margin-bottom: 5px; }
+    .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 540px; }
+    th { background: var(--navy); color: #fff; padding: 8px 6px; text-align: left; white-space: nowrap; }
+    td { padding: 7px 6px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    tr.hl td { background: #fdf2f8; font-weight: 700; color: var(--pink); }
+    .bar-row { margin-bottom: 8px; }
+    .bar-lbl { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; margin-bottom: 3px; }
+    .bar-track { background: #e2e8f0; border-radius: 6px; height: 10px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 6px; background: var(--blue); }
+    .bar-fill.red { background: var(--red); }
+    .bar-fill.pink { background: var(--pink); }
+    .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0; }
+    .quad { border: 1px solid var(--border); border-radius: 10px; padding: 10px; min-height: 92px; font-size: 12px; }
+    .quad.win { background: #fdf2f8; border: 2px solid var(--pink); }
+    .pill { display: inline-block; padding: 3px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; color: #fff; margin: 2px 3px 2px 0; }
+    .pg { text-align: right; font-size: 11px; color: var(--muted); margin-top: 8px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <strong>📊 KPOP LIVES 경쟁사 분석 (12장)</strong>
+    <a class="btn-dl" href="/reports/KPOP_LIVES_Competitor_Analysis_2026.pptx" download>PPTX 다운로드</a>
+  </div>
+
+  <!-- SLIDE 1 -->
+  <section class="slide cover">
+    <span class="tag">COMPETITOR INTELLIGENCE REPORT · 2026.12.17</span>
+    <h1>KPOP LIVES (kpoplives.net)<br/>글로벌·일본 경쟁사 정량 비교 분석 및 공략 전략</h1>
+    <p class="sub">영문 Big 4 (Soompi · Allkpop · Koreaboo · KProfiles) & 일본 2사 (Kstyle · Danmee) 실측 데이터 · SWOT · 18개월 수익화 로드맵</p>
+    <div class="kpi-grid">
+      <div class="kpi"><small>분석 대상</small><strong>7개 도메인</strong><span>글로벌 4 + 일본 2 + 자사 실측</span></div>
+      <div class="kpi"><small>핵심 공략 축</small><strong>S · R · U + 4개국어</strong><span>Schedule · Record · Underdog</span></div>
+      <div class="kpi"><small>단계별 목표</small><strong>6M Danmee 추월</strong><span>AdSense → Mediavine → Raptive</span></div>
+    </div>
+    <div class="pg" style="color:#94a3b8;">1 / 12</div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <span class="tag">01. EXECUTIVE SUMMARY</span>
+    <h2>핵심 결론: ‘단일 언어 · 높은 이탈률 · 가십 피로감’이 우리의 빈틈</h2>
+    <p class="sub">월 300~540만 대형사와 정면승부 금지 → 검증된 3대 구조적 빈틈 선점</p>
+    <div class="card-grid three">
+      <div class="card"><h3>1. 시장 현실 (Cold Fact)</h3><ul><li>영문 Big 4: 월 300~540만, 15~28년 도메인</li><li>보도자료 10초 속보·기본 프로필 정면대결 승률 0%</li><li>자사: 오픈 26일차(90편·388p), 21일 800+ 방문, GSC 241개 검색어 개시</li></ul></div>
+      <div class="card pink"><h3>2. 실측된 경쟁사 3대 약점</h3><ul><li><b>전원 단일 언어:</b> EN/JP/ES/KO 4개 국어 교차 매체 부재</li><li><b>높은 이탈률:</b> Danmee 71.5%(58초), KProfiles 68.6%, Soompi 64.7%</li><li><b>광고·가십 과다:</b> Kstyle ads.txt 1,845줄 · Danmee 1,152줄</li></ul></div>
+      <div class="card teal"><h3>3. 3단계 KPI 목표</h3><ul><li><b>0~6M:</b> AdSense 승인 + 월 1만(효자글 10편) + Danmee 추월</li><li><b>6~12M:</b> 아티스트 허브 + 월 5만 → Mediavine(RPM 3~4배)</li><li><b>12~18M:</b> 월 10만+ → Raptive + 티켓/여행 제휴($2K~$5K/월)</li></ul></div>
+    </div>
+    <div class="pg">2 / 12</div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <span class="tag">02. METHODOLOGY & TOOL STACK</span>
+    <h2>경쟁사 비교 분석 툴 스택 & 데이터 신뢰도 기준</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>분석 영역</th><th>비교 툴 / 소스</th><th>핵심 지표</th><th>신뢰도</th></tr></thead>
+        <tbody>
+          <tr><td><b>트래픽·참여도</b></td><td>Similarweb / Semrush</td><td>월 방문자, P/V, 체류시간, 이탈률, 국가 비중</td><td>추정치 (±15~25%)</td></tr>
+          <tr><td><b>광고망·수익화</b></td><td>공개 /ads.txt 직접 파싱</td><td>등록 파트너 수, SSP(Raptive/Magnite/Geniee)</td><td><b>100% 실측 팩트</b></td></tr>
+          <tr><td><b>기술·속도</b></td><td>HTTP Header / TTFB 실측</td><td>서버/CDN, 초기 응답속도(ms)</td><td><b>100% 실측 팩트</b></td></tr>
+          <tr><td><b>검색·AI(GEO)</b></td><td>GSC / Bing Webmaster</td><td>4개 국어 노출·클릭·순위, AI Mode 인용</td><td><b>100% 자사 팩트</b></td></tr>
+          <tr><td><b>팬덤 불만(VoC)</b></td><td>Reddit(r/kpop, r/kpophelp)·X</td><td>차단 사유, 티켓팅·시청 페인포인트</td><td>1차 정성 소스</td></tr>
+          <tr><td><b>실시간 소재</b></td><td>자체 무료 스크래퍼</td><td>생일·투어·Apple Music·공식 MV 자동 수집</td><td><b>100% 자동 실측</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card gold" style="margin-top:8px;"><h3>추정 매출 공식</h3><p style="font-size:12px;">월 추정 매출 = (월 방문자 × 페이지/방문 ÷ 1,000) × 실효 RPM (미국 비중 35~50%+ 엔터 매체 기준 AdSense $2~$4 / Mediavine $6~$10 / Raptive $8~$15)</p></div>
+    <div class="pg">3 / 12</div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+    <span class="tag">03. TRAFFIC & ENGAGEMENT BENCHMARK</span>
+    <h2>글로벌·일본 6대 경쟁사 정량 비교</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>매체명</th><th>월 방문자</th><th>P/V</th><th>체류</th><th>이탈률</th><th>주력 국가</th><th>언어</th></tr></thead>
+        <tbody>
+          <tr><td><b>KProfiles</b></td><td>~5.4M</td><td>2.07</td><td>1m 45s</td><td>68.6%</td><td>미국 39%</td><td>EN(1)</td></tr>
+          <tr><td><b>Koreaboo</b></td><td>4.5~5.3M</td><td>2.99</td><td>2m 06s</td><td>49.2%</td><td>미국 37%</td><td>EN(1)</td></tr>
+          <tr><td><b>Soompi</b></td><td>3.8~5.7M</td><td>2.00</td><td>1m 33s</td><td>64.7%</td><td>미국 중심</td><td>EN(1)</td></tr>
+          <tr><td><b>Allkpop</b></td><td>3.0~5.0M</td><td>2.06</td><td>1m 36s</td><td>63.7%</td><td>미국 50%+</td><td>EN(1)</td></tr>
+          <tr><td><b>Kstyle</b></td><td>수백만+(JP#1.2K)</td><td>2.70</td><td>1m 20s</td><td>63.5%</td><td>일본 ~100%</td><td>JP(1)</td></tr>
+          <tr><td><b>Danmee</b></td><td>중견(JP#28K)</td><td>1.90</td><td>0m 58s</td><td><b>71.5%</b></td><td>일본 ~100%</td><td>JP(1)</td></tr>
+          <tr class="hl"><td>KPOP LIVES</td><td>초기 (26일차)</td><td>1.8+</td><td>측정중</td><td>초기</td><td>JP·US·KR·ES</td><td>4개국어</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:10px;">
+      <div class="bar-row"><div class="bar-lbl"><span>Danmee 이탈률 (1차 공략 타겟)</span><span>71.5%</span></div><div class="bar-track"><div class="bar-fill red" style="width:71.5%"></div></div></div>
+      <div class="bar-row"><div class="bar-lbl"><span>KProfiles 이탈률</span><span>68.6%</span></div><div class="bar-track"><div class="bar-fill" style="width:68.6%"></div></div></div>
+      <div class="bar-row"><div class="bar-lbl"><span>Soompi 이탈률</span><span>64.7%</span></div><div class="bar-track"><div class="bar-fill" style="width:64.7%"></div></div></div>
+      <div class="bar-row"><div class="bar-lbl"><span>Koreaboo 이탈률 (연속 클릭 최강)</span><span>49.2%</span></div><div class="bar-track"><div class="bar-fill pink" style="width:49.2%"></div></div></div>
+    </div>
+    <div class="pg">4 / 12</div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+    <span class="tag">04. MONETIZATION & /ads.txt LIVE AUDIT</span>
+    <h2>공개 /ads.txt 직접 실측 (2026.12.17) & 수익화 사다리</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>도메인</th><th>ads.txt 줄수</th><th>실측 핵심 광고 파트너</th><th>추정 월 매출</th></tr></thead>
+        <tbody>
+          <tr><td><b>kstyle.com</b></td><td><b>1,845줄</b></td><td>Google, Magnite, PubMatic, OpenX, Criteo, Geniee(JP)</td><td>일본 최상위</td></tr>
+          <tr><td><b>danmee.jp</b></td><td><b>1,152줄</b></td><td>Google, Magnite, PubMatic, OpenX, Criteo</td><td>추정 수천$+/월</td></tr>
+          <tr><td><b>koreaboo.com</b></td><td>518줄</td><td>Google, Magnite, PubMatic, OpenX, Criteo</td><td>$60K~$140K/월</td></tr>
+          <tr><td><b>soompi.com</b></td><td>407줄</td><td>Google, Magnite, PubMatic, OpenX, Criteo</td><td>$35K~$85K/월</td></tr>
+          <tr><td><b>kprofiles.com</b></td><td>209줄</td><td>Google, Magnite, PubMatic, OpenX</td><td>$45K~$100K/월</td></tr>
+          <tr><td><b>allkpop.com</b></td><td>76줄(정예)</td><td><b>Raptive(AdThrive)</b>, Google, Magnite, PubMatic</td><td>$45K~$110K/월</td></tr>
+          <tr class="hl"><td>kpoplives.net</td><td>1줄</td><td>Google AdSense (2차 심사 중)</td><td>1단계 → Mediavine</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card-grid three" style="margin-top:10px;">
+      <div class="card blue"><h3>STAGE 1 (0~3M) AdSense</h3><ul><li>목표: 승인 + 월 1만 방문</li><li>예상 월 $30~$100 (RPM $2~$4)</li></ul></div>
+      <div class="card purple"><h3>STAGE 2 (6~12M) Mediavine</h3><ul><li>목표: 월 5만 세션</li><li>예상 월 $600~$1,500 (RPM 3~4배)</li></ul></div>
+      <div class="card pink"><h3>STAGE 3 (12~18M) Raptive+제휴</h3><ul><li>목표: 월 10만+ PV + 제휴</li><li>예상 월 $2,000~$5,000+</li></ul></div>
+    </div>
+    <div class="pg">5 / 12</div>
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+    <span class="tag">05. TECH STACK & GEO READINESS</span>
+    <h2>기술 인프라 · 실측 응답속도(TTFB) · AI 검색(GEO)</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>사이트</th><th>서버 / 인프라</th><th>실측 TTFB</th><th>다국어</th><th>GEO (AI검색)</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>kpoplives.net</td><td>Astro Static + Cloudflare</td><td>860ms</td><td>4개 국어</td><td>llms.txt + FAQ + 표 완비</td></tr>
+          <tr><td>soompi.com</td><td>nginx/1.24.0</td><td>443ms</td><td>EN 단독</td><td>보도자료 중심</td></tr>
+          <tr><td>koreaboo.com</td><td>Google Frontend</td><td>817ms</td><td>EN 단독</td><td>광고 스크립트 과다</td></tr>
+          <tr><td>kprofiles.com</td><td>Cloudflare + WP</td><td>698ms</td><td>EN 단독</td><td>AI 요약 대체 취약</td></tr>
+          <tr><td>kstyle.com</td><td>Next.js (LINE/CJ)</td><td>703ms</td><td>JP 단독</td><td>보도자료 중심</td></tr>
+          <tr><td>danmee.jp</td><td>Cloudflare (광고1,152줄)</td><td><b>982ms(최저)</b></td><td>JP 단독</td><td>속도 느림·공략 최적</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pg">6 / 12</div>
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+    <span class="tag">06. COMPETITOR SWOT — GLOBAL ENGLISH</span>
+    <h2>영문 Big 4 상세 SWOT</h2>
+    <div class="card-grid two">
+      <div class="card blue"><h3>Soompi (3.8~5.7M · Rakuten)</h3><ul><li><b>S:</b> 28년 권위, 높은 신뢰도</li><li><b>W:</b> 이탈 64.7%, 보도자료 번역 위주, 일본 티켓·해외 시청 가이드 없음, EN 단독</li><li><b>T:</b> 구글 AI 요약이 단신 클릭 잠식</li></ul></div>
+      <div class="card red"><h3>Allkpop (3.0~5.0M · 6Theory)</h3><ul><li><b>S:</b> 미국 50%+ · Raptive 고단가</li><li><b>W:</b> 악플·루머 번역으로 팬덤 차단 1순위</li><li><b>T:</b> 브랜드 안전성 저하 및 불매</li></ul></div>
+      <div class="card gold"><h3>Koreaboo (4.5~5.3M)</h3><ul><li><b>S:</b> 이탈 49.2% · 2.99 PV 바이럴 최강</li><li><b>W:</b> 518줄 광고 도배, 낚시 제목, 팩트 부재</li><li><b>T:</b> 구글 스팸/저품질 업데이트 리스크</li></ul></div>
+      <div class="card purple"><h3>KProfiles (~5.4M)</h3><ul><li><b>S:</b> 전 아이돌 롱테일 프로필 DB</li><li><b>W:</b> 이탈 68.6%, 기록·티켓·분석 전무</li><li><b>T:</b> AI가 단순 프로필 질문 직접 답변</li></ul></div>
+    </div>
+    <div class="pg">7 / 12</div>
+  </section>
+
+  <!-- SLIDE 8 -->
+  <section class="slide">
+    <span class="tag">07. COMPETITOR SWOT — JAPAN MARKET</span>
+    <h2>일본어 경쟁 매체 SWOT (1차 돌파구)</h2>
+    <div class="card-grid three">
+      <div class="card"><h3>Kstyle (일본 ~1,200위)</h3><ul><li><b>S:</b> LINE 생태계 독점, 공식 인터뷰 1위</li><li><b>W:</b> 표·실사 포토카드·박스스코어 분석 부재, ads.txt 1,845줄</li></ul></div>
+      <div class="card pink"><h3>Danmee (일본 ~28,000위 · 1차 목표)</h3><ul><li><b>S:</b> 투표·앙케트 충성 독자</li><li><b>W:</b> 체류 58초 · 이탈 71.5% · TTFB 982ms · 광고 1,152줄 → <b>6개월 내 추월 타겟</b></li></ul></div>
+      <div class="card teal"><h3>개인 아메바/하테나 블로그</h3><ul><li><b>S:</b> 일본 티켓 롱테일 상위 선점</li><li><b>W:</b> 정보 누락·업데이트 지연·조잡한 UI → <b>/jp/ 표 가이드로 가장 쉽게 역전</b></li></ul></div>
+    </div>
+    <div class="pg">8 / 12</div>
+  </section>
+
+  <!-- SLIDE 9 -->
+  <section class="slide">
+    <span class="tag">08. FANDOM VoC & POSITIONING MAP</span>
+    <h2>2×2 경쟁 포지셔닝 맵 & 팬덤 불만 반격</h2>
+    <div class="matrix">
+      <div class="quad"><small style="color:var(--muted)">높은 신뢰도 × 단순 보도자료</small><br/><span class="pill" style="background:var(--blue)">Soompi</span><span class="pill" style="background:var(--navy)">Kstyle</span></div>
+      <div class="quad win"><small style="color:var(--pink);font-weight:700">★ 블루오션: Zero Gossip × 실전·데이터·4개국어</small><br/><span class="pill" style="background:var(--pink)">KPOP LIVES (목표 포지션)</span></div>
+      <div class="quad"><small style="color:var(--muted)">낮은 깊이/가십 × 단발 조회</small><br/><span class="pill" style="background:var(--red)">Allkpop</span><span class="pill" style="background:var(--purple)">KProfiles</span></div>
+      <div class="quad"><small style="color:var(--muted)">과다 광고 × 바이럴/투표</small><br/><span class="pill" style="background:var(--gold)">Koreaboo</span><span class="pill" style="background:var(--muted)">Danmee</span></div>
+    </div>
+    <ul style="margin-top:8px;">
+      <li><b>Allkpop/Koreaboo 피로층 흡수:</b> Zero Gossip · Zero Fanwar</li>
+      <li><b>Soompi 공백 공략:</b> 로손/미니스톱 결제, FC 동행자 조건, Hulu·Muniverse·Melon Global 실전 가이드</li>
+      <li><b>단일 언어 한계 돌파:</b> EN·JP·ES·KO 4개 국어 동시 색인</li>
+    </ul>
+    <div class="pg">9 / 12</div>
+  </section>
+
+  <!-- SLIDE 10 -->
+  <section class="slide">
+    <span class="tag">09. WINNING PLAYBOOK</span>
+    <h2>필승 공략 전략: S · R · U 3대 기둥 & 채널 표준</h2>
+    <div class="card-grid three">
+      <div class="card blue"><h3>S — Schedule (40%)</h3><ul><li>투어·일본 돔·연말 가요제·시청/티켓 가이드</li><li>검색 유입·북마크 엔진</li></ul></div>
+      <div class="card gold"><h3>R — Record (25%)</h3><ul><li>Pollstar·Billboard·국립7days 숫자 비교</li><li>합법 실사(CC BY) X 포토카드 공유 엔진</li></ul></div>
+      <div class="card pink"><h3>U — Underdog (35%→60%)</h3><ul><li>RESCENE·Billlie·QWER·XLOV 중소 선점</li><li>승인 후 60% 확대 + 아티스트 허브</li></ul></div>
+    </div>
+    <div class="card" style="margin-top:10px;"><h3>채널 운영 표준 (자동화 반영 완료)</h3><ul><li><b>일본 X:</b> 해시태그 1~2개 · 단일 팬덤 · 실사 포토카드 · 15~30분 뒤 답글 링크 · 아침 생일 루틴</li><li><b>영문 쓰레드:</b> 대화형 질문 훅 + 첫 댓글 링크 + 타인 인기 글 공감 댓글 5개/일</li><li><b>자동 QA:</b> 매일 21:00 4자 회의 + 일 22:00 독립 감사(qa-monitor.mjs)</li></ul></div>
+    <div class="pg">10 / 12</div>
+  </section>
+
+  <!-- SLIDE 11 -->
+  <section class="slide">
+    <span class="tag">10. 18-MONTH ROADMAP & GUARDRAILS</span>
+    <h2>단계별 실행 로드맵 & 리스크 가드레일</h2>
+    <div class="card-grid three">
+      <div class="card blue"><h3>Phase 1 (0~3M)</h3><ul><li>AdSense 승인 + 효자글 10편</li><li>목표: 월 3K → <b>10,000명</b></li><li>수익: 월 $30~$100</li></ul></div>
+      <div class="card purple"><h3>Phase 2 (3~9M)</h3><ul><li>언더독 60% + 핵심 15팀 아티스트 허브 + 일본 원정 계산기</li><li>목표: Danmee 추월 · <b>월 50,000명</b></li><li>수익: Mediavine 월 $600~$1,500</li></ul></div>
+      <div class="card pink"><h3>Phase 3 (9~18M)</h3><ul><li>아티스트 허브 50팀 자동화 + 연례 집계 리포트</li><li>목표: <b>월 100,000명+</b></li><li>수익: Raptive+제휴 월 $2K~$5K+</li></ul></div>
+    </div>
+    <div class="card red" style="margin-top:10px;"><h3>절대 금지 가드레일</h3><ul><li>하루 5~10편 대량 양산 금지 (4개국어=40p 스팸 패널티 위험 → 최대 1~2편/일)</li><li>방송 포스터 무단 게재 금지, 애드센스 심사 중 URL 삭제·변경 금지, 유료 광고 선집행 금지</li></ul></div>
+    <div class="pg">11 / 12</div>
+  </section>
+
+  <!-- SLIDE 12 -->
+  <section class="slide">
+    <span class="tag">11. ACTION ITEMS</span>
+    <h2>실무회의 즉시 실행 체크리스트</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>우선순위</th><th>실행 항목</th><th>기한</th></tr></thead>
+        <tbody>
+          <tr><td><b>P0 (완료)</b></td><td>일본 X 고정 포토카드(2027 돔·스타디움) 고정 + 15~30분 뒤 /jp/ 답글 링크</td><td>오늘 완료</td></tr>
+          <tr><td><b>P0 (진행)</b></td><td>영문 쓰레드(@innisdesk) 바이오 ‘Zero Gossip · 실전 가이드’ 포지셔닝 개편</td><td>오늘</td></tr>
+          <tr><td><b>P1 (상시)</b></td><td>매일 21:00 4자 자동화 + 매주 일 22:00 독립 QA 감사 유지</td><td>상시</td></tr>
+          <tr><td><b>P1 (주간)</b></td><td>매주 일요일 GSC 7일/28일 점검 → 노출↑/클릭0 상위 3편 제목·메타 수정</td><td>매주 일</td></tr>
+          <tr><td><b>P2 (대기)</b></td><td>AdSense 2차 승인 즉시 언더독 60% 전환 + 핵심 15팀 아티스트 허브 착수</td><td>승인 직후</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pg">12 / 12</div>
+  </section>
+</body>
+</html>
