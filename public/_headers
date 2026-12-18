@@ -12,3 +12,6 @@
 
 /downloads/*.txt
   Content-Type: text/plain; charset=utf-8
+
+/reports/*
+  X-Robots-Tag: noindex, nofollow
