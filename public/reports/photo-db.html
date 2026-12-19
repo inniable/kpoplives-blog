@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>KPOP LIVES — 내부 사진 DB 검수</title>
+  <style>
+    :root {
+      --bg: #0f0c18;
+      --card: #1a1528;
+      --card-border: #2d2442;
+      --gold: #f5d08a;
+      --rose: #f49ac2;
+      --text: #f3f0f8;
+      --muted: #a69bb8;
+      --ok: #10b981;
+      --no: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 90px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(15, 12, 24, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--card-border);
+      padding: 12px 14px;
+    }
+    .top-row {
+      max-width: 1280px;
+      margin: 0 auto 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    h1 {
+      font-size: 16px;
+      color: var(--gold);
+      letter-spacing: 0.3px;
+    }
+    .badge-internal {
+      font-size: 11px;
+      background: #2b2140;
+      color: var(--rose);
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .stats {
+      display: flex;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .stats b { color: var(--text); }
+    .controls {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .pill {
+      border: 1px solid var(--card-border);
+      background: #171224;
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--gold);
+      color: #161022;
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+    .search-box {
+      flex: 1;
+      min-width: 140px;
+      max-width: 240px;
+      background: #171224;
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+    .btn-copy {
+      background: linear-gradient(135deg, #f5d08a, #e2a856);
+      color: #161022;
+      border: none;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      margin-left: auto;
+    }
+    main {
+      max-width: 1280px;
+      margin: 14px auto 0;
+      padding: 0 12px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 560px) {
+      main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 0 8px;
+      }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s, opacity 0.15s;
+    }
+    .card.is-keep { border-color: var(--ok); box-shadow: 0 0 0 1px rgba(16,185,129,0.4); }
+    .card.is-drop { border-color: var(--no); opacity: 0.52; }
+    .photo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      background: #120d1d;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 18%;
+      display: block;
+    }
+    .no-photo {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      padding: 16px;
+    }
+    .tag-year {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(15, 12, 24, 0.82);
+      color: var(--gold);
+      border: 1px solid rgba(245, 208, 138, 0.35);
+    }
+    .tag-year.recent { color: #6ee7b7; border-color: rgba(110,231,183,0.45); }
+    .tag-year.old { color: #fca5a5; border-color: rgba(252,165,165,0.45); }
+    .btn-swap {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 7px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.25);
+      background: rgba(15, 12, 24, 0.84);
+      color: #fff;
+      cursor: pointer;
+    }
+    .dday-badge {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(219, 39, 119, 0.9);
+      color: #fff;
+    }
+    .info {
+      padding: 10px 10px 8px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .name-ko { font-size: 15px; font-weight: 800; color: #fff; }
+    .name-en { font-size: 11px; color: var(--muted); }
+    .group-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(245, 208, 138, 0.12);
+      padding: 2px 7px;
+      border-radius: 6px;
+      width: fit-content;
+      margin-bottom: 2px;
+    }
+    .group-badge.solo {
+      color: var(--rose);
+      background: rgba(244, 154, 194, 0.14);
+    }
+    .meta-table {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .meta-table b { color: #e2dce8; font-weight: 600; }
+    .credit {
+      font-size: 10px;
+      color: #827796;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
+    }
+    .credit a { color: #9c8fb4; text-decoration: none; }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 8px 10px 10px;
+    }
+    .act-btn {
+      padding: 8px 4px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background: #141020;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .act-btn.keep.active {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #062118;
+    }
+    .act-btn.drop.active {
+      background: var(--no);
+      border-color: var(--no);
+      color: #fff;
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 99;
+      background: rgba(0, 0, 0, 0.88);
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal.open { display: flex; }
+    .modal img {
+      max-width: 95vw;
+      max-height: 85vh;
+      border-radius: 10px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: #161022;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      display: none;
+      z-index: 100;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-row">
+      <h1>KPOP LIVES 사진 DB <span class="badge-internal">내부 검수용 · noindex</span></h1>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="controls">
+      <button class="pill active" data-filter="all">전체</button>
+      <button class="pill" data-filter="pending">미검토</button>
+      <button class="pill" data-filter="keep">✅ 사용</button>
+      <button class="pill" data-filter="drop">❌ 버림</button>
+      <button class="pill" data-filter="bday">🎂 다가오는 생일순</button>
+      <input class="search-box" id="search" type="text" placeholder="이름 · 그룹 검색..." />
+      <button class="btn-copy" id="copyBtn">📋 검수 결과 복사</button>
+    </div>
+  </header>
+
+  <main id="grid"></main>
+
+  <div class="modal" id="modal" onclick="this.classList.remove('open')">
+    <img id="modalImg" src="" alt="확대 보기" />
+  </div>
+  <div class="toast" id="toast">검수 결과가 복사되었습니다! 채팅창에 붙여넣기 하세요.</div>
+
+  <script>
+    const DB = {"updatedAt": "2026-12-19 10:16:20 KST", "total": 29, "items": [{"id": "youngk-day6", "nameKo": "영케이", "nameEn": "Young K", "group": "DAY6", "birthday": "1993-12-19", "debut": "2015-09-07", "status": "pending", "photo": null, "altPhoto": null}, {"id": "bobby-ikon", "nameKo": "바비", "nameEn": "Bobby", "group": "iKON", "birthday": "1995-12-21", "debut": "2015-09-15", "status": "pending", "photo": null, "altPhoto": null}, {"id": "moonbyul-mamamoo", "nameKo": "문별", "nameEn": "Moonbyul", "group": "MAMAMOO", "birthday": "1992-12-22", "debut": "2014-06-19", "status": "pending", "photo": null, "altPhoto": null}, {"id": "eric-theboyz", "nameKo": "에릭", "nameEn": "Eric", "group": "THE BOYZ", "birthday": "2000-12-22", "debut": "2017-12-06", "status": "pending", "photo": null, "altPhoto": null}, {"id": "seola-wjsn", "nameKo": "설아", "nameEn": "Seola", "group": "WJSN (우주소녀)", "birthday": "1994-12-24", "debut": "2016-02-25", "status": "pending", "photo": {"fileName": "10월 20일 U+아이돌Live 런칭콘서트 (104).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:10%EC%9B%94_20%EC%9D%BC_U%2B%EC%95%84%EC%9D%B4%EB%8F%8CLive_%EB%9F%B0%EC%B9%AD%EC%BD%98%EC%84%9C%ED%8A%B8_(104).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/10%EC%9B%94_20%EC%9D%BC_U%2B%EC%95%84%EC%9D%B4%EB%8F%8CLive_%EB%9F%B0%EC%B9%AD%EC%BD%98%EC%84%9C%ED%8A%B8_%28104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/10%EC%9B%94_20%EC%9D%BC_U%2B%EC%95%84%EC%9D%B4%EB%8F%8CLive_%EB%9F%B0%EC%B9%AD%EC%BD%98%EC%84%9C%ED%8A%B8_%28104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 533, "height": 800, "year": 2018, "license": "CC BY 4.0", "author": "사진&amp;여행", "score": 104.3}, "altPhoto": {"fileName": "10월 20일 U+아이돌Live 런칭콘서트 (67).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:10%EC%9B%94_20%EC%9D%BC_U%2B%EC%95%84%EC%9D%B4%EB%8F%8CLive_%EB%9F%B0%EC%B9%AD%EC%BD%98%EC%84%9C%ED%8A%B8_(67).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/10%EC%9B%94_20%EC%9D%BC_U%2B%EC%95%84%EC%9D%B4%EB%8F%8CLive_%EB%9F%B0%EC%B9%AD%EC%BD%98%EC%84%9C%ED%8A%B8_%2867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/10%EC%9B%94_20%EC%9D%BC_U%2B%EC%95%84%EC%9D%B4%EB%8F%8CLive_%EB%9F%B0%EC%B9%AD%EC%BD%98%EC%84%9C%ED%8A%B8_%2867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 533, "height": 800, "year": 2018, "license": "CC BY 4.0", "author": "사진&amp;여행", "score": 104.3}}, {"id": "loco-solo", "nameKo": "로꼬", "nameEn": "Loco", "group": "솔로", "birthday": "1989-12-25", "debut": "2012-09-04", "status": "pending", "photo": {"fileName": "220521 더크라이그라운드 로꼬.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:220521_%EB%8D%94%ED%81%AC%EB%9D%BC%EC%9D%B4%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A1%9C%EA%BC%AC.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/220521_%EB%8D%94%ED%81%AC%EB%9D%BC%EC%9D%B4%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A1%9C%EA%BC%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/220521_%EB%8D%94%ED%81%AC%EB%9D%BC%EC%9D%B4%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A1%9C%EA%BC%AC.jpg/960px-220521_%EB%8D%94%ED%81%AC%EB%9D%BC%EC%9D%B4%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A1%9C%EA%BC%AC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1500, "height": 2000, "year": 2022, "license": "CC BY-SA 4.0", "author": "Explicit", "score": 160}, "altPhoto": {"fileName": "Loco Paula's Choice 8.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Loco_Paula%27s_Choice_8.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Loco_Paula%27s_Choice_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Loco_Paula%27s_Choice_8.jpg/960px-Loco_Paula%27s_Choice_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 2988, "height": 5312, "year": 2017, "license": "CC BY-SA 4.0", "author": "Bonnielou2013", "score": 110}}, {"id": "jaechan-dkz", "nameKo": "재찬", "nameEn": "Jaechan", "group": "DKZ", "birthday": "2001-12-26", "debut": "2019-04-24", "status": "pending", "photo": {"fileName": "Park Jae-chan (박재찬) 220530.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Park_Jae-chan_(%EB%B0%95%EC%9E%AC%EC%B0%AC)_220530.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Park_Jae-chan_%28%EB%B0%95%EC%9E%AC%EC%B0%AC%29_220530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Park_Jae-chan_%28%EB%B0%95%EC%9E%AC%EC%B0%AC%29_220530.jpg/960px-Park_Jae-chan_%28%EB%B0%95%EC%9E%AC%EC%B0%AC%29_220530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 2160, "height": 2160, "year": 2022, "license": "CC BY 3.0", "author": "beautypl", "score": 160}, "altPhoto": {"fileName": "Kim Jong-hyeong (김종형) 220417.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-hyeong_(%EA%B9%80%EC%A2%85%ED%98%95)_220417.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kim_Jong-hyeong_%28%EA%B9%80%EC%A2%85%ED%98%95%29_220417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kim_Jong-hyeong_%28%EA%B9%80%EC%A2%85%ED%98%95%29_220417.jpg/960px-Kim_Jong-hyeong_%28%EA%B9%80%EC%A2%85%ED%98%95%29_220417.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 994, "height": 1254, "year": 2022, "license": "CC BY 3.0", "author": "SBS Radio", "score": 152.5}}, {"id": "taecyeon-2pm", "nameKo": "옥택연", "nameEn": "Taecyeon", "group": "2PM", "birthday": "1988-12-27", "debut": "2008-09-04", "status": "pending", "photo": null, "altPhoto": null}, {"id": "bae-nmixx", "nameKo": "배이", "nameEn": "Bae", "group": "NMIXX", "birthday": "2004-12-28", "debut": "2022-02-22", "status": "pending", "photo": {"fileName": "20260320 NMIXX Amsterdam concert 08 Bae.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:20260320_NMIXX_Amsterdam_concert_08_Bae.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/20260320_NMIXX_Amsterdam_concert_08_Bae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/20260320_NMIXX_Amsterdam_concert_08_Bae.jpg/960px-20260320_NMIXX_Amsterdam_concert_08_Bae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1095, "height": 3689, "year": 2026, "license": "CC BY 4.0", "author": "Robbie Klinkenberg", "score": 200}, "altPhoto": {"fileName": "11092026 Bae NMIXX Airport Departure 1.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:11092026_Bae_NMIXX_Airport_Departure_1.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/11092026_Bae_NMIXX_Airport_Departure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/11092026_Bae_NMIXX_Airport_Departure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 759, "height": 1078, "year": 2026, "license": "CC BY 4.0", "author": "K-POPIT 케이팝잇", "score": 188.2}}, {"id": "sana-twice", "nameKo": "사나", "nameEn": "Sana", "group": "TWICE", "birthday": "1996-12-29", "debut": "2015-10-20", "status": "pending", "photo": {"fileName": "2025 Sana Minatozaki from TWICE.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:2025_Sana_Minatozaki_from_TWICE.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2025_Sana_Minatozaki_from_TWICE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2025_Sana_Minatozaki_from_TWICE.jpg/960px-2025_Sana_Minatozaki_from_TWICE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1360, "height": 1814, "year": 2025, "license": "CC BY 3.0", "author": "Upload:  K-POPIT 케이팝잇", "score": 190}, "altPhoto": {"fileName": "TWICE Sana Minatozaki April 2024.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:TWICE_Sana_Minatozaki_April_2024.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/TWICE_Sana_Minatozaki_April_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/TWICE_Sana_Minatozaki_April_2024.jpg/960px-TWICE_Sana_Minatozaki_April_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1014, "height": 1352, "year": 2024, "license": "CC BY 3.0", "author": "OSEN SPORTS", "score": 173.7}}, {"id": "v-bts", "nameKo": "뷔", "nameEn": "V", "group": "BTS", "birthday": "1995-12-30", "debut": "2013-06-13", "status": "pending", "photo": null, "altPhoto": null}, {"id": "joshua-seventeen", "nameKo": "조슈아", "nameEn": "Joshua", "group": "SEVENTEEN", "birthday": "1995-12-30", "debut": "2015-05-26", "status": "pending", "photo": {"fileName": "Joshua Caratland 2025.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Caratland_2025.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Joshua_Caratland_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Joshua_Caratland_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 485, "height": 697, "year": 2025, "license": "CC BY 3.0", "author": "Seventeen", "score": 173.4}, "altPhoto": {"fileName": "Jeonghan X Joshua 'Dreamscape' jacket behind the scenes.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeonghan_X_Joshua_%27Dreamscape%27_jacket_behind_the_scenes.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Jeonghan_X_Joshua_%27Dreamscape%27_jacket_behind_the_scenes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Jeonghan_X_Joshua_%27Dreamscape%27_jacket_behind_the_scenes.jpg/960px-Jeonghan_X_Joshua_%27Dreamscape%27_jacket_behind_the_scenes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1238, "height": 991, "year": 2026, "license": "CC BY 4.0", "author": "SEVENTEEN", "score": 172.3}}, {"id": "psy-solo", "nameKo": "싸이", "nameEn": "PSY", "group": "솔로", "birthday": "1977-12-31", "debut": "2001-01-12", "status": "pending", "photo": {"fileName": "PSY(싸이) at 2015 Summer K-POP Festival.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:PSY(%EC%8B%B8%EC%9D%B4)_at_2015_Summer_K-POP_Festival.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/PSY%28%EC%8B%B8%EC%9D%B4%29_at_2015_Summer_K-POP_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/PSY%28%EC%8B%B8%EC%9D%B4%29_at_2015_Summer_K-POP_Festival.jpg/960px-PSY%28%EC%8B%B8%EC%9D%B4%29_at_2015_Summer_K-POP_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1387, "height": 2401, "year": 2015, "license": "CC BY-SA 2.0", "author": "Korea.net / Korean Culture and Information Service (Jeon Han", "score": 90}, "altPhoto": {"fileName": "Psy (8540620715).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Psy_(8540620715).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Psy_%288540620715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Psy_%288540620715%29.jpg/960px-Psy_%288540620715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1000, "height": 1500, "year": 2013, "license": "CC BY-SA 2.0", "author": "Eva Rinaldi from Sydney, Australia", "score": 35.0}}, {"id": "winter-aespa", "nameKo": "윈터", "nameEn": "Winter", "group": "aespa", "birthday": "2001-01-01", "debut": "2020-11-17", "status": "pending", "photo": null, "altPhoto": null}, {"id": "jisoo-blackpink", "nameKo": "지수", "nameEn": "Jisoo", "group": "BLACKPINK", "birthday": "1995-01-03", "debut": "2016-08-08", "status": "pending", "photo": {"fileName": "Jisoo performs Earthquake at SoFi Stadium 10.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:Jisoo_performs_Earthquake_at_SoFi_Stadium_10.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Jisoo_performs_Earthquake_at_SoFi_Stadium_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Jisoo_performs_Earthquake_at_SoFi_Stadium_10.png/960px-Jisoo_performs_Earthquake_at_SoFi_Stadium_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 2160, "height": 3840, "year": 2025, "license": "CC BY 3.0", "author": "theCwE", "score": 190}, "altPhoto": {"fileName": "Jisoo performs Earthquake at SoFi Stadium 11.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:Jisoo_performs_Earthquake_at_SoFi_Stadium_11.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Jisoo_performs_Earthquake_at_SoFi_Stadium_11.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Jisoo_performs_Earthquake_at_SoFi_Stadium_11.png/960px-Jisoo_performs_Earthquake_at_SoFi_Stadium_11.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 2160, "height": 3840, "year": 2025, "license": "CC BY 3.0", "author": "theCwE", "score": 190}}, {"id": "shuhua-idle", "nameKo": "슈화", "nameEn": "Shuhua", "group": "i-dle (아이들)", "birthday": "2000-01-06", "debut": "2018-05-02", "status": "pending", "photo": {"fileName": "Yeh Shuhua at Gaon music chart in 2020 01.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png/960px-Yeh_Shuhua_at_Gaon_music_chart_in_2020_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 980, "height": 1300, "year": 2020, "license": "CC BY 3.0", "author": "NewsInstar", "score": 132.7}, "altPhoto": {"fileName": "Yeh Shuhua at Gaon music chart in 2020 02.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:Yeh_Shuhua_at_Gaon_music_chart_in_2020_02.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Yeh_Shuhua_at_Gaon_music_chart_in_2020_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Yeh_Shuhua_at_Gaon_music_chart_in_2020_02.png/960px-Yeh_Shuhua_at_Gaon_music_chart_in_2020_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 980, "height": 1300, "year": 2020, "license": "CC BY 3.0", "author": "NewsInstar", "score": 132.7}}, {"id": "kya-kiiikiii", "nameKo": "키야", "nameEn": "Kya", "group": "KiiiKiii", "birthday": "2010-12-18", "debut": "2025-03-24", "status": "pending", "photo": {"fileName": "250407 Kya.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:250407_Kya.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/250407_Kya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/250407_Kya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 277, "height": 498, "year": 2025, "license": "CC BY 3.0", "author": "K-POPIT 케이팝잇 TV10", "score": 171.4}, "altPhoto": {"fileName": "Kiiikiii 250326.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:Kiiikiii_250326.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kiiikiii_250326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kiiikiii_250326.jpg/960px-Kiiikiii_250326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1260, "height": 735, "year": 2025, "license": "CC BY 3.0", "author": "SBS Radio 에라오", "score": 159.3}}, {"id": "wonhee-illit", "nameKo": "원희", "nameEn": "Wonhee", "group": "ILLIT", "birthday": "2007-06-26", "debut": "2024-03-25", "status": "pending", "photo": {"fileName": "2605206 ILLIT WONHEE CHANEL Photo Call 2.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_2.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2605206_ILLIT_WONHEE_CHANEL_Photo_Call_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2605206_ILLIT_WONHEE_CHANEL_Photo_Call_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 836, "height": 1079, "year": 2026, "license": "CC BY 4.0", "author": "K-POPIT 케이팝잇", "score": 189.0}, "altPhoto": {"fileName": "2605206 ILLIT WONHEE CHANEL Photo Call 1.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_1.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/2605206_ILLIT_WONHEE_CHANEL_Photo_Call_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/2605206_ILLIT_WONHEE_CHANEL_Photo_Call_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 770, "height": 1079, "year": 2026, "license": "CC BY 4.0", "author": "K-POPIT 케이팝잇", "score": 188.3}}, {"id": "moka-illit", "nameKo": "모카", "nameEn": "Moka", "group": "ILLIT", "birthday": "2004-10-08", "debut": "2024-03-25", "status": "pending", "photo": {"fileName": "26022026 ILLIT MOKA Estee Lauder 13.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:26022026_ILLIT_MOKA_Estee_Lauder_13.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/26022026_ILLIT_MOKA_Estee_Lauder_13.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/26022026_ILLIT_MOKA_Estee_Lauder_13.png/960px-26022026_ILLIT_MOKA_Estee_Lauder_13.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1620, "height": 2160, "year": 2026, "license": "CC BY 4.0", "author": "K-POPIT 케이팝잇", "score": 200}, "altPhoto": {"fileName": "26022026 ILLIT MOKA Estee Lauder 15.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:26022026_ILLIT_MOKA_Estee_Lauder_15.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/26022026_ILLIT_MOKA_Estee_Lauder_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/26022026_ILLIT_MOKA_Estee_Lauder_15.png/960px-26022026_ILLIT_MOKA_Estee_Lauder_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1627, "height": 2160, "year": 2026, "license": "CC BY 4.0", "author": "K-POPIT 케이팝잇", "score": 200}}, {"id": "wonyoung-ive", "nameKo": "장원영", "nameEn": "Wonyoung", "group": "IVE", "birthday": "2004-08-31", "debut": "2021-12-01", "status": "pending", "photo": {"fileName": "Jang Won-young of Ive, October 15, 2025 (4).png", "pageUrl": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025_(4).png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Jang_Won-young_of_Ive%2C_October_15%2C_2025_%284%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jang_Won-young_of_Ive%2C_October_15%2C_2025_%284%29.png/960px-Jang_Won-young_of_Ive%2C_October_15%2C_2025_%284%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1212, "height": 1734, "year": 2025, "license": "CC BY 3.0", "author": "K-POPIT 케이팝잇", "score": 190}, "altPhoto": {"fileName": "Jang Won-young of Ive, October 15, 2025.png", "pageUrl": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jang_Won-young_of_Ive%2C_October_15%2C_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jang_Won-young_of_Ive%2C_October_15%2C_2025.png/960px-Jang_Won-young_of_Ive%2C_October_15%2C_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1168, "height": 1600, "year": 2025, "license": "CC BY 4.0", "author": "K-POPIT 케이팝잇", "score": 188.7}}, {"id": "yujin-ive", "nameKo": "안유진", "nameEn": "Yujin", "group": "IVE", "birthday": "2003-09-01", "debut": "2021-12-01", "status": "pending", "photo": {"fileName": "20240613 IVE Amsterdam concert 15 Yujin.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:20240613_IVE_Amsterdam_concert_15_Yujin.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/20240613_IVE_Amsterdam_concert_15_Yujin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20240613_IVE_Amsterdam_concert_15_Yujin.jpg/960px-20240613_IVE_Amsterdam_concert_15_Yujin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 992, "height": 2176, "year": 2024, "license": "CC BY-SA 4.0", "author": "Robbie Klinkenberg", "score": 180}, "altPhoto": {"fileName": "20240613 IVE Amsterdam concert 33 Yujin.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:20240613_IVE_Amsterdam_concert_33_Yujin.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/20240613_IVE_Amsterdam_concert_33_Yujin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/20240613_IVE_Amsterdam_concert_33_Yujin.jpg/960px-20240613_IVE_Amsterdam_concert_33_Yujin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1069, "height": 2002, "year": 2024, "license": "CC BY-SA 4.0", "author": "Robbie Klinkenberg", "score": 180}}, {"id": "sullyoon-nmixx", "nameKo": "설윤", "nameEn": "Sullyoon", "group": "NMIXX", "birthday": "2004-01-26", "debut": "2022-02-22", "status": "pending", "photo": null, "altPhoto": null}, {"id": "kyujin-nmixx", "nameKo": "규진", "nameEn": "Kyujin", "group": "NMIXX", "birthday": "2006-05-26", "debut": "2022-02-22", "status": "pending", "photo": null, "altPhoto": null}, {"id": "chaewon-lesserafim", "nameKo": "김채원", "nameEn": "Chaewon", "group": "LE SSERAFIM", "birthday": "2000-08-01", "debut": "2022-05-02", "status": "pending", "photo": {"fileName": "240329 Kim Chae-won (1).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:240329_Kim_Chae-won_(1).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/240329_Kim_Chae-won_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/240329_Kim_Chae-won_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 574, "height": 720, "year": 2024, "license": "CC BY 3.0", "author": "K-POPIT 케이팝잇", "score": 164.1}, "altPhoto": {"fileName": "240329 Kim Chae-won (2).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:240329_Kim_Chae-won_(2).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/240329_Kim_Chae-won_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/240329_Kim_Chae-won_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", "width": 514, "height": 720, "year": 2024, "license": "CC BY 3.0", "author": "K-POPIT 케이팝잇", "score": 163.7}}, {"id": "iu-solo", "nameKo": "아이유", "nameEn": "IU", "group": "솔로", "birthday": "1993-05-16", "debut": "2008-09-18", "status": "pending", "photo": {"fileName": "240310 IU HEREH World Tour Concert in Seoul 03.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:240310_IU_HEREH_World_Tour_Concert_in_Seoul_03.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/240310_IU_HEREH_World_Tour_Concert_in_Seoul_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/240310_IU_HEREH_World_Tour_Concert_in_Seoul_03.jpg/960px-240310_IU_HEREH_World_Tour_Concert_in_Seoul_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 2000, "height": 1333, "year": 2024, "license": "CC BY 4.0", "author": "MCJOUN", "score": 160}, "altPhoto": {"fileName": "IU HEREH World Tour in London, June 21, 2024 01.jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:IU_HEREH_World_Tour_in_London,_June_21,_2024_01.jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/IU_HEREH_World_Tour_in_London%2C_June_21%2C_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/IU_HEREH_World_Tour_in_London%2C_June_21%2C_2024_01.jpg/960px-IU_HEREH_World_Tour_in_London%2C_June_21%2C_2024_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 4000, "height": 1800, "year": 2024, "license": "CC BY-SA 4.0", "author": "ChoHyeri", "score": 160}}, {"id": "taeyong-nct", "nameKo": "태용", "nameEn": "Taeyong", "group": "NCT", "birthday": "1995-07-01", "debut": "2016-04-09", "status": "pending", "photo": null, "altPhoto": null}, {"id": "zena-rescene", "nameKo": "제나", "nameEn": "Zena", "group": "RESCENE", "birthday": "2008-11-27", "debut": "2024-03-26", "status": "pending", "photo": {"fileName": "RESCENE Zena 261103 (1).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:RESCENE_Zena_261103_(1).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/RESCENE_Zena_261103_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/RESCENE_Zena_261103_%281%29.jpg/960px-RESCENE_Zena_261103_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1021, "height": 1885, "year": 2026, "license": "CC BY 1.0", "author": "Runtorescene", "score": 199.2}, "altPhoto": {"fileName": "RESCENE Zena 261103 (2).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:RESCENE_Zena_261103_(2).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/RESCENE_Zena_261103_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/RESCENE_Zena_261103_%282%29.jpg/960px-RESCENE_Zena_261103_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 962, "height": 1410, "year": 2026, "license": "CC BY 1.0", "author": "Runtorescene", "score": 193.6}}, {"id": "liv-rescene", "nameKo": "리브", "nameEn": "Liv", "group": "RESCENE", "birthday": "2006-10-11", "debut": "2024-03-26", "status": "pending", "photo": {"fileName": "RESCENE Liv 261103 (1).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:RESCENE_Liv_261103_(1).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/RESCENE_Liv_261103_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/RESCENE_Liv_261103_%281%29.jpg/960px-RESCENE_Liv_261103_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1080, "height": 1394, "year": 2026, "license": "CC BY 1.0", "author": "Runtorescene", "score": 195.1}, "altPhoto": {"fileName": "RESCENE Liv 261103 (2).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:RESCENE_Liv_261103_(2).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/RESCENE_Liv_261103_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/RESCENE_Liv_261103_%282%29.jpg/960px-RESCENE_Liv_261103_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 1080, "height": 1377, "year": 2026, "license": "CC BY 1.0", "author": "Runtorescene", "score": 194.9}}, {"id": "chodan-qwer", "nameKo": "쵸단", "nameEn": "Chodan", "group": "QWER", "birthday": "1998-11-01", "debut": "2023-10-18", "status": "pending", "photo": {"fileName": "QWER in San Francisco - QWER (54964543585).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:QWER_in_San_Francisco_-_QWER_(54964543585).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/QWER_in_San_Francisco_-_QWER_%2854964543585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/QWER_in_San_Francisco_-_QWER_%2854964543585%29.jpg/960px-QWER_in_San_Francisco_-_QWER_%2854964543585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 2279, "height": 2849, "year": 2025, "license": "CC BY 4.0", "author": "David Lee from Redmond, WA, USA", "score": 190}, "altPhoto": {"fileName": "QWER in San Francisco - QWER (54964543755).jpg", "pageUrl": "https://commons.wikimedia.org/wiki/File:QWER_in_San_Francisco_-_QWER_(54964543755).jpg", "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/QWER_in_San_Francisco_-_QWER_%2854964543755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/QWER_in_San_Francisco_-_QWER_%2854964543755%29.jpg/960px-QWER_in_San_Francisco_-_QWER_%2854964543755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "width": 4080, "height": 3072, "year": 2025, "license": "CC BY 4.0", "author": "David Lee from Redmond, WA, USA", "score": 170}}]};
+    const STORE_KEY = "kpoplives_photo_db_v1";
+    let state = {};
+    try { state = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch {}
+
+    let currentFilter = "all";
+    let searchTerm = "";
+
+    function saveState() {
+      localStorage.setItem(STORE_KEY, JSON.stringify(state));
+    }
+
+    function getStatus(id) {
+      return (state[id] && state[id].status) || "pending";
+    }
+
+    function useAlt(id) {
+      return !!(state[id] && state[id].alt);
+    }
+
+    function getActivePhoto(item) {
+      if (useAlt(item.id) && item.altPhoto) return item.altPhoto;
+      return item.photo;
+    }
+
+    function daysUntilBirthday(bdayStr) {
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const [_, mm, dd] = bdayStr.split("-").map(Number);
+      let next = new Date(today.getFullYear(), mm - 1, dd);
+      if (next < today) next = new Date(today.getFullYear() + 1, mm - 1, dd);
+      return Math.round((next - today) / 86400000);
+    }
+
+    function render() {
+      const grid = document.getElementById("grid");
+      let items = DB.items.map(it => ({ ...it, _dday: daysUntilBirthday(it.birthday) }));
+
+      const keepCount = items.filter(i => getStatus(i.id) === "keep").length;
+      const dropCount = items.filter(i => getStatus(i.id) === "drop").length;
+      const pendCount = items.length - keepCount - dropCount;
+      document.getElementById("stats").innerHTML =
+        `<span>전체 <b>${items.length}</b></span>` +
+        `<span>✅ <b>${keepCount}</b></span>` +
+        `<span>❌ <b>${dropCount}</b></span>` +
+        `<span>⏳ <b>${pendCount}</b></span>`;
+
+      if (currentFilter === "bday") {
+        items.sort((a, b) => a._dday - b._dday);
+      } else if (currentFilter !== "all") {
+        items = items.filter(i => getStatus(i.id) === currentFilter);
+      }
+
+      if (searchTerm) {
+        const q = searchTerm.toLowerCase();
+        items = items.filter(i =>
+          i.nameKo.toLowerCase().includes(q) ||
+          i.nameEn.toLowerCase().includes(q) ||
+          i.group.toLowerCase().includes(q)
+        );
+      }
+
+      grid.innerHTML = items.map(item => {
+        const st = getStatus(item.id);
+        const ph = getActivePhoto(item);
+        const isSolo = item.group === "솔로";
+        const yearClass = ph && ph.year >= 2024 ? "recent" : (ph && ph.year > 0 && ph.year <= 2020 ? "old" : "");
+        const yearLabel = ph ? `${ph.year || "연도미상"} · ${ph.license}` : "사진 없음";
+        const ddayHtml = item._dday <= 21
+          ? `<span class="dday-badge">${item._dday === 0 ? "🎂 오늘 생일" : "🎂 D-" + item._dday}</span>`
+          : "";
+        const swapHtml = item.altPhoto
+          ? `<button class="btn-swap" onclick="event.stopPropagation(); toggleAlt('${item.id}')">🔄 ${useAlt(item.id) ? "후보2" : "후보1"}</button>`
+          : "";
+
+        return `
+          <div class="card ${st === "keep" ? "is-keep" : ""} ${st === "drop" ? "is-drop" : ""}">
+            <div class="photo-wrap" onclick="${ph ? `openModal('${ph.imageUrl.replace(/'/g, "\\'")}')` : ""}">
+              ${ph ? `<img loading="lazy" src="${ph.thumbUrl}" alt="${item.nameKo}" />` : `<div class="no-photo">위키미디어 공용<br/>합법 사진 없음</div>`}
+              <span class="tag-year ${yearClass}">${yearLabel}</span>
+              ${swapHtml}
+              ${ddayHtml}
+            </div>
+            <div class="info">
+              <div class="name-row">
+                <span class="name-ko">${item.nameKo}</span>
+                <span class="name-en">${item.nameEn}</span>
+              </div>
+              <span class="group-badge ${isSolo ? "solo" : ""}">${item.group}</span>
+              <div class="meta-table">
+                <div><b>생일:</b> ${item.birthday}</div>
+                <div><b>데뷔:</b> ${item.debut}</div>
+              </div>
+              ${ph ? `<div class="credit"><a href="${ph.pageUrl}" target="_blank" rel="noopener">${ph.author} (${ph.width}×${ph.height})</a></div>` : ""}
+            </div>
+            <div class="actions">
+              <button class="act-btn keep ${st === "keep" ? "active" : ""}" onclick="setStatus('${item.id}', 'keep')">✅ 사용</button>
+              <button class="act-btn drop ${st === "drop" ? "active" : ""}" onclick="setStatus('${item.id}', 'drop')">❌ 버림</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.setStatus = function(id, status) {
+      state[id] = state[id] || {};
+      state[id].status = state[id].status === status ? "pending" : status;
+      saveState();
+      render();
+    };
+
+    window.toggleAlt = function(id) {
+      state[id] = state[id] || {};
+      state[id].alt = !state[id].alt;
+      saveState();
+      render();
+    };
+
+    window.openModal = function(url) {
+      document.getElementById("modalImg").src = url;
+      document.getElementById("modal").classList.add("open");
+    };
+
+    document.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    document.getElementById("search").addEventListener("input", e => {
+      searchTerm = e.target.value.trim();
+      render();
+    });
+
+    document.getElementById("copyBtn").addEventListener("click", () => {
+      const keeps = [];
+      const drops = [];
+      for (const item of DB.items) {
+        const st = getStatus(item.id);
+        const ph = getActivePhoto(item);
+        const label = `${item.nameKo}(${item.group})${ph ? " [" + (useAlt(item.id) ? "후보2" : "후보1") + ": " + ph.fileName + "]" : ""}`;
+        if (st === "keep") keeps.push(label);
+        if (st === "drop") drops.push(label);
+      }
+      const text =
+        `[KPOP LIVES 사진 DB 검수 결과]\n` +
+        `✅ 사용 확정 (${keeps.length}명):\n${keeps.length ? "- " + keeps.join("\n- ") : "(없음)"}\n\n` +
+        `❌ 버림 / 사진 교체 필요 (${drops.length}명):\n${drops.length ? "- " + drops.join("\n- ") : "(없음)"}`;
+      navigator.clipboard.writeText(text).then(() => {
+        const t = document.getElementById("toast");
+        t.style.display = "block";
+        setTimeout(() => t.style.display = "none", 2600);
+      });
+    });
+
+    render();
+  </script>
+</body>
+</html>
