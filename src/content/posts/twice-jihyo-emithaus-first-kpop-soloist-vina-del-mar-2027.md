@@ -17,8 +17,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["Jihyo", "TWICE", "EMITHAUS", "Viña del Mar", "Latin America", "News"]
-coverImage: "/images/cover-jihyo-vina-del-mar-2027.webp"
-coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
+coverImage: "/images/cover-jihyo-vina-del-mar-2027.webp?v=2"
+coverCredit: "Photo: TV10 / Wikimedia Commons (CC BY 3.0)"
 youtubeId: "jyw_vrI4ySg"
 youtubeTitle: "JIHYO 'Killin' Me Good' Official M/V — JYP Entertainment"
 featured: false
