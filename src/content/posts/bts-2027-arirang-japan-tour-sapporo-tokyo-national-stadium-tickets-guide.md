@@ -16,7 +16,8 @@ readTimeKo: "7분 소요"
 readTimeJp: "読了目安 7分"
 readTimeEs: "7 min de lectura"
 tags: ["BTS", "BTS ARIRANG World Tour", "BTS Japan 2027", "Japan National Stadium", "Sapporo Dome", "K-Pop Concerts Japan", "Ticket Guide"]
-coverImage: "/images/cover-bts-arirang-japan-2027-national-stadium.webp"
+coverImage: "/images/groups/bts-group-2026-bogota-a-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BTS 2026 World Tour"
 coverAlt: "BTS WORLD TOUR ARIRANG IN JAPAN 2027 Tokyo National Stadium purple lightstick ocean"
 featured: true
 summaryEn: "On December 14, 2026, BTS officially announced 9 additional Japanese stadium shows for 'BTS WORLD TOUR ARIRANG IN JAPAN' in March–April 2027—expected to draw ~660,000 fans (pushing their Japan total to ~770,000). The extension includes BTS's first Sapporo Dome shows in 10 years (Mar 27–28) and an unprecedented 7-night finale at Tokyo's MUFG Stadium (Japan National Stadium, Apr 8–28), making BTS the first solo/group act in history to play 7 shows at the venue on a single tour. Ticket lotteries open January 7, 2027, priced from ¥20,000 (A-seat, Tokyo only) to ¥65,000 (VVIP with soundcheck)."

@@ -17,8 +17,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["ASEA 2027", "BTS", "BLACKPINK", "IVE", "aespa", "News"]
-coverImage: "/images/cover-asea-2027-global-voting.webp"
-coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
+coverImage: "/images/groups/aespa-group-2025-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — aespa 2025 Love Your W"
 youtubeId: "6ZUIwj3FgUY"
 youtubeTitle: "IVE 아이브 'I AM' Official MV — STARSHIP"
 featured: false

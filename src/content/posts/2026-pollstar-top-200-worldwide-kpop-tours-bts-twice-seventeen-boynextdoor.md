@@ -16,7 +16,8 @@ readTimeKo: "7분 소요"
 readTimeJp: "読了目安 7分"
 readTimeEs: "7 min de lectura"
 tags: ["Pollstar 2026", "BTS", "TWICE", "SEVENTEEN", "TXT", "LE SSERAFIM", "ENHYPEN", "Stray Kids", "BLACKPINK", "KATSEYE", "BOYNEXTDOOR", "i-dle", "K-Pop Records"]
-coverImage: "/images/cover-pollstar-2026-kpop-top200.webp"
+coverImage: "/images/groups/bts-group-2026-bogota-d-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BTS 2026 World Tour"
 coverAlt: "Pollstar 2026 Top 200 Worldwide Tours K-Pop global stadium concert stage lights"
 featured: true
 summaryEn: "Pollstar's official 2026 Year-End Top 200 Worldwide Top Touring Artists report (Nov 13, 2025 – Nov 11, 2026) delivers a historic milestone: BTS finishes #1 on the entire planet with $771.46M across 62 shows and 3.81M tickets—edging out #2 Bruno Mars ($769.17M) and #3 The Weeknd ($514.16M). Across the full Top 200, 11 K-Pop and HYBE-linked acts generated $1.265 billion across 260 shows and 7.28 million tickets, highlighted by TWICE (#15, 1.03M tickets), BLACKPINK (#108, $9.73M per show across just 3 dates), Stray Kids (#85, 50,331 tickets/show), KATSEYE (#124), and 5th-gen breakthrough BOYNEXTDOOR (#165)."

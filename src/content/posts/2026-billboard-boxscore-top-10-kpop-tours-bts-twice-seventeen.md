@@ -16,7 +16,8 @@ readTimeKo: "6분 소요"
 readTimeJp: "読了目安 6分"
 readTimeEs: "6 min de lectura"
 tags: ["Billboard Boxscore 2026", "BTS", "TWICE", "SEVENTEEN", "BIGBANG", "TXT", "ENHYPEN", "Stray Kids", "IVE"]
-coverImage: "/images/cover-purple-jakarta-bts.webp"
+coverImage: "/images/groups/bts-group-2026-bogota-f-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BTS 2026 World Tour"
 coverAlt: "2026 Billboard Boxscore Year-End Top 10 K-Pop World Tours stadium concert backdrop"
 featured: true
 summaryEn: "Billboard's 2026 Year-End Boxscore report confirms K-Pop's historic dominance of global live entertainment, with K-Pop acts accounting for 11.9% of total gross revenue across the worldwide Top 100 tours. BTS claimed No. 1 worldwide—not just in K-Pop—grossing over $586 million on their blockbuster 'ARIRANG' World Tour (continuing this weekend in Kuala Lumpur, Dec 12–13). TWICE ranked No. 2 among K-Pop acts at $183.9 million ('THIS IS FOR'), followed by SEVENTEEN at No. 3 ($92.4 million). Rounding out K-Pop's 2026 Boxscore Top 10 are BIGBANG, TOMORROW X TOGETHER (TXT), ENHYPEN, Stray Kids, G-Dragon, LE SSERAFIM, and IVE."

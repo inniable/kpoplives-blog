@@ -16,8 +16,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["QWER", "K-Band", "Indie", "Culture"]
-coverImage: "/images/cover-qwer-band.webp"
-coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 3.0)"
+coverImage: "/images/groups/qwer-group-2024-b-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — QWER"
 youtubeId: "ImuWa3SJulY"
 youtubeTitle: "QWER '고민중독 (T.B.H)' Official MV — QWER"
 featured: false

@@ -67,37 +67,37 @@ const c = copy[lang];
       <a href={localizePath(lang, '/columns')} class="newsletter-btn">
         {c.columnsBtn} →
       </a>
-      <a href={localizePath(lang, '/culture')} class="newsletter-btn-outline">
-        {c.cultureBtn}
-      </a>
-      <a href="/rss.xml" class="newsletter-btn-outline" target="_blank" rel="noopener noreferrer">
-        RSS · {c.rssBtn}
-      </a>
+      <div class="newsletter-sublinks">
+        <a href={localizePath(lang, '/culture')}>{c.cultureBtn}</a>
+        <span>·</span>
+        <a href="/rss.xml" target="_blank" rel="noopener noreferrer">{c.rssBtn}</a>
+      </div>
     </div>
   </div>
 </section>
 
 <style>
   .newsletter-section {
-    margin-top: 64px;
+    margin-top: 84px;
   }
 
   .newsletter-card {
-    background: linear-gradient(135deg, rgba(255, 46, 147, 0.12), rgba(0, 240, 255, 0.1));
-    border: 1px solid var(--border-hover);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
     border-radius: var(--radius-lg);
-    padding: 36px 40px;
+    padding: 44px 48px;
     display: grid;
-    grid-template-columns: 1.25fr 1fr;
-    gap: 28px;
+    grid-template-columns: 1.35fr 0.9fr;
+    gap: 32px;
     align-items: center;
   }
 
   .newsletter-title {
     font-family: var(--font-display);
-    font-size: clamp(1.35rem, 2.4vw, 1.85rem);
-    line-height: 1.2;
-    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: clamp(1.35rem, 2.3vw, 1.8rem);
+    line-height: 1.25;
+    margin-bottom: 12px;
   }
 
   .newsletter-desc {
@@ -107,9 +107,21 @@ const c = copy[lang];
 
   .newsletter-actions {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+  }
+
+  .newsletter-sublinks {
+    display: inline-flex;
+    align-items: center;
     gap: 10px;
-    justify-content: flex-end;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  .newsletter-sublinks a:hover {
+    color: var(--text-primary);
   }
 
   .newsletter-btn,

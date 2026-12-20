@@ -16,7 +16,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["BTS", "ARIRANG World Tour", "Bangkok", "Rajamangala Stadium", "Billboard"]
-coverImage: "/images/cover-2026-mama-bts.webp"
+coverImage: "/images/groups/bts-group-2026-bogota-b-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BTS 2026 World Tour"
 coverAlt: "BTS ARIRANG World Tour Bangkok stadium milestone cover"
 featured: true
 summaryEn: "BTS marked their first full-group return to Thailand in seven years with three sold-out nights (December 3, 5, and 6, 2026) at Bangkok's 65,000-seat Rajamangala National Stadium—featuring a 360-degree stadium production, open-air pyrotechnics and fireworks, and city-wide purple celebrations including an official pop-up at Siam Paragon. The Bangkok run arrives as Billboard reports the ARIRANG World Tour has broken into the all-time top 10 global touring acts with $755.8 million grossed and 3.8 million tickets sold through October."

@@ -16,7 +16,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["Coachella 2027", "JISOO", "NCT", "BABYMONSTER", "Festival"]
-coverImage: "/images/cover-world-tour.webp"
+coverImage: "/images/groups/babymonster-group-2026-b-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BABYMONSTER 2026 PhotoCall"
 coverAlt: "Coachella 2027 K-Pop lineup schedule cover"
 featured: false
 summaryEn: "The Coachella Valley Music and Arts Festival 2027 (April 9–11 and April 16–18 in Indio, California) features three major K-Pop acts across all three festival days: BLACKPINK's JISOO takes Fridays (April 9 & 16) as a soloist, NCT makes their festival debut on Saturdays (April 10 & 17), and BABYMONSTER debuts on Sundays (April 11 & 18)."

@@ -16,8 +16,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["MAMA 2026", "BTS", "CORTIS", "BIGBANG", "News"]
-coverImage: "/images/cover-2026-mama-bts.webp"
-coverCredit: "Photo by I DARE U JK / Wikimedia Commons (CC BY 3.0)"
+coverImage: "/images/groups/bts-group-2026-bogota-e-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BTS 2026 World Tour"
 youtubeId: "b4iVv91Z6lY"
 youtubeTitle: "BTS (방탄소년단) 'SWIM' Official MV — HYBE LABELS"
 featured: true

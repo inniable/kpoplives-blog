@@ -16,8 +16,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["ILLIT", "5th-Gen", "Billboard", "Column"]
-coverImage: "/images/cover-illit-breakeven.webp"
-coverCredit: "Photo by 티비텐 / Wikimedia Commons (CC BY 3.0)"
+coverImage: "/images/groups/illit-group-2025-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — ILLIT 2025 Love Your W"
 youtubeId: "V2V9-9VhYJo"
 youtubeTitle: "ILLIT (아일릿) 'You're Under Arrest' Official MV"
 featured: false

@@ -16,7 +16,8 @@ readTimeKo: "6분 소요"
 readTimeJp: "読了目安 6分"
 readTimeEs: "6 min de lectura"
 tags: ["BABYMONSTER", "CHOOM Tour", "North America", "Coachella 2027", "World Tour 2027", "Saitama"]
-coverImage: "/images/cover-illit-moka-babymonster-mama.webp"
+coverImage: "/images/groups/babymonster-group-2026-a-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BABYMONSTER 2026 PhotoCall"
 coverAlt: "BABYMONSTER CHOOM 2026-2027 world tour and Coachella 2027 North America guide cover"
 featured: false
 summaryEn: "YG Entertainment expanded the 2026–27 BABYMONSTER World Tour [CHOOM] across Oceania (Dec 2026), Latin America (Mar 11–18, 2027), Europe (Mar 31–Apr 4, 2027, with London OVO Arena Wembley and Amsterdam AFAS Live tickets opening Dec 9), and encore stops in Saitama (Apr 24–25) and Seoul KSPO DOME (May 7–9). Regarding the widely searched 'North America tour dates announcement': YG has NOT announced a standalone US/Canada arena leg—instead, BABYMONSTER's North American appearances for this cycle are anchored by Coachella 2027 in Indio, California on April 11 and April 18, 2027, fitting neatly between Amsterdam (Apr 4) and Saitama (Apr 24)."

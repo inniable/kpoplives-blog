@@ -16,9 +16,9 @@ readTimeKo: "9분 소요"
 readTimeJp: "読了目安 9分"
 readTimeEs: "9 min de lectura"
 tags: ["QWER", "ROCKATION", "QWER Members", "QWER Tour 2027", "Chodan", "Magenta", "Hina", "Siyeon", "K-Band"]
-coverImage: "/images/cover-qwer-rockation-2027-tour-members-guide.webp"
+coverImage: "/images/groups/qwer-group-2024-a-ccby.jpg"
 coverAlt: "Members of South Korean girl band QWER performing on stage wearing ROCKATION tour shirts in San Francisco"
-coverCredit: "Photo by David Lee / Wikimedia Commons (CC BY 4.0)"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — QWER"
 youtubeId: "pifz9JH1Re8"
 youtubeTitle: "QWER '눈물참기 (Dear)' Official MV — QWER Official"
 featured: true

@@ -17,8 +17,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["Yeonjun", "Soyeon", "MAMA 2026", "Soloists", "News"]
-coverImage: "/images/cover-mama-yeonjun-soyeon.webp"
-coverCredit: "Photo by Kinocine PARKJAEHWAN / Wikimedia Commons (CC BY-SA 4.0)"
+coverImage: "/images/groups/idle-group-2025-lyw-a-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — i-dle 2025 Love Your W"
 youtubeId: "1T9tLMh99Wo"
 youtubeTitle: "YEONJUN (연준) 'GGUM' Official MV — HYBE LABELS"
 featured: false

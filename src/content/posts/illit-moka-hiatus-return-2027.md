@@ -17,7 +17,8 @@ readTimeKo: "4분 소요"
 readTimeJp: "読了目安 4分"
 readTimeEs: "4 min de lectura"
 tags: ["ILLIT", "Moka", "Hiatus Return", "Belift Lab", "5th-Gen"]
-coverImage: "/images/cover-illit-breakeven.webp"
+coverImage: "/images/groups/illit-group-2025-b-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — ILLIT 2025 Love Your W"
 coverAlt: "ILLIT promotional cover for BREAK EVEN era"
 featured: false
 summaryEn: "Yes, ILLIT's Moka is returning to group activities. After going on a full health hiatus on June 19, 2026 due to excessive tension and anxiety symptoms, Moka shared a heartfelt Weverse letter on November 27, 2026, and Belift Lab officially confirmed on November 28 that she will resume schedules gradually with her health as top priority."

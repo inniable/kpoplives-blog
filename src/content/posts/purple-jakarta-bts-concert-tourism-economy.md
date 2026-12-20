@@ -16,8 +16,8 @@ readTimeKo: "5분 소요"
 readTimeJp: "読了目安 5分"
 readTimeEs: "5 min de lectura"
 tags: ["BTS", "Purple Jakarta", "Gig-Tripping", "K-Tourism", "Culture"]
-coverImage: "/images/cover-purple-jakarta-bts.webp"
-coverCredit: "Photo by Medelam / Wikimedia Commons (CC BY 4.0)"
+coverImage: "/images/groups/bts-group-2026-bogota-g-ccby.jpg"
+coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — BTS 2026 World Tour"
 youtubeId: "bbBjC2gBBq8"
 youtubeTitle: "Go to Jakarta and Complete the Mission! — Wonderful Indonesia"
 featured: false

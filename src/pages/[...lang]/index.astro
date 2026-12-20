@@ -136,7 +136,9 @@ const sc = searchCopy[lang];
       {allTags.length > 0 && (
         <div class="search-and-tags">
           <div class="search-box">
-            <span class="search-icon" aria-hidden="true">🔍</span>
+            <span class="search-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </span>
             <input
               type="search"
               id="post-search"
@@ -324,32 +326,35 @@ const sc = searchCopy[lang];
   }
 
   .hero-section {
-    padding: 48px 0 36px;
+    padding: 64px 0 44px;
   }
 
   .hero-intro {
-    margin-bottom: 28px;
+    margin-bottom: 36px;
   }
 
   .hero-headline {
     font-family: var(--font-display);
-    font-size: clamp(2rem, 4.6vw, 3.35rem);
-    font-weight: 700;
-    line-height: 1.1;
-    letter-spacing: -0.03em;
+    font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
     max-width: 780px;
   }
 
   .gradient-text {
-    background: linear-gradient(90deg, var(--accent-pink), var(--accent-cyan));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.14em;
+    color: var(--accent-pink);
+    letter-spacing: -0.01em;
   }
 
   .featured-card {
     position: relative;
     display: grid;
-    grid-template-columns: 1.25fr 1fr;
+    grid-template-columns: 1.28fr 1fr;
     background: var(--bg-surface);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-lg);
@@ -359,8 +364,8 @@ const sc = searchCopy[lang];
 
   .featured-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(0, 240, 255, 0.45);
-    box-shadow: 0 24px 56px -20px rgba(0, 240, 255, 0.25);
+    border-color: var(--border-hover);
+    box-shadow: 0 24px 56px -24px rgba(0, 0, 0, 0.65);
   }
 
   .featured-media {
@@ -401,10 +406,11 @@ const sc = searchCopy[lang];
 
   .featured-title {
     font-family: var(--font-display);
-    font-size: clamp(1.5rem, 2.5vw, 2.05rem);
-    line-height: 1.2;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.24;
     letter-spacing: -0.02em;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
 
   .featured-desc {
@@ -432,7 +438,7 @@ const sc = searchCopy[lang];
   }
 
   .feed-section {
-    padding: 36px 0 24px;
+    padding: 52px 0 36px;
   }
 
   .filter-bar {
