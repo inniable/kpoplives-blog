@@ -16,7 +16,7 @@ readTimeKo: "6분 소요"
 readTimeJp: "読了目安 6分"
 readTimeEs: "6 min de lectura"
 tags: ["ZEROBASEONE", "ZB1", "INTO THE V", "2027 World Tour", "Ariake Arena", "Ascend-", "K-Pop Tours", "2027 Comeback"]
-coverImage: "/images/cover-zerobaseone-into-the-v-2027.webp"
+coverImage: "/images/cover-zerobaseone-into-the-v-2027.webp?v=2"
 coverAlt: "Five members of ZEROBASEONE standing together at a public appearance in June 2026 ahead of their 2027 [INTO THE V] world tour"
 coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
 featured: true
