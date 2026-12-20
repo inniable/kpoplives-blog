@@ -288,7 +288,7 @@ export const UI: Record<
       onAir: '최신 이슈',
       eyebrow: '글로벌 K-POP 뉴스룸 & 영문 칼럼',
       headlinePre: 'K-POP의 오늘을 기록하는 ',
-      headlineAccent: '트렌디 영문 칼럼.',
+      headlineAccent: '글로벌 미디어.',
       featured: '추천 아티클',
       readStory: '기사 읽기 →',
       latestEyebrow: '최신 뉴스 & 칼럼',
