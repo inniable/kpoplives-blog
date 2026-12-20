@@ -223,7 +223,7 @@ export const UI: Record<
   }
 > = {
   en: {
-    siteTagline: 'Global K-Pop News, Deep-Dive English Columns & Culture — in EN, KR, JP, and ES.',
+    siteTagline: 'Global K-Pop News, Deep-Dive Columns & Culture — in EN, KR, JP, and ES.',
     nav: { home: 'Home', news: 'News', columns: 'Columns', culture: 'Culture', about: 'About' },
     footer: {
       desc: 'Independent K-Pop newsroom & cultural criticism. Dedicated SEO editions in English, Korean, Japanese, and Spanish.',
@@ -234,7 +234,7 @@ export const UI: Record<
     },
     home: {
       onAir: 'ON AIR',
-      eyebrow: 'GLOBAL K-POP NEWSROOM & ENGLISH COLUMNS',
+      eyebrow: 'GLOBAL K-POP NEWSROOM & COLUMNS',
       headlinePre: 'Where K-Pop Sound Meets ',
       headlineAccent: 'Sharp Criticism.',
       featured: 'Featured',
@@ -247,7 +247,7 @@ export const UI: Record<
       culture: 'Culture',
       read: 'Read →',
     },
-    badges: { news: 'News', column: 'Column', columnFull: 'English Column', culture: 'Culture' },
+    badges: { news: 'News', column: 'Column', columnFull: 'Column', culture: 'Culture' },
     article: {
       backNews: '← Back to News',
       backColumns: '← Back to Columns',
@@ -266,7 +266,7 @@ export const UI: Record<
       newsEyebrow: 'News Desk',
       newsTitle: 'Breaking News & Comebacks',
       newsDesc: 'Fast, curated updates on world tours, album drops, chart milestones, and industry shifts.',
-      columnsEyebrow: 'English Columns',
+      columnsEyebrow: 'Columns',
       columnsTitle: 'Deep-Dive Essays & Criticism',
       columnsDesc: 'Long-form commentary exploring K-Pop production trends, fandom culture, and global pop aesthetics.',
       cultureEyebrow: 'Culture & Industry',
@@ -275,8 +275,8 @@ export const UI: Record<
     },
   },
   ko: {
-    siteTagline: '글로벌 K-POP 뉴스 & 영문 문화 비평 칼럼 — 한국어·영어·일본어·스페인어 지원.',
-    nav: { home: '홈', news: '뉴스', columns: '영문 칼럼', culture: '문화·산업', about: '소개' },
+    siteTagline: '글로벌 K-POP 뉴스 & 문화 비평 칼럼 — 한국어·영어·일본어·스페인어 지원.',
+    nav: { home: '홈', news: '뉴스', columns: '칼럼', culture: '문화·산업', about: '소개' },
     footer: {
       desc: '글로벌 팬들을 위한 독립 K-POP 뉴스룸 & 문화 비평 매거진. 영어·한국어·일본어·스페인어 전용 에디션을 제공합니다.',
       privacy: '개인정보처리방침',
@@ -286,7 +286,7 @@ export const UI: Record<
     },
     home: {
       onAir: '최신 이슈',
-      eyebrow: '글로벌 K-POP 뉴스룸 & 영문 칼럼',
+      eyebrow: '글로벌 K-POP 뉴스룸 & 칼럼',
       headlinePre: 'K-POP의 오늘을 기록하는 ',
       headlineAccent: '글로벌 미디어.',
       featured: '추천 아티클',
@@ -295,14 +295,14 @@ export const UI: Record<
       latestTitle: '지금 주목해야 할 이야기',
       all: '전체',
       news: '뉴스',
-      columns: '영문 칼럼',
+      columns: '칼럼',
       culture: '문화·산업',
       read: '읽기 →',
     },
-    badges: { news: '뉴스', column: '영문 칼럼', columnFull: '영문 칼럼', culture: '문화·산업' },
+    badges: { news: '뉴스', column: '칼럼', columnFull: '칼럼', culture: '문화·산업' },
     article: {
       backNews: '← 뉴스 목록으로',
-      backColumns: '← 영문 칼럼 목록으로',
+      backColumns: '← 칼럼 목록으로',
       backCulture: '← 문화·산업 목록으로',
       summaryPill: 'KR SUMMARY',
       summaryLabel: '핵심 요약',
@@ -318,8 +318,8 @@ export const UI: Record<
       newsEyebrow: 'K-POP 뉴스',
       newsTitle: '최신 K-POP 소식 & 컴백 뉴스',
       newsDesc: '월드 투어, 새 앨범 발매, 글로벌 차트 기록 등 꼭 알아야 할 K-POP 소식을 빠르게 전합니다.',
-      columnsEyebrow: '영문 칼럼',
-      columnsTitle: '심층 영문 칼럼 & 음악 비평',
+      columnsEyebrow: '칼럼',
+      columnsTitle: '심층 칼럼 & 음악 비평',
       columnsDesc: 'K-POP 사운드 트렌드, 팬덤 문화, 글로벌 음악 산업을 깊이 있게 분석하는 칼럼 아카이브입니다.',
       cultureEyebrow: '문화·산업 & 중소기획사',
       cultureTitle: 'K-컬처 파급력 & 중소 레이블 스포트라이트',
@@ -327,7 +327,7 @@ export const UI: Record<
     },
   },
   jp: {
-    siteTagline: 'グローバルK-POPニュース＆英語カルチャーコラム — 英語・韓国語・日本語・スペイン語対応。',
+    siteTagline: 'グローバルK-POPニュース＆カルチャーコラム — 英語・韓国語・日本語・スペイン語対応。',
     nav: { home: 'ホーム', news: 'ニュース', columns: 'コラム', culture: 'カルチャー', about: '概要' },
     footer: {
       desc: 'グローバルファンのための独立系K-POPニュース＆音楽批評メディア。英語・韓国語・日本語・スペイン語の専用版を提供しています。',
@@ -338,7 +338,7 @@ export const UI: Record<
     },
     home: {
       onAir: '最新トピック',
-      eyebrow: 'グローバルK-POPニュース＆英語コラム',
+      eyebrow: 'グローバルK-POPニュース＆コラム',
       headlinePre: 'K-POPの最前線を切り取る ',
       headlineAccent: 'カルチャーコラム。',
       featured: '注目記事',
@@ -351,7 +351,7 @@ export const UI: Record<
       culture: 'カルチャー',
       read: '読む →',
     },
-    badges: { news: 'ニュース', column: 'コラム', columnFull: '英語コラム', culture: 'カルチャー' },
+    badges: { news: 'ニュース', column: 'コラム', columnFull: 'コラム', culture: 'カルチャー' },
     article: {
       backNews: '← ニュース一覧へ戻る',
       backColumns: '← コラム一覧へ戻る',
@@ -370,7 +370,7 @@ export const UI: Record<
       newsEyebrow: 'K-POPニュース',
       newsTitle: '最新K-POPニュース＆カムバック情報',
       newsDesc: 'ワールドツアー、新譜リリース、グローバルチャート記録など注目のK-POPニュースをいち早くお届けします。',
-      columnsEyebrow: '英語コラム',
+      columnsEyebrow: 'コラム',
       columnsTitle: '深掘りコラム＆音楽批評',
       columnsDesc: 'K-POPのサウンドトレンド、ファンダム文化、グローバル音楽シーンを深く読み解くコラム集です。',
       cultureEyebrow: 'カルチャー＆産業',
