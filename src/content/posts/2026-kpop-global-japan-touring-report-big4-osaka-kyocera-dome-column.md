@@ -95,7 +95,7 @@ Before jumping to conclusions about which agency "won" 2026, look at the exact d
 | **HYBE** | **7** | BTS, SEVENTEEN, TXT, LE SSERAFIM, ENHYPEN, KATSEYE, BOYNEXTDOOR | **$1,026,757,154** *(Ex-BTS: $255.29M)* | **81.2%** | **5,756,615** | 192 |
 | **JYP** | **2** | TWICE, Stray Kids | **$191,939,825** | **15.2%** | **1,290,184** | 60 |
 | **YG** | **1** | BLACKPINK *(3 reported shows)* | **$29,193,966** | **2.3%** | **137,043** | 3 |
-| **SM** | **0** | *(Not captured in Western Pollstar filings)* | **$0** | **0.0%** | **0** | 0 |
+| **SM** | **0** | *(Unreported to Pollstar; IR est. ~$95M–$105M net / ~$150M–$200M+ gross)* | **$0** *(excl. from %)* | **0.0%** | **0** | 0 |
 | **CUBE** *(Sole Non-Big 4)* | **1** | i-dle *(formerly (G)I-DLE)* | **$16,994,249** | **1.3%** | **95,789** | 5 |
 | **Total** | **11** | — | **$1,264,885,194** | **100%** | **7,279,631** | **260** |
 
@@ -116,7 +116,7 @@ Third, **do not misread YG (2.3%) and SM (0%) as weak live draws.** **BLACKPINK*
 Pollstar and Billboard Boxscore compile their year-end rankings primarily from **voluntary gross filings submitted by Western promoters** (Live Nation, AEG Presents, and major North American/European venue operators). Japanese concert promoters—which operate under local lottery systems (`ticket board`, Lawson, e+, Pia) and domestic agency partnerships—rarely submit itemized USD boxscores to U.S. trade publications.
 
 As a result, any K-Pop act whose 2026 schedule leaned heavily toward **Japan and East Asia** becomes statistically invisible on Pollstar's Top 200:
-- **SM Entertainment's aespa** packed Kyocera Dome Osaka in April 2026 and is already launching a 9-city European arena run and second Japan Dome Tour in early 2027 ([full SYNK : COMPLæXITY guide](/posts/aespa-2026-2027-synk-complaexity-world-tour-europe-japan-dome-guide/)).
+- **SM Entertainment's real 2026 touring footprint (IR earnings cross-check):** Even though SM registered zero Pollstar filings, SM's official 2026 quarterly disclosures tell a very different story. Parent-level concert revenue surged **+56.0% YoY in Q1 2026**, hit **₩41.6 billion (~$27.7M, +23.6% YoY) in Q2**, and recorded **₩34.5 billion (~$24.3M) in Q3**—putting SM's standalone full-year 2026 concert revenue on pace for **~₩140B–₩150B (~$95M–$105M)**. Crucially, because Korean agency earnings record *net* concert guarantees/royalties rather than *gross* ticket face value (the metric Pollstar uses), SM's equivalent global ticket gross across **aespa, NCT DREAM, NCT 127, NCT WISH, RIIZE, EXO, TVXQ, and Super Junior** is realistically estimated at **$150M–$200M+**—right alongside JYP's Pollstar total. In April 2026 alone, **aespa** packed Kyocera Dome Osaka (76,000 fans) ahead of their 2027 European arena and second Japan Dome Tour ([full SYNK : COMPLæXITY guide](/posts/aespa-2026-2027-synk-complaexity-world-tour-europe-japan-dome-guide/)).
 - **YG Entertainment's BABYMONSTER** sold out two full nights at Kyocera Dome Osaka in September 2026 (90,000 fans) on their `[CHOOM]` World Tour—none of which was tabulated in Pollstar's Western boxscore cutoff.
 - **Starship Entertainment's IVE**—a non-Big 4 powerhouse—sold out Kyocera Dome Osaka in April 2026 to roughly 90,000 total fans including restricted-view seating.
 
@@ -191,7 +191,7 @@ Pollstar 2026 글로벌 투어 TOP 200에 이름을 올린 11팀의 매출·관�
 | **HYBE** | **7팀** | BTS · SEVENTEEN · TXT · LE SSERAFIM · ENHYPEN · KATSEYE · BOYNEXTDOOR | **$1,026,757,154** *(BTS 제외 시 $255.29M)* | **81.2%** | **5,756,615명** | 192회 |
 | **JYP** | **2팀** | TWICE · Stray Kids | **$191,939,825** | **15.2%** | **1,290,184명** | 60회 |
 | **YG** | **1팀** | BLACKPINK *(단 3회 집계)* | **$29,193,966** | **2.3%** | **137,043명** | 3회 |
-| **SM** | **0팀** | *(Pollstar 서구권 보고 기준 미집계)* | **$0** | **0.0%** | **0명** | 0회 |
+| **SM** | **0팀** | *(Pollstar 미보고 · 별도 실적 연 ~1,400~1,500억 / 총티켓 환산 추정 $150M~$200M+)* | **$0** *(비율 제외)* | **0.0%** | **0명** | 0회 |
 | **CUBE** *(비BIG4 유일)* | **1팀** | i-dle *(아이들)* | **$16,994,249** | **1.3%** | **95,789명** | 5회 |
 | **합계** | **11팀** | — | **$1,264,885,194** | **100%** | **7,279,631명** | **260회** |
 
@@ -212,7 +212,7 @@ Pollstar 2026 글로벌 투어 TOP 200에 이름을 올린 11팀의 매출·관�
 Pollstar와 Billboard Boxscore는 북미·유럽 대형 프로모터(Live Nation, AEG 등)가 자발적으로 보고하는 달러 박스스코어를 중심으로 집계합니다. 반면 일본 공연 시장(ticket board·로손·이플러스 등 추첨 기반 현지 프로모터 운영)은 미국 공연 전문지에 회당 매출을 일일이 보고하지 않는 경우가 대부분입니다.
 
 그 결과 **2026년 일본·아시아 돔 투어 비중이 높았던 팀들은 Pollstar 글로벌 표에서 구조적으로 누락**됩니다.
-- **SM 에스파(aespa):** 2026년 4월 오사카 교세라돔 2회(7.6만)를 성황리에 마쳤고, 2027년 1월 유럽 9개 도시 아레나와 3~4월 두 번째 일본 돔투어(도쿄돔·교세라돔)를 앞두고 있습니다 ([2027 SYNK : COMPLæXITY 완전 가이드](/ko/posts/aespa-2026-2027-synk-complaexity-world-tour-europe-japan-dome-guide/)).
+- **SM엔터테인먼트의 실제 2026년 공연 체급 (공시 실적 교차 검증):** Pollstar 표에서는 0%로 잡히지만, SM의 2026년 공식 분기 실적을 열어보면 전혀 다른 그림이 나옵니다. SM 본사(별도) 기준 콘서트 매출은 **1분기 전년 대비 +56.0% 급증**, **2분기 416억 원(+23.6%)**, **3분기 345억 원**을 기록해 **연간 본사 기준 약 1,400~1,500억 원(약 $95M~$105M)** 페이스를 달리고 있습니다. 특히 기획사 재무제표의 콘서트 매출은 프로모터 정산 후 **순매출(개런티·로열티)** 기준인 반면, Pollstar는 **티켓 총판매액(Gross)** 기준입니다. 이를 감안해 **에스파·NCT DREAM·NCT 127·NCT WISH·라이즈·EXO·동방신기·슈퍼주니어**의 아시아·일본 투어 티켓 총액(Gross)으로 환산하면 **연간 약 $150M~$200M+(약 2,100억~2,800억 원+)** 규모로, JYP와 맞먹는 실질 공연 체급을 보유하고 있습니다. 당장 **에스파(aespa)**만 해도 2026년 4월 오사카 교세라돔 2회(7.6만)를 채웠고 2027년 1월 유럽 9개 도시 아레나와 3~4월 두 번째 일본 돔투어를 앞두고 있습니다 ([2027 SYNK : COMPLæXITY 완전 가이드](/ko/posts/aespa-2026-2027-synk-complaexity-world-tour-europe-japan-dome-guide/)).
 - **YG 베이비몬스터(BABYMONSTER):** 2026년 9월 `[CHOOM]` 월드투어로 오사카 교세라돔 2회 9만 석을 전석 매진시켰지만, 일본 돔 실적은 Pollstar 서구권 표에 잡히지 않았습니다.
 - **스타쉽 아이브(IVE):** 비BIG4 간판 걸그룹으로서 2026년 4월 교세라돔 2회 9만 석(시야제한석 포함)을 채웠으나 역시 서구권 보고 기준에는 포함되지 않았습니다.
 
@@ -283,14 +283,14 @@ Pollstar와 Billboard Boxscore는 북미·유럽 대형 프로모터(Live Nation
 | **HYBE** | **7組** | BTS・SEVENTEEN・TXT・LE SSERAFIM・ENHYPEN・KATSEYE・BOYNEXTDOOR | **$1,026,757,154** *(BTS除く6組: $255.29M)* | **81.2%** | **5,756,615人** | 192公演 |
 | **JYP** | **2組** | TWICE・Stray Kids | **$191,939,825** | **15.2%** | **1,290,184人** | 60公演 |
 | **YG** | **1組** | BLACKPINK *(わずか3公演)* | **$29,193,966** | **2.3%** | **137,043人** | 3公演 |
-| **SM** | **0組** | *(欧米ボックススコア未報告構造)* | **$0** | **0.0%** | **0人** | 0公演 |
+| **SM** | **0組** | *(欧米未報告／IR基準 年約1,400〜1,500億ウォン・総チケット換算推定 $150M〜$200M+)* | **$0** *(比率除外)* | **0.0%** | **0人** | 0公演 |
 | **CUBE** *(非BIG4唯一)* | **1組** | i-dle *(旧(G)I-DLE)* | **$16,994,249** | **1.3%** | **95,789人** | 5公演 |
 | **合計** | **11組** | — | **$1,264,885,194** | **100%** | **7,279,631人** | **260公演** |
 
 ### データから見える3つの構造的ポイント
 1. **HYBEは「BTS依存」を超えた巨大パイプラインを確立：** BTS単独の世界1位（62公演・381万人・7.71億ドル）を**完全に除いても**、残り6組（SEVENTEEN・TXT・LE SSERAFIM・ENHYPEN・KATSEYE・BOYNEXTDOOR）だけで**2.55億ドル・194万人**を記録し、他社合計を上回りました。
 2. **JYPの揺るぎない2強体制：** **TWICE**（世界15位・55公演・**103万8,528人**）がガールズグループ唯一の100万人突破を達成し、**Stray Kids**はわずか5公演で**1公演平均50,331人・693万ドル**というBTSに次ぐスタジアム密度を見せました。
-3. **YG（2.3%）とSM（0%）の数字に潜む集計バイアス：** **BLACKPINK**は3公演のみでK-POP最高単価（**平均213.03ドル・1公演973万ドル**）を記録。そして**SM**が0組になった最大の理由は、Pollstarが欧米プロモーター（Live Nation／AEG）の報告を中心としているため、日本・アジア中心のドーム公演が統計に表れにくい点にあります。
+3. **YG（2.3%）とSM（0%）の数字に潜む集計バイアスとSMの推定実力：** **BLACKPINK**は3公演のみでK-POP最高単価（**平均213.03ドル・1公演973万ドル**）を記録。また**SM**はPollstar上は0%ですが、SMの2026年決算によると本社単独のコンサート売上は**第1四半期＋56.0%、第2四半期416億ウォン（＋23.6%）、第3四半期345億ウォン**と推移し、年間ベースで約1,400〜1,500億ウォン（約9,500万〜1.05億ドル）規模に達します。事務所決算は純売上（ギャラ）基準であるため、Pollstarと同じ総チケット売上（グロス）に換算すると**推定1.5億〜2億ドル超**となり、実質的にはJYPと並ぶ巨大ツアー規模を誇ります。
 
 ---
 
@@ -328,7 +328,7 @@ Cada diciembre circulan listas virales de asistencia a conciertos de K-Pop sin f
 | **HYBE** | **7** | BTS, SEVENTEEN, TXT, LE SSERAFIM, ENHYPEN, KATSEYE, BOYNEXTDOOR | **$1,026,757,154** *(Sin BTS: $255.29M)* | **81.2%** | **5,756,615** | 192 |
 | **JYP** | **2** | TWICE, Stray Kids | **$191,939,825** | **15.2%** | **1,290,184** | 60 |
 | **YG** | **1** | BLACKPINK *(solo 3 fechas)* | **$29,193,966** | **2.3%** | **137,043** | 3 |
-| **SM** | **0** | *(Brecha de reporte occidental)* | **$0** | **0.0%** | **0** | 0 |
+| **SM** | **0** | *(Sin reporte Pollstar; est. IR ~$95M–$105M neto / ~$150M–$200M+ bruto)* | **$0** *(excl. %)* | **0.0%** | **0** | 0 |
 | **CUBE** *(Único fuera del Big 4)* | **1** | i-dle | **$16,994,249** | **1.3%** | **95,789** | 5 |
 | **Total** | **11** | — | **$1,264,885,194** | **100%** | **7,279,631** | **260** |
 
