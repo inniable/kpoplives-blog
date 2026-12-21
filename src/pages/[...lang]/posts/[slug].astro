@@ -538,8 +538,8 @@ const encodedTitle = encodeURIComponent(loc.title);
     padding: 8px 14px;
     font-family: var(--font-mono);
     font-size: 0.74rem;
-    color: var(--text-muted);
-    background: rgba(7, 7, 12, 0.9);
+    color: var(--text-secondary);
+    background: var(--bg-elevated);
     border-top: 1px solid var(--border-subtle);
     text-align: right;
   }
@@ -549,8 +549,9 @@ const encodedTitle = encodeURIComponent(loc.title);
   }
 
   .summary-box {
-    background: linear-gradient(135deg, rgba(0, 240, 255, 0.08), rgba(255, 46, 147, 0.08));
-    border: 1px solid rgba(0, 240, 255, 0.3);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-hover);
+    border-left: 3px solid var(--accent-pink);
     border-radius: var(--radius-md);
     padding: 22px 24px;
     margin-bottom: 34px;
@@ -570,20 +571,20 @@ const encodedTitle = encodeURIComponent(loc.title);
     font-size: 0.7rem;
     padding: 3px 9px;
     border-radius: var(--radius-pill);
-    background: var(--accent-cyan);
-    color: #07070c;
+    background: var(--accent-pink);
+    color: #ffffff;
     font-weight: 700;
   }
 
   .summary-box p {
-    color: #e6e6f2;
+    color: var(--text-primary);
     font-size: 0.98rem;
     line-height: 1.75;
   }
 
   .takeaways-list {
     margin: 14px 0 0 1.2em;
-    color: #e6e6f2;
+    color: var(--text-primary);
     font-size: 0.95rem;
   }
 
