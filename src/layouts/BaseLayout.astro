@@ -219,8 +219,8 @@ const adsenseClient = import.meta.env.PUBLIC_ADSENSE_CLIENT || 'ca-pub-209906956
           }
         } catch (e) {}
         const s = document.createElement('script');
-        s.defer = true;
-        s.setAttribute('data-cf-beacon', '{"token":"9c5f92a94d94430589cc56b6a41bdd58"}');
+        s.type = 'module';
+        s.setAttribute('data-cf-beacon', '{"token": "163bc3ee92ce4f4ba4f27391d6da970e"}');
         s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
         document.body.appendChild(s);
       })();
