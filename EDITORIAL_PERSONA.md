@@ -25,6 +25,13 @@ This file defines the permanent voice, hook rules, and 2-track editorial structu
    - **Em-Dash (`—`) Limit:** Keep English em-dashes (`—`) to **at most 2 per article** (use commas, periods, or parentheses naturally instead).
    - **Ban AI Contrast & Buzzword Clichés:** Avoid *"It's not just X — it's Y"*, *"more than just"*, *"underscores"*, *"cements"*, *"landscape"*, *"marks a pivotal"*, Korean *"단순한 ~"*, *"이상의 의미"*, and Japanese *"単なる〜だけでなく"*.
    - **Steady Publishing Cadence:** Publish steadily at **1 high-value post/day** (never burst-publish 5+ posts in a single day, which triggers Scaled Content Abuse signals).
+6. **CEO Grand Principle — Mandatory Post-Draft Google SERP Competitor Gate (Added Dec 24, 2026)**:
+   - **NEVER publish unproductive / me-too articles.** Filling a daily quota with an inferior rewrite is strictly forbidden.
+   - **Mandatory Pre-Publish SERP Check:** After drafting any article, run a live search on the **exact target Google keywords (EN & JP)** and compare our draft directly against the top 3–5 ranking competitors (Soompi, Kstyle, Danmee, Billboard, Allkpop, Koreaboo, etc.) across:
+     1. Practical completeness (tables, verified dates, ticket/lottery rules, viewing links, venue/weather/transit tips)
+     2. Primary-source deep links & freshness
+     3. Original critical edge (`INNIS's Take`) & 4-language depth
+   - **Hard Gate:** If our draft is **inferior or merely equal** to existing top Google results → **REJECT / DO NOT PUBLISH** until we add concrete superior data/utility that clearly beats them (or pivot to a stronger topic).
 
 ---
 
