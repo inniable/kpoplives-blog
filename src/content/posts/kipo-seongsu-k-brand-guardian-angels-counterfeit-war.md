@@ -63,7 +63,7 @@ faqsEs:
     a: "Porque el éxito global impulsado por el K-Pop ha atraído redes de falsificación que ponen en riesgo la salud del consumidor y el prestigio de las marcas coreanas."
 sources:
   - label: "The Korea Times — KIPO launches Seongsu-dong 'K-Brand Guardian Angels' pop-up against counterfeits"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "KIPO Official YouTube — Counterfeit K-Beauty Cosmetics OUT Campaign"
     url: "https://www.youtube.com/watch?v=GGSlmMHg9tE"
 ---
@@ -80,7 +80,7 @@ The campaign combines three distinctly modern tactics:
 
 1. **Experiential education in Seongsu-dong:** Visitors and international tourists compare authentic K-Beauty products against near-identical counterfeits side by side, learning how to verify seals and packaging.
 2. **Creator-led awareness:** Collaborating with trusted beauty creators on YouTube (such as KIPO's *"Counterfeit K-Beauty Cosmetics OUT"* series) reaches global shoppers directly inside the algorithms where fake listings often thrive.
-3. **Digital reporting & authentication tech:** Pairing consumer-friendly reporting portals with government-backed anti-counterfeiting marks helps independent Korean beauty and fashion labels—many of them small-to-mid-size startups—defend their trademarks abroad.
+3. **Digital reporting & authentication tech:** Pairing consumer-friendly reporting portals with government-backed anti-counterfeiting marks helps independent Korean beauty and fashion labels, many of them small-to-mid-size startups, defend their trademarks abroad.
 
 In 2026, protecting K-Culture isn't just about guarding music charts; it is about defending the physical trust of every lipstick, hoodie, and skincare bottle carried home from Seoul.
 

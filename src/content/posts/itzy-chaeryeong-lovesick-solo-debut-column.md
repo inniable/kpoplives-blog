@@ -79,7 +79,7 @@ The smartest idol solo debuts never try to replicate the group's loudest signatu
 
 ## A Defining Chapter for 4th-Gen Soloists
 
-In 2026, fourth-generation stars are entering the mature phase of their careers where individual artistry matters as much as group brand power. With *Lovesick*, Chaeryeong proves she doesn't just belong in the spotlight—she knows exactly how to shape it.
+In 2026, fourth-generation stars are entering the mature phase of their careers where individual artistry matters as much as group brand power. With *Lovesick*, Chaeryeong proves she doesn't just belong in the spotlight, she knows exactly how to shape it.
 
 <!-- ko -->
 

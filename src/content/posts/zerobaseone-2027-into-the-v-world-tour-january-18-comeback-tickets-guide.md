@@ -74,7 +74,7 @@ sources:
   - label: "Mnet Plus Official ZEROBASEONE Community & Tour Notices"
     url: "https://www.mnetplus.world/"
   - label: "Melon Ticket — ZEROBASEONE Seoul Concert Ticketing"
-    url: "https://ticket.melon.com/"
+    url: "https://ticket.melon.com/concert/index.htm"
 ---
 
 Eight months after restructuring into a five-member lineup, **ZEROBASEONE (ZB1)** just got both a year-end critical stamp in the United States and a 48-hour ticketing countdown in Seoul and Tokyo. On December 19, U.S. culture outlet *Complex* named ZB1's sixth mini-album *Ascend-* (led by R&B-inflected title track **"TOP 5"**) to its **"20 Best K-Pop Albums of 2026"** list—putting fresh international spotlight on Sung Han-bin, Kim Ji-woong, Seok Matthew, Kim Tae-rae, and Park Gun-wook less than a month before their **January 18, 2027 comeback** and **10-city, 14-show world tour `[INTO THE V]`**.
@@ -105,9 +105,9 @@ Unlike many tours that stagger regional ticketing months apart, WAKEONE and Lapo
 ### Seoul (Melon Ticket Exclusive)
 * **Ticket Tiers:** **VIP Seat KRW 198,000** (includes pre-show **Sound Check**) / **General Seat KRW 154,000**.
 * **Step 1 — Fanclub Presale Survey:** Open until **Dec 21 (Mon) 11:59 PM KST** (mandatory before verification).
-* **Step 2 — Fanclub Verification:** **Dec 23 (Wed) 2:00 PM – Dec 29 (Tue) 11:59 PM KST**.
-* **Step 3 — Fanclub Presale:** **Dec 29 (Tue) 8:00 PM – 11:59 PM KST**.
-* **Step 4 — General Sale:** **Dec 30 (Wed) 8:00 PM KST onwards**.
+* **Step 2, Fanclub Verification:** **Dec 23 (Wed) 2:00 PM – Dec 29 (Tue) 11:59 PM KST**.
+* **Step 3, Fanclub Presale:** **Dec 29 (Tue) 8:00 PM – 11:59 PM KST**.
+* **Step 4, General Sale:** **Dec 30 (Wed) 8:00 PM KST onwards**.
 
 ### Tokyo — Ariake Arena (3 Nights)
 * **Showtimes:** Mar 12 (Doors 18:00 / Start 19:00 JST), Mar 13 (17:00 / 18:00), Mar 14 (15:00 / 16:00).
@@ -116,11 +116,11 @@ Unlike many tours that stagger regional ticketing months apart, WAKEONE and Lapo
 
 ## 3. Why *Complex* Singled Out *Ascend-* Before January 18
 
-Released in May 2026 with title track **"TOP 5,"** *Ascend-* was ZEROBASEONE's first studio statement after shifting to a five-member format. In naming it to its "20 Best K-Pop Albums of 2026," *Complex* pointed to how the streamlined lineup gave each vocalist clearer sonic space rather than diluting the group's identity. Pairing that critical validation with a **January 18, 2027** follow-up—barely 18 days before the Seoul tour opener—means fans attending `[INTO THE V]` can expect a freshly updated setlist built around both *Ascend-* and the new January era.
+Released in May 2026 with title track **"TOP 5,"** *Ascend-* was ZEROBASEONE's first studio statement after shifting to a five-member format. In naming it to its "20 Best K-Pop Albums of 2026," *Complex* pointed to how the streamlined lineup gave each vocalist clearer sonic space rather than diluting the group's identity. Pairing that critical validation with a **January 18, 2027** follow-up, barely 18 days before the Seoul tour opener, means fans attending `[INTO THE V]` can expect a freshly updated setlist built around both *Ascend-* and the new January era.
 
 ## INNIS's Take: A High-Stakes Pivot From Project Group to Touring Brand
 
-Reorganizing a survival-show powerhouse into a five-member unit could easily have stalled ZEROBASEONE's international ceiling in 2026. Instead, *Ascend-* earned critical respect in the U.S., and WAKEONE is wasting no time testing that demand with a **six-city North American solo debut** right after Ariake Arena—plus a previously announced Day 1 appearance at the **2027 Golden Disc Awards in Hanoi**. The real catch is the tight calendar: releasing a new album on **January 18** and opening a world tour in Seoul on **February 5** leaves less than three weeks for choreography, vocal rehearsals, and fan chant preparation, while fans have only until **December 21** to clear the first ticket hurdle in both Korea and Japan. If the new January record lands cleanly with U.S. audiences, `[INTO THE V]` could turn 2027 from a rebuilding year into ZEROBASEONE's most decisive global breakthrough yet.
+Reorganizing a survival-show powerhouse into a five-member unit could easily have stalled ZEROBASEONE's international ceiling in 2026. Instead, *Ascend-* earned critical respect in the U.S., and WAKEONE is wasting no time testing that demand with a **six-city North American solo debut** right after Ariake Arena, plus a previously announced Day 1 appearance at the **2027 Golden Disc Awards in Hanoi**. The real catch is the tight calendar: releasing a new album on **January 18** and opening a world tour in Seoul on **February 5** leaves less than three weeks for choreography, vocal rehearsals, and fan chant preparation, while fans have only until **December 21** to clear the first ticket hurdle in both Korea and Japan. If the new January record lands cleanly with U.S. audiences, `[INTO THE V]` could turn 2027 from a rebuilding year into ZEROBASEONE's most decisive global breakthrough yet.
 
 <!-- ko -->
 

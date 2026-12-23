@@ -94,10 +94,10 @@ Coming off a historic year in which Stray Kids posted **50,331 tickets per show*
 
 Rather than leaning into Stray Kids' trademark high-decibel stadium maximalism, the **`KNOW` Trailer** shifts into an intimate, filmic register:
 
-- **Surprise Guest Appearance by Actress Han Ga-in:** Veteran South Korean actress **Han Ga-in** makes a surprise cameo in the coming-of-age film-style trailer—instantly becoming one of the biggest talking points across global fan communities.
+- **Surprise Guest Appearance by Actress Han Ga-in:** Veteran South Korean actress **Han Ga-in** makes a surprise cameo in the coming-of-age film-style trailer, instantly becoming one of the biggest talking points across global fan communities.
 - **Cinematic 3-Minute Run Time (3:07):** Opening with dynamic action energy before shifting into a third-party observational study of Lee Know's everyday life, JYP gave *KNOW* full flagship narrative trailer treatment.
-- **Personal Visual Motifs:** Atmospheric close-ups of Lee Know are interwoven with quiet domestic frames—including a **cat resting on a couch** (an unmistakable nod to his beloved trio Soonie, Doongie, and Dori) and a row of **DVD cases stamped with `KNOW`**.
-- **The Title Wordplay:** Pulling directly from his stage name (*Lee **Know***), the title frames the project as an unfiltered self-portrait—what he wants STAY to remember and hold onto before his temporary hiatus.
+- **Personal Visual Motifs:** Atmospheric close-ups of Lee Know are interwoven with quiet domestic frames, including a **cat resting on a couch** (an unmistakable nod to his beloved trio Soonie, Doongie, and Dori) and a row of **DVD cases stamped with `KNOW`**.
+- **The Title Wordplay:** Pulling directly from his stage name (*Lee **Know***), the title frames the project as an unfiltered self-portrait, what he wants STAY to remember and hold onto before his temporary hiatus.
 
 ## 3. Release Timeline & What STAY Should Watch Next
 

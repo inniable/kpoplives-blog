@@ -72,11 +72,11 @@ When international listeners think of Korean music, stadium choreography and glo
 
 Throughout November 2026, the **Korean Music Label Industry Association (KMLIA)** has used its ***Kindy Lounge*** platform to spotlight autumn showcase schedules and indie solo concerts from labels such as **Mound Media** and **Your Summer**.
 
-Even more significantly, industry forums held in early November focused directly on **expanding independent music rights overseas**—addressing the exact infrastructure gap that historically kept Korean indie acts from monetizing international streaming booms.
+Even more significantly, industry forums held in early November focused directly on **expanding independent music rights overseas**, addressing the exact infrastructure gap that historically kept Korean indie acts from monetizing international streaming booms.
 
 ## Why K-Indie Matters for K-Pop's Future
 
-Every healthy global music market needs a deep underground. Many of today's most celebrated K-Pop songwriters, session musicians, and producers cut their teeth in Seoul's indie circuit. By securing global copyright networks and international touring pathways for indie labels, South Korea isn't just exporting idols—it is exporting an entire **multi-genre K-Music culture**.
+Every healthy global music market needs a deep underground. Many of today's most celebrated K-Pop songwriters, session musicians, and producers cut their teeth in Seoul's indie circuit. By securing global copyright networks and international touring pathways for indie labels, South Korea isn't just exporting idols, it is exporting an entire **multi-genre K-Music culture**.
 
 <!-- ko -->
 

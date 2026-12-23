@@ -66,7 +66,7 @@ sources:
   - label: "Star News Korea — AAA 2026 Kaohsiung Disney+ broadcast & lineup"
     url: "https://www.starnewskorea.com/"
   - label: "Chosun Ilbo — 2026 Asia Artist Awards schedule and hosts"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 The **2026 Asia Artist Awards (AAA)** arrives at the **Kaohsiung National Stadium** in Taiwan for a two-day celebration on **December 5 and December 6, 2026**, uniting top K-Pop groups, Asian pop acts, and A-list Korean drama and film stars.
@@ -107,22 +107,29 @@ The **2026 Asia Artist Awards (AAA)** arrives at the **Kaohsiung National Stadiu
 
 <!-- jp -->
 
-**『AAA 2026（Asia Artist Awards）』**が**2026年12月5日（土）・6日（日）**、台湾の**高雄国家体育場**で2日間にわたり開催されます。
+**『AAA 2026（Asia Artist Awards）』**が**2026年12月5日（土）・6日（日）**の2日間にわたり、台湾の**高雄国家体育場**で開催されます。トップK-POPグループからアジアのポップスター、韓国ドラマ・映画界を代表する俳優陣までが一堂に会する年末の祭典について、タイムテーブル・MC・出演者・視聴方法を整理しました。
 
-## タイムテーブル＆Disney+視聴方法
+## タイムテーブル＆Disney+独占生配信の視聴方法
 
-| パート | 現地時間 (GMT+8) | 日本時間 (JST) | 配信・放送 |
+| パート | 現地時間（GMT+8） | 日本時間（JST/KST） | 配信・放送プラットフォーム |
 | :--- | :--- | :--- | :--- |
 | **レッドカーペット** | 15:00 | 16:00 | **Disney+**（全世界独占生配信） |
 | **授賞式本編** | 17:00 | 18:00 | **Disney+**（台湾はSETTVで1時間遅れ放送） |
 
-- **1日目MC（12/5）：** ソン・ハンビン（ZEROBASEONE）＆ ツウィ（TWICE）
-- **2日目MC（12/6）：** チャン・ウォニョン（IVE・6年連続）＆ チ・チャンウク
+レッドカーペットおよび授賞式本編は、日本を含む全世界に向けて**Disney+（ディズニープラス）**で独占ライブ配信されます。台湾ローカルのみ、SETTVにて1時間遅れのテレビ放送が予定されています。両日ともに日本時間16:00からレッドカーペット、18:00から本編がスタートするため、リアルタイムで楽しみたい方は事前の視聴準備をおすすめします。
+
+## 2日間のMC陣
+
+- **1日目MC（12月5日）：** ソン・ハンビン（ZEROBASEONE）＆ ツウィ（TWICE）
+- **2日目MC（12月6日）：** チャン・ウォニョン（IVE・6年連続のMC抜擢）＆ 俳優 チ・チャンウク
 
 ## 出演アーティスト・俳優ラインナップ
 
-- **アーティスト：** ATEEZ、TXT、ZEROBASEONE、RIIZE、ITZY、NMIXX、TWS、&TEAM、MONSTA X（キヒョン×DAY6ウォンピルのデュエットステージ含む）、なにわ男子、NEXZ、tripleS、MEOVV、RESCENE、WOODZ、YENA ほか
-- **俳優：** ビョン・ウソク、キム・スヒョン、コ・ユンジョン、キム・ソンホ、キム・ユジョン、キム・ヘユン、アン・ヒョソプ、チュ・ヨンウ、パク・ジフン、道枝駿佑 ほか
+### 音楽ラインナップ
+**ATEEZ**、**TOMORROW X TOGETHER（TXT）**、**ZEROBASEONE**、**RIIZE**、**ITZY**、**NMIXX**、**TWS**、**&TEAM**、**MONSTA X**、**なにわ男子**、**NEXZ**、**tripleS**、**MEOVV**、**RESCENE**、**LNGSHOT**、**WOODZ**、**YENA**らが出演します。さらに**MONSTA Xのキヒョン × DAY6のウォンピル**によるスペシャルデュエットステージも予定されています。
+
+### 俳優ラインナップ
+**ビョン・ウソク**、**キム・スヒョン**、**コ・ユンジョン**、**キム・ソンホ**、**キム・ユジョン**、**キム・ヘユン**、**アン・ヒョソプ**、**チュ・ヨンウ**、**パク・ジフン**、**イ・ダヒ**、**ヘリ**、**ムン・サンミン**、**道枝駿佑**をはじめ、豪華な顔ぶれが高雄の夜を華やかに彩ります。
 
 <!-- es -->
 

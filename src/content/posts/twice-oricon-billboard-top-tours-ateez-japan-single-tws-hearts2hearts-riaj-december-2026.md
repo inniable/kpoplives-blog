@@ -68,11 +68,11 @@ faqsEs:
     a: "Su 6.º single japonés, 'AIM FOR MORE', saldrá el 10 de febrero de 2027 junto con conciertos en Tokio y Kobe."
 sources:
   - label: "The Korea Times — TWICE Billboard 2026 Top Tours & Oricon DVD/BD No. 1"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "StarNews Korea — ATEEZ 6th Japanese Single 'AIM FOR MORE' & 2027 Tour"
     url: "https://www.starnewskorea.com/"
   - label: "Chosun Ilbo / News1 — TWS RIAJ Double Platinum & Hearts2Hearts RIAJ Gold"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 Just ahead of Tokyo's massive year-end stadium weekend, **December 11, 2026** brought a burst of major Japanese chart milestones and 2027 announcements across four generations of K-Pop: **TWICE, ATEEZ, TWS, and Hearts2Hearts**.

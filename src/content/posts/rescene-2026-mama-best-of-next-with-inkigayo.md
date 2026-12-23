@@ -63,7 +63,7 @@ faqsEs:
     a: "'With', el sencillo principal de su cuarto miniálbum 'PULSE'."
 sources:
   - label: "Chosun Ilbo — RESCENE wins 'Best of Next' at 2026 MAMA and continues Inkigayo run"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "RESCENE Official YouTube Channel"
     url: "https://www.youtube.com/watch?v=9XttLI0oH0I"
 ---

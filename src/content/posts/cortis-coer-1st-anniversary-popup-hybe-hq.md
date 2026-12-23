@@ -63,7 +63,7 @@ faqsEs:
     a: "Artículos diseñados por los miembros y un personaje colaborativo especial por el primer aniversario de su fandom."
 sources:
   - label: "The Korea Times — BigHit Music's CORTIS to host 'COER 1st Anniversary POP-UP' at HYBE HQ"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "CORTIS Official YouTube Channel"
     url: "https://www.youtube.com/watch?v=vSdeG-eVg1E"
 ---

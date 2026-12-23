@@ -101,7 +101,7 @@ sources:
 
 When the lights dimmed at **Kyocera Dome Osaka** on **November 20 and 21, 2026**, the **2026 MAMA Awards**—staged under the theme *"A Music Interstellar"*—delivered one of the most revealing snapshots of the K-Pop industry in a decade. Across two packed chapters, Asia's premier music ceremony bridged four distinct eras at once: **BIGBANG** celebrated their 20th anniversary as Music Visionaries, **BTS** pushed their all-time Daesang count past 80 with their full-group comeback album *ARIRANG*, **ENHYPEN** locked in back-to-back Fans' Choice Grand Prizes, and rookie boy group **CORTIS** stunned the dome by claiming **Song of the Year**.
 
-While breaking news coverage focused on individual milestones—such as [BTS's historic 80-Daesang tally and CORTIS's breakout](/posts/2026-mama-awards-bts-80-daesangs-cortis-bigbang/) or [TXT Yeonjun and (G)I-DLE Soyeon's Best Solo Artist sweeps](/posts/2026-mama-best-solo-yeonjun-txt-soyeon-gidle/)—fans, researchers, and global readers have been asking for one clean, complete reference archive. Below is the **full 2026 MAMA Awards winners list** across Day 1, Day 2, Fans' Choice Top 10, and Best Song Top 10, followed by our editorial breakdown of what the trophy distribution signals for K-Pop in 2027.
+While breaking news coverage focused on individual milestones, such as [BTS's historic 80-Daesang tally and CORTIS's breakout](/posts/2026-mama-awards-bts-80-daesangs-cortis-bigbang/) or [TXT Yeonjun and (G)I-DLE Soyeon's Best Solo Artist sweeps](/posts/2026-mama-best-solo-yeonjun-txt-soyeon-gidle/), fans, researchers, and global readers have been asking for one clean, complete reference archive. Below is the **full 2026 MAMA Awards winners list** across Day 1, Day 2, Fans' Choice Top 10, and Best Song Top 10, followed by our editorial breakdown of what the trophy distribution signals for K-Pop in 2027.
 
 ---
 
@@ -173,7 +173,7 @@ Chapter 1 opened Kyocera Dome with the **Fans' Choice of the Year** Daesang, maj
 
 ## 4. Day 2 (Chapter 2 — Nov. 21, 2026) Complete Winners
 
-Chapter 2 delivered the remaining three Daesangs alongside genre, vocal, dance, choreography, band, hip-hop, OST, and music video awards—plus **BIGBANG's** show-stopping 20th-anniversary medley.
+Chapter 2 delivered the remaining three Daesangs alongside genre, vocal, dance, choreography, band, hip-hop, OST, and music video awards, plus **BIGBANG's** show-stopping 20th-anniversary medley.
 
 | Category | Winner | Winning Song / Work |
 | :--- | :--- | :--- |
@@ -220,13 +220,13 @@ Beyond the scoreboard, the 2026 MAMA Awards winners list maps a structural shift
 Rarely does a single awards broadcast feature **BIGBANG** (debuted 2006) winning Music Visionary of the Year and Best Music Video alongside **CORTIS** capturing Song of the Year and **ALPHA DRIVE ONE / TUIDE / Hearts2Hearts** claiming rookie and Top 10 honors. Rather than one generation erasing the previous one, K-Pop's global audience now behaves like classic rock and hip-hop: multi-generational catalogs thrive simultaneously.
 
 ### 2) Mid-Size and Indie Korean Labels Are Winning on Craft
-One of the most encouraging signals for international fans looking beyond the "Big 4" agencies was the strength of mid-size and independent Korean artistry on the Osaka stage. **RESCENE** (The Muze Entertainment) validated their organic global word-of-mouth with **Best of Next**—a trajectory we traced in our [RESCENE complete narrative column](/posts/rescene-scent-to-stardom-complete-narrative-column/). Meanwhile, **ATEEZ** (KQ Entertainment) took home **Best Choreography** for *"BAD"* (read our [ATEEZ eight-year voyage profile](/posts/ateez-eight-year-voyage-members-narrative-column/)), and retro-indie band **JANNABI** (Peponi Music) secured **Best Band Performance**, proving that authentic Korean band and performance craftsmanship still commands Asia's biggest arena.
+One of the most encouraging signals for international fans looking beyond the "Big 4" agencies was the strength of mid-size and independent Korean artistry on the Osaka stage. **RESCENE** (The Muze Entertainment) validated their organic global word-of-mouth with **Best of Next**, a trajectory we traced in our [RESCENE complete narrative column](/posts/rescene-scent-to-stardom-complete-narrative-column/). Meanwhile, **ATEEZ** (KQ Entertainment) took home **Best Choreography** for *"BAD"* (read our [ATEEZ eight-year voyage profile](/posts/ateez-eight-year-voyage-members-narrative-column/)), and retro-indie band **JANNABI** (Peponi Music) secured **Best Band Performance**, proving that authentic Korean band and performance craftsmanship still commands Asia's biggest arena.
 
 ### 3) Performance Virality Is Driving Streaming Longevity
 Look closely at the **Best Song Top 10** and dance performance winners: **ILLIT's** *"It's Me"* (see our coverage of [ILLIT and BABYMONSTER's viral MAMA momentum](/posts/illit-moka-return-babymonster-mama-7m-views/)), **CORTIS's** *"REDRED"*, **LE SSERAFIM & j-hope's** *"SPAGHETTI"*, and **IVE's** *"BANG BANG"* all dominated short-form choreography clips before converting casual viewers into long-tail streaming listeners.
 
 ### 4) Cross-Border Collaborations Have Matured Beyond Gimmicks
-**ZICO & Lilas** winning **Best Rap & Hip Hop Performance** for *"DUET"* and **INI** taking **Favorite Asian Group** underscore how Korea–Japan creative collaborations have moved past promotional novelty into genuine musical synergy—fittingly celebrated in front of a sold-out Osaka crowd.
+**ZICO & Lilas** winning **Best Rap & Hip Hop Performance** for *"DUET"* and **INI** taking **Favorite Asian Group** underscore how Korea–Japan creative collaborations have moved past promotional novelty into genuine musical synergy, fittingly celebrated in front of a sold-out Osaka crowd.
 
 <!-- ko -->
 

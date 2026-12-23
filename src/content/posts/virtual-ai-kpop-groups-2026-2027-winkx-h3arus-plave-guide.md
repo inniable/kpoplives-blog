@@ -64,7 +64,7 @@ sources:
   - label: "Korea JoongAng Daily — WINKX 'Halo' Seoul showcase"
     url: "https://www.koreajoongangdaily.joins.com/"
   - label: "Chosun Ilbo — KAIVERSE debuts H3ARUS 'CRUSH'"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 Virtual and AI-powered acts are no longer a side curiosity in K-Pop—heading into 2027, they represent one of the industry's fastest-evolving battlegrounds.

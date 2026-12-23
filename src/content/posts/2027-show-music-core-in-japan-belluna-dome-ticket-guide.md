@@ -115,7 +115,7 @@ Unlike first-come, first-served Western stadium drops, `Show! Music Core in Japa
 
 ## INNIS's Take: The ¥78,000 Upgrade Ladder and What to Watch Next
 
-Bringing *Show! Music Core in Japan* back to Belluna Dome in mid-March—just weeks before BTS's April Tokyo Dome kickoff and a packed spring Japan concert calendar—signals how aggressively Korean broadcasters are competing for Japanese dome dates in 2027. The eyebrow-raiser in today's announcement isn't the ¥22,000 base price (now standard for Japan K-Pop festivals), but the **two-step upgrade stack** pushing a single Premium seat to **¥78,000 (~$500+ USD)**. Until the DAY 1 and DAY 2 lineups drop, smart fans should lock in a **General 1DAY or 2DAYS entry** during the Dec 26 lottery and wait to see the exact roster and Premium perks before deciding whether the upgrade ladder is worth the leap.
+Bringing *Show! Music Core in Japan* back to Belluna Dome in mid-March—just weeks before BTS's April Tokyo Dome kickoff and a packed spring Japan concert calendar, signals how aggressively Korean broadcasters are competing for Japanese dome dates in 2027. The eyebrow-raiser in today's announcement isn't the ¥22,000 base price (now standard for Japan K-Pop festivals), but the **two-step upgrade stack** pushing a single Premium seat to **¥78,000 (~$500+ USD)**. Until the DAY 1 and DAY 2 lineups drop, smart fans should lock in a **General 1DAY or 2DAYS entry** during the Dec 26 lottery and wait to see the exact roster and Premium perks before deciding whether the upgrade ladder is worth the leap.
 
 <!-- ko -->
 

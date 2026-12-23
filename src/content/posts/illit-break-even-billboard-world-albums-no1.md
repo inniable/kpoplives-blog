@@ -75,11 +75,11 @@ Breaking out with a viral debut hit is thrilling; turning that early spark into 
 Early fifth-generation girl groups were often pigeonholed as purely breezy, algorithm-friendly playlist acts. With *"You're Under Arrest"* and the broader palette of *BREAK EVEN*, ILLIT demonstrates how to **evolve without losing signature sparkle**.
 
 - **Playful Yet Assertive:** The title track leans into a sharper, cheekier attitude while keeping the buoyant rhythmic bounce that made global listeners fall for the group in the first place.
-- **Album-Level Cohesion:** Topping Billboard World Albums requires more than a single 15-second clip—it demands listeners willing to invest in the complete mini-album experience.
+- **Album-Level Cohesion:** Topping Billboard World Albums requires more than a single 15-second clip, it demands listeners willing to invest in the complete mini-album experience.
 
 ## Leading the 5th-Gen Global Standard
 
-As fifth-generation K-Pop matures into its prime, *BREAK EVEN* proves that ILLIT is no longer just a promising rookie story. They have built a repeatable, borderless pop identity—and global charts are rewarding every step of that evolution.
+As fifth-generation K-Pop matures into its prime, *BREAK EVEN* proves that ILLIT is no longer just a promising rookie story. They have built a repeatable, borderless pop identity, and global charts are rewarding every step of that evolution.
 
 <!-- ko -->
 
@@ -98,16 +98,27 @@ As fifth-generation K-Pop matures into its prime, *BREAK EVEN* proves that ILLIT
 
 <!-- jp -->
 
-バイラルヒットで鮮烈なデビューを飾ることも容易ではありませんが、その勢いを**5枚目のミニアルバムまで揺るぎないチャート支配力**へと繋げるのは別次元の難しさです。**ILLIT**はキレのあるタイトル曲「You're Under Arrest」を掲げた5thミニアルバム***『BREAK EVEN』***で**ビルボード・ワールドアルバムチャート1位**を獲得し、第5世代ガールズグループの長期ヒットの法則を示しました。
+バイラルヒットで鮮烈なデビューを飾ること自体も簡単ではありませんが、その初期の勢いを**5枚目のミニアルバムまで揺るぎないチャート支配力**へと繋げていくのは、さらに難度の高い挑戦です。**ILLIT**は痛快なタイトル曲「You're Under Arrest」を前面に掲げた5thミニアルバム***『BREAK EVEN』***で、**ビルボード・ワールドアルバム（Billboard World Albums）チャート1位**を獲得し、第5世代ガールズグループが長く愛されるための確かな方程式を示しました。
 
-## バイラルの魅力を超えたコンセプトの自信
+## 『BREAK EVEN』主要データ
 
-第5世代ガールズグループは軽快なプレイリスト向けサウンドとして語られがちでしたが、ILLITは「You're Under Arrest」と『BREAK EVEN』を通じて、**グループ本来の弾ける輝きを保ちながら表現の幅を広げる進化**を体現しています。
+| 項目 | 詳細 |
+| :--- | :--- |
+| **アーティスト** | ILLIT（第5世代ガールズグループ） |
+| **作品名** | 5thミニアルバム『BREAK EVEN』 |
+| **タイトル曲** | 「You're Under Arrest」 |
+| **チャート記録** | Billboard World Albums チャート 1位 |
 
-- **キュートさと強気のバランス：** 世界中のリスナーを虜にした軽やかなリズム感に、よりシャープで堂々としたアティチュードを重ねています。
-- **アルバム単位の支持：** ビルボード・ワールドアルバム首位は15秒の切り抜きだけでは届かない領域であり、ミニアルバム全体を愛する強固なファン基盤の証です。
+## バイラルの魅力を超えたコンセプトへの確信
 
-第5世代K-POPが成熟期へと向かう中、『BREAK EVEN』はILLITが国境を越える確かなポップ・アイデンティティを確立したことを鮮やかに証明しています。
+第5世代のガールズグループは登場当初、軽やかでアルゴリズムやプレイリストと相性の良いサウンドとして括られがちでした。しかしILLITは、「You're Under Arrest」と『BREAK EVEN』を通じて、**グループ本来の弾ける輝きを手放さないまま表現を深化させる道**を切り拓いています。
+
+- **キュートさと強気の絶妙なバランス：** 世界中のリスナーを惹きつけた軽快で弾むリズム感はそのままに、タイトル曲ではこれまで以上にシャープで堂々としたアティチュードを前面に打ち出しました。
+- **アルバム単位で聴かれる作品力：** ビルボード・ワールドアルバム首位は、15秒のショート動画による一過性の流行だけでは届かない場所です。1曲のバズにとどまらず、ミニアルバム全体を手に取り、通して聴き込むグローバルファン層の厚みがこの結果を生み出しました。
+
+## 第5世代のグローバル基準を更新する歩み
+
+第5世代K-POPがデビュー期を経て成熟期へと向かう中、『BREAK EVEN』が証明したのは、ILLITがすでに「勢いのある期待の新人」という段階を抜け出したという事実です。国境を越えて通用するポップ・アイデンティティを確立し、アルバムを重ねるごとに着実に世界のチャートで結果を出し続けています。
 
 <!-- es -->
 

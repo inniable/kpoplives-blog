@@ -76,7 +76,7 @@ sources:
   - label: "Billboard & Billboard Japan — 2026 Year-End Charts"
     url: "https://www.billboard-japan.com/"
   - label: "Soompi — 2026 Year-End Charts & December 9 Japan RIAJ Certifications"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "USEN — USEN MUSIC AWARD 2026 Official Results (Dec 9, 2026)"
     url: "https://usen.com/"
 ---
@@ -106,7 +106,7 @@ Beyond the veteran titans, December 9's Japan-specific data highlighted how broa
 
 - **TXT (TOMORROW X TOGETHER)** demonstrated unmatched physical consistency in Japan by landing **four separate releases** on Billboard Japan's Year-End *Top Album Sales* chart.
 - **ILLIT** proved genuine streaming longevity, entering **five US Billboard Year-End charts** (including No. 82 on *Global 200 Artists*, highest among K-Pop girl groups) while *"I'll Arrest You"* from *BREAK EVEN* remained entrenched on Oricon and Billboard Japan streaming tiers.
-- **RIAJ Gold Certifications (Dec 9):** **BABYMONSTER**, SEVENTEEN's **JxJ**, and virtual boy group **PLAVE** officially achieved Gold status in Japan—marking another mainstream breakthrough for virtual K-Pop acts (read our [2026–2027 Virtual K-Pop Guide](/posts/virtual-ai-kpop-groups-2026-2027-winkx-h3arus-plave-guide/)).
+- **RIAJ Gold Certifications (Dec 9):** **BABYMONSTER**, SEVENTEEN's **JxJ**, and virtual boy group **PLAVE** officially achieved Gold status in Japan, marking another mainstream breakthrough for virtual K-Pop acts (read our [2026–2027 Virtual K-Pop Guide](/posts/virtual-ai-kpop-groups-2026-2027-winkx-h3arus-plave-guide/)).
 - **USEN Music Award 2026 (Dec 9):** Rookie phenomenon **CORTIS** topped Japan's USEN K-Pop annual ranking with *"REDRED,"* reflecting real-world radio, café, and retail airplay across Japan.
 
 <!-- ko -->

@@ -74,7 +74,7 @@ sources:
   - label: "ABEMA Official Program Page — 2026 LE SSERAFIM TOUR 'PUREFLOW' IN KYOCERA DOME OSAKA"
     url: "https://abema.tv/"
   - label: "PR TIMES — LE SSERAFIM Kyocera Dome Osaka Exclusive Free Live Broadcast Announcement"
-    url: "https://prtimes.jp/"
+    url: "https://prtimes.jp/main/html/searchbiscate/busi_cate_id/027/lv2/55/"
   - label: "LE SSERAFIM Japan Official Site & Weverse Tour Notices"
     url: "https://www.lesserafim.jp/"
   - label: "Source Music / HYBE LABELS — 'PUREFLOW Pt. 1' & Billboard/Oricon Chart Records"
@@ -111,7 +111,7 @@ VIP upgrades were allocated exclusively through **FEARNOT Membership (JP)** lott
 
 ## 3. 'PUREFLOW' Album Context & Expected Setlist
 
-The tour supports LE SSERAFIM's second studio album, ***PUREFLOW Pt. 1*** (released May 22, 2026 via Source Music), which debuted at **No. 10 on the U.S. Billboard 200**—making LE SSERAFIM the only fourth-generation K-Pop girl group to send **five consecutive albums into the Billboard 200 Top 10**. In Japan, the release topped both the **Oricon Daily Album Ranking** (June 1 chart) and **Billboard Japan Download Albums**, while lead track **"BOOMPALA"** reached No. 10 on Billboard's Bubbling Under Hot 100.
+The tour supports LE SSERAFIM's second studio album, ***PUREFLOW Pt. 1*** (released May 22, 2026 via Source Music), which debuted at **No. 10 on the U.S. Billboard 200**, making LE SSERAFIM the only fourth-generation K-Pop girl group to send **five consecutive albums into the Billboard 200 Top 10**. In Japan, the release topped both the **Oricon Daily Album Ranking** (June 1 chart) and **Billboard Japan Download Albums**, while lead track **"BOOMPALA"** reached No. 10 on Billboard's Bubbling Under Hot 100.
 
 Based on the established **`PUREFLOW`** world tour structure, the Kyocera Dome setlist weaves new studio album cuts into rock-driven and dance-break rearrangements of their catalog:
 
@@ -124,7 +124,7 @@ Based on the established **`PUREFLOW`** world tour structure, the Kyocera Dome s
 
 ## INNIS's Take: Why Giving Away a Dome Finale for Free Is a Smart Play
 
-Most K-Pop dome broadcasts sit behind ¥4,500–¥6,000 pay-per-view paywalls on Weverse or Beyond LIVE, which monetizes existing super-fans well—but rarely brings a single undecided listener through the door. By putting **Kyocera Dome Day 2 on ABEMA for ¥0 with zero replay**, HYBE and Source Music are trading short-term streaming revenue for **live event scarcity**: casual Japanese pop listeners who remember LE SSERAFIM from year-end TV appearances or *"BOOMPALA"* radio play can tune in on Sunday afternoon with zero friction, while the "no archive" rule forces real-time appointment viewing and social buzz. For a group entering 2027 with arena-to-dome economics on the line, converting one curious Sunday viewer into a future ticket buyer is worth far more than a one-night PPV fee.
+Most K-Pop dome broadcasts sit behind ¥4,500–¥6,000 pay-per-view paywalls on Weverse or Beyond LIVE, which monetizes existing super-fans well, but rarely brings a single undecided listener through the door. By putting **Kyocera Dome Day 2 on ABEMA for ¥0 with zero replay**, HYBE and Source Music are trading short-term streaming revenue for **live event scarcity**: casual Japanese pop listeners who remember LE SSERAFIM from year-end TV appearances or *"BOOMPALA"* radio play can tune in on Sunday afternoon with zero friction, while the "no archive" rule forces real-time appointment viewing and social buzz. For a group entering 2027 with arena-to-dome economics on the line, converting one curious Sunday viewer into a future ticket buyer is worth far more than a one-night PPV fee.
 
 <!-- ko -->
 

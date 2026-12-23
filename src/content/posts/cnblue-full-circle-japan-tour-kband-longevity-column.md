@@ -63,7 +63,7 @@ faqsEs:
     a: "Que la autenticidad instrumental y un repertorio propio permiten construir carreras internacionales de varias décadas."
 sources:
   - label: "Chosun Ilbo — CNBLUE completes Japan Autumn Tour 2026 'FULL CIRCLE'"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "CNBLUE Official YouTube — 'A Sleepless Night' MV"
     url: "https://www.youtube.com/watch?v=ai2Afs604_w"
 ---
@@ -75,7 +75,7 @@ In 2026, South Korea's music press can't stop talking about the "K-Band Renaissa
 Debuting more than a decade and a half ago under **FNC Entertainment**, CNBLUE cut their teeth busking on the streets and live houses of Japan before ever becoming arena headliners. That grassroots apprenticeship left a permanent imprint on their touring DNA:
 
 - **Catalog depth over viral spikes:** Sixteen years of self-written pop-rock anthems mean fans show up for a complete emotional arc, not just one trending chorus.
-- **Unfiltered live chemistry:** In Japan's concert culture—where live musicianship and fluent local banter earn lifelong loyalty—CNBLUE's unscripted encore jams feel impossible to replicate with backing tracks.
+- **Unfiltered live chemistry:** In Japan's concert culture—where live musicianship and fluent local banter earn lifelong loyalty, CNBLUE's unscripted encore jams feel impossible to replicate with backing tracks.
 - **A roadmap for the 2026 rookies:** For younger Korean bands eyeing international growth, CNBLUE's *FULL CIRCLE* run proves that the shortest path to a 20-year career is still the hardest one: plug in, tour relentlessly, and earn the room night after night.
 
 <!-- ko -->

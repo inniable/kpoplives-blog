@@ -67,7 +67,7 @@ sources:
   - label: "Leader Woni YouTube Channel — 안원잘부 (@helloiamwoninicetomeetyou)"
     url: "https://www.youtube.com/@helloiamwoninicetomeetyou"
   - label: "Chosun Ilbo — RESCENE wins 'Best of Next' at 2026 MAMA and continues Inkigayo multi-win streak"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "SBS Entertainment News — Melon Global-K Chart highlights RESCENE's domestic surge in South Korea"
     url: "https://ent.sbs.co.kr/"
   - label: "THE K-POP Official YouTube — RESCENE 'UhUh' Live Debut Era Stage"
@@ -80,7 +80,7 @@ In early 2024, launching a five-member girl group from a brand-new, small agency
 
 Yet **THE MUZE Entertainment** placed a quietly radical counter-bet. Rather than shouting louder than the industry giants, they built **RESCENE**—leader **Woni**, vocalists **Liv** and **May**, Japanese all-rounder **Minami**, and rapper, main dancer, and sub-vocalist **Zena**—around a literary, sensory idea: the **Proust effect**. Just as a single whiff of perfume can transport a person back to a forgotten afternoon, RESCENE set out to make music that lingers in memory long after the scroll moves on.
 
-Nearly three years later, standing at the close of **2026**, that patient bet has blossomed into one of modern K-Pop's most extraordinary underdog narratives—culminating in **"Best of Next"** at the **2026 MAMA Awards**, multiple SBS ***Inkigayo*** trophies for **"With,"** and domestic leadership on **Melon's Global-K Chart**.
+Nearly three years later, standing at the close of **2026**, that patient bet has blossomed into one of modern K-Pop's most extraordinary underdog narratives, culminating in **"Best of Next"** at the **2026 MAMA Awards**, multiple SBS ***Inkigayo*** trophies for **"With,"** and domestic leadership on **Melon's Global-K Chart**.
 
 ---
 
@@ -88,7 +88,7 @@ Nearly three years later, standing at the close of **2026**, that patient bet ha
 
 RESCENE's story began not with fireworks, but with shimmer. On **February 29, 2024**, the quintet introduced themselves with pre-release single **"YoYo,"** a luminous, synth-washed pop track that immediately signaled their priorities: crystalline vocal blend, melodic elegance, and zero reliance on jarring noise-music tropes.
 
-When they officially debuted on **March 26, 2024**, with the single album ***Re:Scene*** and title track **"UhUh,"** they unveiled their first signature fragrance: **Floral**. Visually poised and musically restrained, *"UhUh"* earned instant admiration from K-Pop critics and indie-minded pop fans who noticed something rare—a rookie group from a tiny company whose A&R sounded as curated as a boutique Parisian perfumery. Commercial fireworks didn't arrive overnight, but the foundation of trust was poured.
+When they officially debuted on **March 26, 2024**, with the single album ***Re:Scene*** and title track **"UhUh,"** they unveiled their first signature fragrance: **Floral**. Visually poised and musically restrained, *"UhUh"* earned instant admiration from K-Pop critics and indie-minded pop fans who noticed something rare, a rookie group from a tiny company whose A&R sounded as curated as a boutique Parisian perfumery. Commercial fireworks didn't arrive overnight, but the foundation of trust was poured.
 
 ---
 
@@ -96,9 +96,9 @@ When they officially debuted on **March 26, 2024**, with the single album ***Re:
 
 If a novelist had scripted RESCENE's second chapter, they could not have chosen a more poetic metaphor than the scent assigned to their first mini-album, ***SCENEDROME*** (**August 27, 2024**): **Ambergris (용연향)**.
 
-In perfumery, ambergris is a rare oceanic treasure that begins unassuming—only revealing its luminous, unforgettable warmth after drifting across the sea and maturing over time. That is *precisely* what happened to *SCENEDROME*'s standout track, **"LOVE ATTACK."**
+In perfumery, ambergris is a rare oceanic treasure that begins unassuming, only revealing its luminous, unforgettable warmth after drifting across the sea and maturing over time. That is *precisely* what happened to *SCENEDROME*'s standout track, **"LOVE ATTACK."**
 
-Upon release, *"LOVE ATTACK"*—alongside *"Lucky You"*—drew rapturous praise from music communities for its soaring, euphoric chorus and bittersweet late-summer rush. It did not immediately smash day-one streaming records. Instead, like ambergris floating on the tide, it quietly lived inside thousands of playlists, waiting for its moment to wash ashore.
+Upon release, *"LOVE ATTACK"*, alongside *"Lucky You"*, drew rapturous praise from music communities for its soaring, euphoric chorus and bittersweet late-summer rush. It did not immediately smash day-one streaming records. Instead, like ambergris floating on the tide, it quietly lived inside thousands of playlists, waiting for its moment to wash ashore.
 
 ---
 
@@ -108,9 +108,9 @@ Many small-label groups panic when their first year doesn't deliver instant char
 
 Across three meticulously crafted chapters, they expanded their olfactory universe without ever betraying their sonic soul:
 
-1. ***Glow Up* (February 5, 2025 — Soap Scent):** Fronted by *"Glow Up"* and *"CRASH,"* the group embraced a clean, airy, everyday intimacy—proving that warmth and crisp melody could feel fresh without gimmicks.
-2. ***Dearest* (July 2, 2025 — Rain-Soaked Grass Scent):** With *"Deja Vu"* and *"Mood,"* RESCENE leaned into atmospheric summer nostalgia, deepening the emotional resonance of Woni, Liv, Minami, May, and Zena's harmonies.
-3. ***lip bomb* (November 25, 2025 — Berry Scent):** Closing out 2025 with *"Heart Drop"* and *"Bloom,"* the quintet added sparkling, playful pop color while sharpening their live-stage poise.
+1. ***Glow Up* (February 5, 2025, Soap Scent):** Fronted by *"Glow Up"* and *"CRASH,"* the group embraced a clean, airy, everyday intimacy, proving that warmth and crisp melody could feel fresh without gimmicks.
+2. ***Dearest* (July 2, 2025, Rain-Soaked Grass Scent):** With *"Deja Vu"* and *"Mood,"* RESCENE leaned into atmospheric summer nostalgia, deepening the emotional resonance of Woni, Liv, Minami, May, and Zena's harmonies.
+3. ***lip bomb* (November 25, 2025, Berry Scent):** Closing out 2025 with *"Heart Drop"* and *"Bloom,"* the quintet added sparkling, playful pop color while sharpening their live-stage poise.
 
 By the end of 2025, RESCENE possessed something money cannot buy overnight: a **flawless discography**. Anyone who clicked on one song discovered five more worth saving.
 
@@ -120,7 +120,7 @@ By the end of 2025, RESCENE possessed something money cannot buy overnight: a **
 
 Every sleeper-hit narrative has a tipping point, and RESCENE's arrived in **2026**.
 
-Early in the year, the **Incense**-scented ***Runaway*** and Japanese catalog releases widened their international reach and revealed a cooler, more cinematic maturity. Then came **July 2026**—the summer the tide finally broke.
+Early in the year, the **Incense**-scented ***Runaway*** and Japanese catalog releases widened their international reach and revealed a cooler, more cinematic maturity. Then came **July 2026**, the summer the tide finally broke.
 
 Driven by organic YouTube discovery, fan edits, and word-of-mouth among casual Korean listeners hungry for pure pop euphoria, 2024's **"LOVE ATTACK"** surged back up domestic charts in a textbook reverse-charting miracle. Almost simultaneously, RESCENE dropped their **Grapefruit**-scented remake of KARA's beloved classic ***"Pretty Girl"*** (**July 8, 2026**), bridging 2nd-generation nostalgia with 5th-generation freshness and propelling the group to major music-show milestones.
 
@@ -130,13 +130,13 @@ The hidden gem was no longer hidden.
 
 ## Act V (Late 2026): *PULSE*, Musk, and the Crown
 
-In perfumery, **Musk** is the base note—the warm, skin-close fragrance that stays longest after every top note fades. Naming **Musk** as the scent of their fourth mini-album, ***PULSE***, in late 2026 felt like a quiet declaration: *RESCENE is here to stay.*
+In perfumery, **Musk** is the base note, the warm, skin-close fragrance that stays longest after every top note fades. Naming **Musk** as the scent of their fourth mini-album, ***PULSE***, in late 2026 felt like a quiet declaration: *RESCENE is here to stay.*
 
 Led by the deeply resonant title track **"With,"** *PULSE* turned their summer breakthrough into a full-scale mainstream coronation:
 
 - **Multiple SBS *Inkigayo* wins:** Competing head-to-head against late-2026 Big 4 blockbusters, *"With"* stacked consecutive broadcast trophies powered by genuine public digital strength.
 - **2026 MAMA Awards 'Best of Next':** Taking the stage at Osaka's Kyocera Dome, RESCENE accepted one of the industry's most coveted next-generation honors in front of 90,000 fans and global broadcasts.
-- **Melon Global-K Chart domestic leader:** When Melon released its 143-day Korea–China–Japan data report in late November 2026, RESCENE stood atop South Korea's regional trends—a jaw-dropping milestone for an independent-tier label.
+- **Melon Global-K Chart domestic leader:** When Melon released its 143-day Korea–China–Japan data report in late November 2026, RESCENE stood atop South Korea's regional trends, a jaw-dropping milestone for an independent-tier label.
 
 ---
 
@@ -144,7 +144,7 @@ Led by the deeply resonant title track **"With,"** *PULSE* turned their summer b
 
 RESCENE's 2024–2026 journey is more than a heartwarming underdog tale. It is a vital corrective for the entire K-Pop industry.
 
-From **Floral** to **Ambergris**, **Soap**, **Rain-Soaked Grass**, **Berry**, **Incense**, **Grapefruit**, and finally **Musk**, Woni, Liv, Minami, May, and Zena proved that listeners still crave **coherence, craft, and emotional memory**. You don't need a conglomerate's marketing war chest to leave a permanent mark on pop history—sometimes, all you need is a melody that refuses to fade, and a scent that brings everyone back to the scene.
+From **Floral** to **Ambergris**, **Soap**, **Rain-Soaked Grass**, **Berry**, **Incense**, **Grapefruit**, and finally **Musk**, Woni, Liv, Minami, May, and Zena proved that listeners still crave **coherence, craft, and emotional memory**. You don't need a conglomerate's marketing war chest to leave a permanent mark on pop history, sometimes, all you need is a melody that refuses to fade, and a scent that brings everyone back to the scene.
 
 All of these stories and behind-the-scenes moments can be explored on [RESCENE's Official YouTube Channel](https://www.youtube.com/@RESCENE_official) and leader Woni's YouTube channel [안원잘부 (Hello, I Am Woni, Nice to Meet You)](https://www.youtube.com/@helloiamwoninicetomeetyou).
 

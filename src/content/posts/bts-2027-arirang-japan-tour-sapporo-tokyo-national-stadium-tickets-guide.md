@@ -70,9 +70,9 @@ sources:
   - label: "Weverse / BIGHIT MUSIC — BTS WORLD TOUR 'ARIRANG' IN JAPAN 2027 Additional Shows Notice"
     url: "https://weverse.io/"
   - label: "PR TIMES / BTS JAPAN OFFICIAL — 2027 Sapporo & Tokyo National Stadium Schedule & Ticket Prices"
-    url: "https://prtimes.jp/"
+    url: "https://prtimes.jp/main/html/searchbiscate/busi_cate_id/027/lv2/55/"
   - label: "Chosun Ilbo / Maeil Business Newspaper — BTS First Artist to Play 7 Nights at Japan National Stadium"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 Seven nights at Tokyo's National Stadium on a single tour—no artist in Japanese concert history, domestic or international, has ever pulled that off. Until now.
@@ -124,9 +124,9 @@ All tickets for the 2027 Japan extension are allocated by lottery in three prima
 
 ## 4. INNIS's Take: Historic Demand Meets the ¥65,000 Reality Check
 
-Booking **seven nights at Japan National Stadium**—a venue so tightly capped for noise and turf preservation that most acts struggle to secure two dates—is a genuine piece of live-music history. Combining Sapporo and Tokyo to move **660,000 additional stadium seats** proves BTS's Japanese live demand sits in a league of its own.
+Booking **seven nights at Japan National Stadium**, a venue so tightly capped for noise and turf preservation that most acts struggle to secure two dates, is a genuine piece of live-music history. Combining Sapporo and Tokyo to move **660,000 additional stadium seats** proves BTS's Japanese live demand sits in a league of its own.
 
-**At the same time, look closely at the price table:** as we examined in our [2026–2027 K-Pop Japan Dome & Stadium Ticket Price analysis](/posts/2026-2027-kpop-japan-dome-stadium-rush-ticket-prices-column/), a **¥65,000 VVIP tier** (roughly \$430 USD) and **¥25,000 standard S-seats**—paired with a **CD-purchase requirement for the very first lottery window**—mark a sharp new ceiling for K-Pop touring in Japan. The 7-night Tokyo run will almost certainly sell out anyway, but for everyday Japanese fans juggling multiple 2027 dome tours, **¥20,000–¥65,000 per night** is going to force harder choices than ever before. Are you aiming for VVIP soundcheck, or playing it smart with S/A seats?
+**At the same time, look closely at the price table:** as we examined in our [2026–2027 K-Pop Japan Dome & Stadium Ticket Price analysis](/posts/2026-2027-kpop-japan-dome-stadium-rush-ticket-prices-column/), a **¥65,000 VVIP tier** (roughly \$430 USD) and **¥25,000 standard S-seats**, paired with a **CD-purchase requirement for the very first lottery window**, mark a sharp new ceiling for K-Pop touring in Japan. The 7-night Tokyo run will almost certainly sell out anyway, but for everyday Japanese fans juggling multiple 2027 dome tours, **¥20,000–¥65,000 per night** is going to force harder choices than ever before. Are you aiming for VVIP soundcheck, or playing it smart with S/A seats?
 
 <!-- ko -->
 

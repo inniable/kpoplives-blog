@@ -72,7 +72,7 @@ Few fourth-generation K-Pop groups have experienced the whiplash of modern inter
 
 ### Reclaiming the Narrative
 
-In an industry where idols were historically trained to stay silent in the face of cyberbullying, LE SSERAFIM's willingness to speak plainly to a flagship Western music publication marks a meaningful cultural evolution. Rather than pretending online hostility doesn't exist—or letting comment sections dictate their next creative move—the members framed their recent evolution around internal artistic standards and honest connection with listeners.
+In an industry where idols were historically trained to stay silent in the face of cyberbullying, LE SSERAFIM's willingness to speak plainly to a flagship Western music publication marks a meaningful cultural evolution. Rather than pretending online hostility doesn't exist—or letting comment sections dictate their next creative move, the members framed their recent evolution around internal artistic standards and honest connection with listeners.
 
 ### Why Authenticity Travels Further Than Perfection
 

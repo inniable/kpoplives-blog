@@ -63,7 +63,7 @@ faqsEs:
     a: "Grupos como PLAVE tienen cantantes humanos reales detrás mediante captura de movimiento, mientras que los idols de IA generativa dependen principalmente de producción sintética."
 sources:
   - label: "Chosun Ilbo — AI entertainment startup KAIVERSE debuts 5-member AI boy group H3ARUS with 'CRUSH'"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "H3ARUS Official YouTube Channel — 'CRUSH' M/V Teaser"
     url: "https://www.youtube.com/watch?v=TGeJ_y9lRCw"
 ---
@@ -75,11 +75,11 @@ On November 23, 2026, South Korean entertainment-tech startup **KAIVERSE** offic
 To understand what H3ARUS—and fellow synthetic newcomers such as virtual girl group *Seoria*—are up against, it helps to separate two very different categories that casual observers often lump together:
 
 1. **Human-powered virtual idols (e.g., PLAVE):** Behind the 3D avatars are real human vocalists, songwriters, and performers wearing motion-capture suits. Fans fall in love with unscripted live-stream laughter, genuine vocal imperfections, and real artistic sweat.
-2. **Generative AI idols:** Built primarily through synthetic rendering and AI-assisted pipelines, these projects promise zero-scandal scalability, 24/7 multilingual output, and cinematic lore—but they remove the vulnerable human performer at the center of the parasocial bond.
+2. **Generative AI idols:** Built primarily through synthetic rendering and AI-assisted pipelines, these projects promise zero-scandal scalability, 24/7 multilingual output, and cinematic lore, but they remove the vulnerable human performer at the center of the parasocial bond.
 
 ### Why Perfection Isn't What K-Pop Fans Buy
 
-From a technical standpoint, H3ARUS's photorealistic visuals and polished spy-thriller styling demonstrate how rapidly Korean startups have closed the uncanny valley. Yet K-Pop's multi-billion-dollar fandom economy has never been powered by flawless faces alone. Fans buy albums, vote at 3 a.m., and fly across continents to cheer on **human growth**—the nervous rookie showcase, the cracked high note that turns into a triumphant encore, the unscripted tear at a first arena concert.
+From a technical standpoint, H3ARUS's photorealistic visuals and polished spy-thriller styling demonstrate how rapidly Korean startups have closed the uncanny valley. Yet K-Pop's multi-billion-dollar fandom economy has never been powered by flawless faces alone. Fans buy albums, vote at 3 a.m., and fly across continents to cheer on **human growth**, the nervous rookie showcase, the cracked high note that turns into a triumphant encore, the unscripted tear at a first arena concert.
 
 For KAIVERSE and the next wave of AI entertainment labs, the real test won't be whether *"CRUSH"* racks up curious first-week clicks. It will be whether listeners come back six months later not as tech spectators, but as a genuine fandom.
 

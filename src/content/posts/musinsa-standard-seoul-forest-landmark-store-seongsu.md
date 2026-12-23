@@ -64,7 +64,7 @@ faqsEs:
     a: "Porque reúne en un mismo barrio caminable las tiendas insignia de K-Fashion, K-Beauty y pop-ups de K-Pop."
 sources:
   - label: "The Korea Herald — Musinsa opens largest private-label flagship at Seoul Forest / Seongsu"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "MUSINSA Official YouTube — Musinsa Megastore Seongsu Grand Open"
     url: "https://www.youtube.com/watch?v=nufBjP90iJk"
 ---

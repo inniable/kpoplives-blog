@@ -78,7 +78,7 @@ At the heart of **K-Style** and **K-Beauty's** sustained surge across North Amer
 - **Skin-first rituals:** Prioritizing barrier health, hydration, and tailored daily care over heavy masking makeup.
 - **K-Pop as a living lookbook:** Because K-Pop groups showcase five to thirteen distinct styling palettes inside a single comeback era, global fans naturally absorb the idea that beauty isn't one mold—it's harmony with your own features.
 
-That shift from "chasing a trend" to "refining your individuality" is why K-Beauty and K-Style have outlasted every short-lived viral fad—becoming an enduring global lifestyle philosophy for Gen-Z.
+That shift from "chasing a trend" to "refining your individuality" is why K-Beauty and K-Style have outlasted every short-lived viral fad, becoming an enduring global lifestyle philosophy for Gen-Z.
 
 <!-- ko -->
 

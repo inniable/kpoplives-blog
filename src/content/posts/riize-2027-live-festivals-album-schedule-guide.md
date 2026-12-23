@@ -73,7 +73,7 @@ sources:
   - label: "Tecate Pa'l Norte Official Lineup & Schedule"
     url: "https://www.tecatepalnorte.com/"
   - label: "The Korea Times — RIIZE Q1 2027 full-length album & Macy's Parade"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
 ---
 
 Fans searching for **RIIZE's 2027 live schedule**—especially across Japan, Latin America, and U.S. festival rumors—have a mix of confirmed milestones and unconfirmed speculation to sort through. Here is what is officially locked in as of December 2026.
@@ -87,7 +87,7 @@ Fans searching for **RIIZE's 2027 live schedule**—especially across Japan, Lat
 | **April 2027** | Coachella 2027 | Indio, California | **Not on lineup** |
 | **2027 TBA** | Japan Standalone Concert Tour | Japan | Not yet announced |
 
-Following their appearance as the sole K-Pop group at New York's Macy's Thanksgiving Day Parade, RIIZE's confirmed live highlight for early 2027 is headlining the K-Pop slot on Day 1 of **Tecate Pa'l Norte** in Mexico—see our [full Monterrey festival coverage](/posts/riize-mexico-tecate-pal-norte-2027-festival/) and [Q1 2027 album report](/posts/riize-macys-parade-q1-2027-album-zb1-emp/).
+Following their appearance as the sole K-Pop group at New York's Macy's Thanksgiving Day Parade, RIIZE's confirmed live highlight for early 2027 is headlining the K-Pop slot on Day 1 of **Tecate Pa'l Norte** in Mexico, see our [full Monterrey festival coverage](/posts/riize-mexico-tecate-pal-norte-2027-festival/) and [Q1 2027 album report](/posts/riize-macys-parade-q1-2027-album-zb1-emp/).
 
 ## Is RIIZE Performing at Coachella or Touring Japan in 2027?
 

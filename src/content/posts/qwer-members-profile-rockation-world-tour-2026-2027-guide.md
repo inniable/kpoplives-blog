@@ -90,7 +90,7 @@ sources:
   - label: "Ticketmaster Singapore — QWER 2027 Singapore Concert Schedule"
     url: "https://ticketmaster.sg/"
   - label: "Soompi — QWER Global Tour & Music Coverage"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "QWER Official YouTube — 'Dear (눈물참기)' Official MV"
     url: "https://www.youtube.com/watch?v=pifz9JH1Re8"
 ---
@@ -113,7 +113,7 @@ All four members of **QWER** (debuted **October 18, 2023**, with *Harmony from D
 | **Siyeon (시연)** | **R** | Lee Si-yeon (이시연) | May 16, 2000 | **Main Vocalist, Guitarist** | **Former member of Japanese idol group NMB48** (AKB48 family), bringing fluent Japanese and stadium-ready vocal power. |
 
 ### Agency & Origin: Tamago Production × 3Y Corporation
-QWER was launched through **Tamago Production**, the YouTube studio created by mega-creator **Kim Gye-ran (Kim Egg)**, and is co-produced and managed by South Korean digital entertainment company **3Y Corporation**. Instead of hiding trainees for years, they built their initial audience by documenting band recruitment and rehearsals transparently on YouTube—turning skeptical observers into loyal **Bawige**.
+QWER was launched through **Tamago Production**, the YouTube studio created by mega-creator **Kim Gye-ran (Kim Egg)**, and is co-produced and managed by South Korean digital entertainment company **3Y Corporation**. Instead of hiding trainees for years, they built their initial audience by documenting band recruitment and rehearsals transparently on YouTube, turning skeptical observers into loyal **Bawige**.
 
 ---
 
@@ -139,17 +139,17 @@ QWER's second international tour kicked off in Seoul in September 2026, swept th
 
 Global English searchers frequently look up QWER's U.S. stops (`qwer us tour`, `qwer tickets los angeles / nyc / sf`). During their **1st World Tour `<ROCKATION>`**, QWER tested American live-music rooms across **eight U.S. cities**:
 
-1. **Brooklyn, NY** — Music Hall of Williamsburg
-2. **Atlanta, GA** — Terminal West
-3. **Berwyn, IL (Chicago area)** — Distro Music Hall
-4. **Minneapolis, MN** — The Lyric at Skyway Theatre
-5. **Fort Worth, TX** — Ridglea Theatre
-6. **Houston, TX** — Warehouse Live
-7. **San Francisco, CA** — Cowell Theater
-8. **Los Angeles, CA** — The Vermont Hollywood
+1. **Brooklyn, NY**, Music Hall of Williamsburg
+2. **Atlanta, GA**, Terminal West
+3. **Berwyn, IL (Chicago area)**, Distro Music Hall
+4. **Minneapolis, MN**, The Lyric at Skyway Theatre
+5. **Fort Worth, TX**, Ridglea Theatre
+6. **Houston, TX**, Warehouse Live
+7. **San Francisco, CA**, Cowell Theater
+8. **Los Angeles, CA**, The Vermont Hollywood
 
 ### Essential Live Songs Fans Search Before Every Show
-Whether you are attending **Hong Kong (Jan. 2)** or **Singapore (Jan. 8–9)**, QWER's live shows revolve around high-tempo rock sing-alongs and emotional band anthems: ***"T.B.H (고민중독)"***, ***"My Name Is Malguem (내 이름 맑음)"***, ***"Dear (눈물참기)"***, ***"Discord"***, and ***"Fake Idol"***—powered by Siyeon's Japanese/English stage banter and live instrument chemistry that turns rock-club crowds into ecstatic choruses.
+Whether you are attending **Hong Kong (Jan. 2)** or **Singapore (Jan. 8–9)**, QWER's live shows revolve around high-tempo rock sing-alongs and emotional band anthems: ***"T.B.H (고민중독)"***, ***"My Name Is Malguem (내 이름 맑음)"***, ***"Dear (눈물참기)"***, ***"Discord"***, and ***"Fake Idol"***, powered by Siyeon's Japanese/English stage banter and live instrument chemistry that turns rock-club crowds into ecstatic choruses.
 
 <!-- ko -->
 

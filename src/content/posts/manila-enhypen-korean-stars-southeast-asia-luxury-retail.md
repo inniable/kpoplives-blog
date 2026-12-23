@@ -72,7 +72,7 @@ When European and American luxury houses want to turn a flagship opening in Sout
 
 ### Why Manila, Bangkok, and Jakarta Lead the K-Retail Boom
 
-Southeast Asia is home to some of the youngest, most digitally connected retail markets on Earth—and its enthusiasm for K-Pop and K-Drama is unmatched. Bringing idols like ENHYPEN's members to Manila's premier malls delivers three instant wins for global brands:
+Southeast Asia is home to some of the youngest, most digitally connected retail markets on Earth, and its enthusiasm for K-Pop and K-Drama is unmatched. Bringing idols like ENHYPEN's members to Manila's premier malls delivers three instant wins for global brands:
 
 - **Unrivaled physical foot traffic:** Thousands of ENGENEs and casual shoppers fill multi-story luxury atriums hours before a ribbon-cutting.
 - **Regional social-media velocity:** Fan-shot clips from Manila trend simultaneously across the Philippines, Indonesia, Thailand, and Singapore within minutes.

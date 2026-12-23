@@ -70,7 +70,7 @@ faqsEs:
     a: "Latinoamérica del 11 al 18 de marzo (Ciudad de México, Bogotá, Santiago y São Paulo) y Europa del 31 de marzo al 4 de abril (Londres, Bruselas y Ámsterdam)."
 sources:
   - label: "The Korea Herald — BABYMONSTER expands 2026–27 'CHOOM' world tour"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "YG Entertainment / Weverse Official Tour Notice & Coachella 2027 Lineup"
     url: "https://www.ygfamily.com/"
   - label: "BroadwayWorld / AFAS Live — BABYMONSTER Europe Ticket Sales (Dec 9, 2026)"
@@ -121,7 +121,7 @@ Look closely at the spring 2027 routing and the reason becomes immediately clear
 
 Although **no standalone U.S. or Canadian arena dates** are on the `CHOOM` poster as of late December 2026, two industry patterns explain what to watch next:
 
-1. **The Post-Coachella / Post-Seoul Window (Late Spring–Fall 2027):** Because Coachella's radius clause lifts after **April 18, 2027** and the confirmed `CHOOM` encore run wraps in Seoul on **May 9, 2027**, the earliest realistic window for any separate North American arena announcement—or a follow-up U.S./Canada leg—is **late spring to summer 2027**.
+1. **The Post-Coachella / Post-Seoul Window (Late Spring–Fall 2027):** Because Coachella's radius clause lifts after **April 18, 2027** and the confirmed `CHOOM` encore run wraps in Seoul on **May 9, 2027**, the earliest realistic window for any separate North American arena announcement—or a follow-up U.S./Canada leg, is **late spring to summer 2027**.
 2. **Expected Markets & Presale Prep:** On their 2025 *HELLO MONSTERS* North American run, BABYMONSTER targeted flagship U.S. and Canadian arena hubs (including the New York/Newark metro area, Los Angeles, and major North American stops) using **Weverse MONSTIEZ Membership presale registration** ahead of **Live Nation / Ticketmaster** general sales. Fans waiting for a `CHOOM` North America announcement should monitor:
    - **YG Entertainment Official X & Weverse** (first-drop tour posters and membership presale windows)
    - **Ticketmaster / Live Nation** (official North American ticketing partners)
@@ -130,7 +130,7 @@ Although **no standalone U.S. or Canadian arena dates** are on the `CHOOM` poste
 
 If you are based in the United States or Canada and do not want to wait for a potential late-2027 arena announcement, two confirmed stops are within short-haul reach:
 
-- **Coachella 2027 (Indio, California — April 11 & 18, 2027):** BABYMONSTER's only confirmed U.S. live appearances in spring 2027, featuring a high-production festival set with full live band energy.
+- **Coachella 2027 (Indio, California, April 11 & 18, 2027):** BABYMONSTER's only confirmed U.S. live appearances in spring 2027, featuring a high-production festival set with full live band energy.
 - **Mexico City (March 11, 2027):** The opening night of the Latin America leg and the **closest full-length standalone `CHOOM` concert** to the United States, offering the complete 2+ hour headlining setlist rather than a condensed festival slot.
 
 *(Also read our [2026 K-Pop Global & Japan Touring Report: Big 4 & Osaka Fact-Check](/posts/2026-kpop-global-japan-touring-report-big4-osaka-kyocera-dome-column/) for how BABYMONSTER led Osaka's 2026 Kyocera Dome girl-group attendance with 90,000 fans across two nights.)*

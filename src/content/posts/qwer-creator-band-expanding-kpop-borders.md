@@ -76,12 +76,12 @@ Formed under creator-backed **Tamago Production (3Y Corporation)**, the four-pie
 
 QWER's breakout wasn't an accident of viral luck—it was a **structural shift in how fandoms are built**:
 
-- **The Anti-Mystery Narrative:** Rather than hiding behind polished teaser campaigns, QWER documented every clumsy rehearsal, calloused finger, and musical breakthrough online—turning casual viewers into fiercely invested supporters.
+- **The Anti-Mystery Narrative:** Rather than hiding behind polished teaser campaigns, QWER documented every clumsy rehearsal, calloused finger, and musical breakthrough online, turning casual viewers into fiercely invested supporters.
 - **Borderless Genre Fusion:** By marrying sparkling **J-rock / anime-style guitar riffs** with upbeat Korean pop hooks, QWER tapped directly into Asia's surging live-band renaissance.
 
 ## Expanding What "K-Pop" Means
 
-Seeing a creator-born indie band share red carpets and festival stages with Big 4 dance groups signals something healthy for the entire Korean music ecosystem. In 2026, K-Pop is no longer defined solely by who trained you—it is defined by the energy, story, and community you build around your sound.
+Seeing a creator-born indie band share red carpets and festival stages with Big 4 dance groups signals something healthy for the entire Korean music ecosystem. In 2026, K-Pop is no longer defined solely by who trained you, it is defined by the energy, story, and community you build around your sound.
 
 <!-- ko -->
 

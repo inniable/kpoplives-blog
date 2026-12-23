@@ -55,7 +55,7 @@ faqsEs:
     a: "P1Harmony apostó por giras constantes en Norteamérica y el extranjero, mientras Billlie destacó con una narrativa conceptual muy cuidada y una producción musical arriesgada."
 sources:
   - label: "Soompi — November 2026 Rookie Brand Reputation Rankings"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
 ---
 
 In K-Pop's hyper-saturated 2026 calendar, grabbing a viral headline for a week is possible—staying relevant year after year without Big 4 marketing firepower is the real test. Two mid-tier standouts, **P1Harmony** (FNC Entertainment) and **Billlie** (Mystic Story), offer a masterclass in how to win the long game.
@@ -68,7 +68,7 @@ Following the touring trail blazed by ATEEZ, **P1Harmony** invested relentlessly
 
 **Billlie** took an equally distinct path: **uncompromising conceptual artistry**. Under Mystic Story, every mini-album feels like a chapter in an indie sci-fi mystery, pairing jazz-tinged pop, rock riffs, and intricate choreography that music critics and global fans revisit long after promotion cycles end.
 
-Meanwhile, mid-November 2026 rookie brand reputation rankings show fresh contenders like **ALPHA DRIVE ONE** rising alongside established fifth-generation names—proving that whether through touring grit or bold world-building, originality remains K-Pop's strongest currency.
+Meanwhile, mid-November 2026 rookie brand reputation rankings show fresh contenders like **ALPHA DRIVE ONE** rising alongside established fifth-generation names, proving that whether through touring grit or bold world-building, originality remains K-Pop's strongest currency.
 
 <!-- ko -->
 

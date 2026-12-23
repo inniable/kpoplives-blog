@@ -62,7 +62,7 @@ faqsEs:
     a: "Por la escasez de grandes recintos en Seúl, la excelente infraestructura urbana de los cuatro grandes domos japoneses y la alta rentabilidad de entradas, merchandising y membresías de fans en Japón."
 sources:
   - label: "Chosun Ilbo — IU First Korean Female Soloist at Tokyo Dome (2027)"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "Aju Press — Seoul Concert Venue Bottleneck vs. Japan Stadium Infrastructure"
     url: "https://www.ajupress.com/"
   - label: "Billboard Japan — 2026 Year-End Charts & Japan Market Trends"
@@ -89,7 +89,7 @@ On paper, this looks like an unstoppable golden age. Yet beneath the sold-out ba
 
 Even as K-Pop breaks records on the [2026 US Billboard Year-End Charts](/posts/2026-billboard-japan-global-year-end-charts-riaj-kpop-roundup/), **Japan remains the undisputed profit engine of the industry** for three concrete reasons:
 
-1. **Seoul's chronic venue bottleneck:** Until Seoul Arena opens (targeted for mid-2027), South Korea simply lacks enough 20,000-to-50,000-seat dedicated indoor venues. Japan's four legendary baseball domes—**Tokyo, Kyocera (Osaka), Vantelin (Nagoya), and Mizuho PayPay (Fukuoka)**—offer turnkey 40,000–55,000-seat capacity year-round.
+1. **Seoul's chronic venue bottleneck:** Until Seoul Arena opens (targeted for mid-2027), South Korea simply lacks enough 20,000-to-50,000-seat dedicated indoor venues. Japan's four legendary baseball domes—**Tokyo, Kyocera (Osaka), Vantelin (Nagoya), and Mizuho PayPay (Fukuoka)**, offer turnkey 40,000–55,000-seat capacity year-round.
 2. **Predictable logistics & high profit margins:** North American and European arena tours carry punishing truck, flight, crew, and union costs that can quietly eat 60–70% of gross revenue. Japan's compact rail network and urban dome complexes (like Tokyo Dome City) keep production overhead controlled while absorbing regional tourists from across Asia.
 3. **Unmatched per-fan lifetime value:** Japanese paid fanclubs, physical multi-version CDs, and stadium merchandise queues consistently produce the highest, most predictable margin per attendee in global pop music.
 
@@ -97,15 +97,15 @@ Even as K-Pop breaks records on the [2026 US Billboard Year-End Charts](/posts/2
 
 Talk honestly with Japanese K-Pop fans in late 2026, however, and you will hear a very different sentiment from agency press releases.
 
-Years of **yen weakness** combined with **global production inflation** have pushed K-Pop concert costs in Japan to historic highs—especially when factoring in VIP/upgrade seat tiers, fanclub renewal fees, official lightsticks, and multi-version album raffles.
+Years of **yen weakness** combined with **global production inflation** have pushed K-Pop concert costs in Japan to historic highs, especially when factoring in VIP/upgrade seat tiers, fanclub renewal fees, official lightsticks, and multi-version album raffles.
 
 The result is a quiet structural shift across Japan's fandom:
 - **Casual multi-stanning is shrinking:** Five years ago, a fan might casually attend three or four different K-Pop arena shows a year. At 2026–2027 pricing, many casual listeners now stick to Spotify/YouTube for secondary groups.
-- **"Oshi Selection" (*推し活選別*) is here:** Fans are concentrating their money on **one core favorite**—whether a legacy giant like BTS/BIGBANG, a deeply localized act like **&TEAM** (which crossed 700,000+ Japanese album sales in 2026), or a once-in-a-lifetime solo milestone like IU at Tokyo Dome.
+- **"Oshi Selection" (*推し活選別*) is here:** Fans are concentrating their money on **one core favorite**, whether a legacy giant like BTS/BIGBANG, a deeply localized act like **&TEAM** (which crossed 700,000+ Japanese album sales in 2026), or a once-in-a-lifetime solo milestone like IU at Tokyo Dome.
 
 ## 4. What 2027 Means for K-Pop in Japan
 
-The 2026–2027 Japan stadium boom is real—but it is also a **stress test**. In an era where Japanese fans are more selective than ever, agencies can no longer rely on generic K-Pop hype to fill 50,000 seats. The winners of 2027 will be the acts that earn genuine long-term trust: authentic local communication, unmistakable live vocal craft, and fan experiences worth every yen of a dome ticket.
+The 2026–2027 Japan stadium boom is real, but it is also a **stress test**. In an era where Japanese fans are more selective than ever, agencies can no longer rely on generic K-Pop hype to fill 50,000 seats. The winners of 2027 will be the acts that earn genuine long-term trust: authentic local communication, unmistakable live vocal craft, and fan experiences worth every yen of a dome ticket.
 
 <!-- ko -->
 

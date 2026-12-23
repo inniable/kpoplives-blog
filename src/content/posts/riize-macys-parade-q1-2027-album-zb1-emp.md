@@ -64,7 +64,7 @@ faqsEs:
     a: "Su primera subunidad se llama EMP, presentada en noviembre de 2026 con 'OFF SCRIPT'."
 sources:
   - label: "The Korea Times — RIIZE shines at Macy's Parade ahead of Q1 2027 2nd full album"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "KBS WORLD TV Official YouTube — RIIZE 'Love 119' Music Bank Stage"
     url: "https://www.youtube.com/watch?v=3lG7eKNfGxE"
 ---
@@ -84,7 +84,7 @@ Fresh off confirming their March 2027 appearance at [Mexico's *Tecate Pa'l Norte
 
 ## ZEROBASEONE's Unit Strategy With EMP
 
-Simultaneously, **ZEROBASEONE**—confirmed for Day 1 of the [2027 Golden Disc Awards in Hanoi](/posts/2027-golden-disc-awards-hanoi-lineup-cortis-zb1-yeonjun/)—kept year-end momentum humming through the debut of their first sub-unit **EMP** (*OFF SCRIPT*), proving how targeted unit projects let top groups experiment musically while keeping global fans engaged between full-group eras.
+Simultaneously, **ZEROBASEONE**—confirmed for Day 1 of the [2027 Golden Disc Awards in Hanoi](/posts/2027-golden-disc-awards-hanoi-lineup-cortis-zb1-yeonjun/), kept year-end momentum humming through the debut of their first sub-unit **EMP** (*OFF SCRIPT*), proving how targeted unit projects let top groups experiment musically while keeping global fans engaged between full-group eras.
 
 <!-- ko -->
 
@@ -107,16 +107,25 @@ Simultaneously, **ZEROBASEONE**—confirmed for Day 1 of the [2027 Golden Disc A
 
 <!-- jp -->
 
-第5世代ボーイズグループを牽引する**RIIZE**と**ZEROBASEONE**が多彩な戦略で年末を盛り上げています。
+2026年12月を目前に控え、第5世代ボーイズグループを牽引する**RIIZE**と**ZEROBASEONE**が、それぞれ異なるアプローチでグローバル展開を加速させています。米国の伝統的な地上波イベントへの出演と、グループ初のユニット始動という2つの動きが、11月末のシーンを象徴しています。
 
-## 注目トピック一覧
+## 第5世代ボーイズグループ 注目トピック一覧
 
 | グループ / ユニット | 展開内容 | 時期 |
 | :--- | :--- | :--- |
 | **RIIZE** | NYメイシーズ感謝祭パレード唯一出演＆2ndフルアルバム準備 | 2026年11月 / 2027年Q1 |
-| **ZEROBASEONE（EMP）** | 初ユニット「EMP」（『OFF SCRIPT』）始動 | 2026年11月 |
+| **ZEROBASEONE（EMP）** | 初公式ユニット「EMP」（『OFF SCRIPT』）始動 | 2026年11月 |
 
-**RIIZE**は[メキシコ大型フェス出演](/jp/posts/riize-mexico-tecate-pal-norte-2027-festival/)に続き、NYの**メイシーズ感謝祭パレード**にK-POPグループとして唯一出演し、**2027年第1四半期の2ndフルアルバム**へ弾みをつけました（関連：[RIIZE 2027年ライブ・アルバムまとめ](/jp/posts/riize-2027-live-festivals-album-schedule-guide/)）。一方の**ZEROBASEONE**は[2027ゴールデンディスクアワード](/jp/posts/2027-golden-disc-awards-hanoi-lineup-cortis-zb1-yeonjun/)出演に加え、初ユニット**EMP**で新たな音楽的魅力を発信しています。
+## RIIZE：米感謝祭パレード単独出演から2027年Q1フル2集へ
+
+すでに2027年3月の[メキシコ大型フェス「Tecate Pa'l Norte」出演](/jp/posts/riize-mexico-tecate-pal-norte-2027-festival/)を決めているSMエンターテインメントの**RIIZE**は、ニューヨークで行われた**メイシーズ感謝祭パレード**に**K-POPグループとして唯一**参加し、全米の地上波テレビ視聴者に鮮やかな印象を残しました。
+
+- **北米・中南米の同時攻略**：2027年第1四半期（Q1）に予定されている**2ndフルアルバム**のリリースに先立ち、米国の国民的イベントとメキシコの大規模フェスを組み合わせることで、カムバックの数カ月前からアメリカ大陸全域での大衆的な認知度を底上げしています。
+- **2027年に向けたロードマップ**：来年のライブ日程やアルバム準備の全体像は、[RIIZE 2027年ライブ・アルバムまとめ](/jp/posts/riize-2027-live-festivals-album-schedule-guide/)でも詳しく整理しています。
+
+## ZEROBASEONE：初ユニット「EMP」で広げる表現の幅
+
+一方、来年1月の[2027年ゴールデンディスクアワード（ハノイ開催）初日ラインナップ](/jp/posts/2027-golden-disc-awards-hanoi-lineup-cortis-zb1-yeonjun/)に名を連ねている**ZEROBASEONE**は、11月に初の公式サブユニット**EMP**を『OFF SCRIPT』で始動させました。完全体での活動サイクルの合間にも的確なユニット展開を挟むことで、グループとしての音楽的実験と年末の話題性を途切れさせない第5世代ならではの機動力を見せています。
 
 <!-- es -->
 

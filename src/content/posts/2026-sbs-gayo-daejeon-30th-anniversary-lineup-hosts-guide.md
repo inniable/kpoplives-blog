@@ -63,7 +63,7 @@ faqsEs:
     a: "El día 24 incluye a BoA, NCT 127, TXT, ENHYPEN, IVE, RIIZE y &TEAM; el día 25 reúne a SHINee, CL, Jisoo, Stray Kids, ATEEZ, BABYMONSTER y CORTIS."
 sources:
   - label: "Soompi — 2026 SBS Gayo Daejeon 2-day lineup and MCs"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "SBS Official Gayo Daejeon Announcements"
     url: "https://www.sbs.co.kr/"
 ---

@@ -68,13 +68,13 @@ faqsEs:
     a: "En julio de 2026, IU y EDAM Entertainment pospusieron el disco y su concierto de septiembre en Goyang debido al empeoramiento de su disfunción de trompa de Eustaquio patulosa, priorizando su recuperación."
 sources:
   - label: "Korea JoongAng Daily — IU announces 6th studio album 'Unknown Person' and 'stranger' trailer"
-    url: "https://koreajoongangdaily.joins.com/"
+    url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "The Korea Herald — IU 2027 World Tour & Tokyo Dome Milestone"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "SBS Entertainment News — IU 'stranger' Trailer Breakdown & Dec 14 Release"
     url: "https://ent.sbs.co.kr/"
   - label: "The Korea Times — IU July 2026 Health Update & Album Postponement"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
 ---
 
 Six years without a studio album, an Instagram feed wiped completely blank, and just **12 days** separating release night from a 50,000-seat stadium opener in Bangkok.
@@ -103,7 +103,7 @@ Rather than chasing TikTok-ready hook snippets, EDAM framed the entire comeback 
 
 ## 3. How *Unknown Person* Connects to the 2027 World Tour (10 Cities, 19 Shows)
 
-With the album dropping on January 4, IU has less than two weeks before launching her **19-show Asia and Australia stadium/dome tour**—including her historic two-night standalone run at Tokyo Dome (see our [IU 2027 Tokyo Dome Concert & Ticket Prep Guide](/posts/iu-tokyo-dome-2027-dates-tickets-fan-guide/)).
+With the album dropping on January 4, IU has less than two weeks before launching her **19-show Asia and Australia stadium/dome tour**, including her historic two-night standalone run at Tokyo Dome (see our [IU 2027 Tokyo Dome Concert & Ticket Prep Guide](/posts/iu-tokyo-dome-2027-dates-tickets-fan-guide/)).
 
 | City | Dates (2027) | Venue |
 | :--- | :--- | :--- |
@@ -120,7 +120,7 @@ With the album dropping on January 4, IU has less than two weeks before launchin
 
 ## 4. INNIS's Take: Why the 12-Day Turnaround Tells the Real Story
 
-Most legacy soloists stretch a six-year album return across months of pre-release singles and variety circuits. IU is doing the opposite: a minimalist digital reset, one stark trailer, and **12 days between album drop and Rajamangala Stadium**. That compressed runway makes complete sense when you remember July 2026—studio tracks were already finished while doctors advised against full-scale touring during her patulous Eustachian tube flare-up. *Unknown Person* is not merely a comeback album; it is the delayed emotional ledger of someone who had to watch her own stadium silhouette from the sofa before stepping back into the noise. If `"stranger"` reflects the actual sound of the LP, expect less bright *LILAC* nostalgia and far more late-night candor.
+Most legacy soloists stretch a six-year album return across months of pre-release singles and variety circuits. IU is doing the opposite: a minimalist digital reset, one stark trailer, and **12 days between album drop and Rajamangala Stadium**. That compressed runway makes complete sense when you remember July 2026, studio tracks were already finished while doctors advised against full-scale touring during her patulous Eustachian tube flare-up. *Unknown Person* is not merely a comeback album; it is the delayed emotional ledger of someone who had to watch her own stadium silhouette from the sofa before stepping back into the noise. If `"stranger"` reflects the actual sound of the LP, expect less bright *LILAC* nostalgia and far more late-night candor.
 
 <!-- ko -->
 

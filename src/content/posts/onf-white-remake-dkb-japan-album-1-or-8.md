@@ -63,7 +63,7 @@ faqsEs:
     a: "DKB publicó '1 or 8', su primer álbum de estudio japonés."
 sources:
   - label: "Chosun Ilbo — ONF teases Christmas home-party concept for winter remake 'White'"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "Allkpop — DKB releases Japan 1st Album '1 or 8' on November 25"
     url: "https://www.allkpop.com/"
 ---
@@ -72,7 +72,7 @@ Late November and December are notoriously crowded on K-Pop release calendars, d
 
 ### ONF Reimagines a 1st-Gen Winter Classic
 
-On November 25, WM Entertainment's **ONF** rolled out cozy Christmas home-party concept teasers for their upcoming special winter album ***White***, arriving **December 2**. By remaking 1st-generation legend **Fin.K.L.'s** iconic winter anthem, ONF pairs instant cross-generational nostalgia with their reputation for crisp, theatrical vocal arrangements—a recipe built for December streaming playlists across Korea.
+On November 25, WM Entertainment's **ONF** rolled out cozy Christmas home-party concept teasers for their upcoming special winter album ***White***, arriving **December 2**. By remaking 1st-generation legend **Fin.K.L.'s** iconic winter anthem, ONF pairs instant cross-generational nostalgia with their reputation for crisp, theatrical vocal arrangements, a recipe built for December streaming playlists across Korea.
 
 ### DKB Levels Up in Japan With '1 or 8'
 

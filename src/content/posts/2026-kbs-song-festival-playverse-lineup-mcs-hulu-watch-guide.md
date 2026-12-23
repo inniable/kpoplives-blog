@@ -62,16 +62,16 @@ faqsEs:
     a: "El viernes 18 de diciembre de 2026 en el KBS Arena de Seúl, presentado por el actor Choo Young-woo y Bang Ji-min de izna."
 sources:
   - label: "KBS World / PR TIMES — 2026 KBS Song Festival Global Festival in Korea Broadcast Info"
-    url: "https://prtimes.jp/"
+    url: "https://prtimes.jp/main/html/searchbiscate/busi_cate_id/027/lv2/55/"
   - label: "Hulu Japan — 2026 KBS Song Festival Exclusive Live Stream"
     url: "https://www.hulu.jp/"
   - label: "TopStarNews / GGilbo — 2026 KBS Song Festival 'PLAYVERSE' Full Lineup"
-    url: "https://www.topstarnews.net/"
+    url: "https://www.topstarnews.net/news/articleList.html?sc_section_code=S1N1"
 ---
 
 Wait—didn't KBS just ship 25 of K-Pop's biggest stadium idols to Tokyo's National Stadium for the [2026 Music Bank Global Festival in Japan](/posts/2026-music-bank-global-festival-japan-lineup-mcs-hulu-watch-guide/)?
 
-So when KBS announced that its domestic **2026 KBS Song Festival (*Gayo Daechukje*)** would return to Seoul's compact **KBS Arena** on **Friday, December 18**—continuing the two-track Tokyo/Seoul split that began after the 2023 public backlash over overseas year-end broadcasts—the contrast in venue scale was impossible to ignore. Yet look past the arena size at the actual 28-act roster under this year's **"PLAYVERSE"** banner, and something surprising jumps out: **KBS built the boldest, most vocal-heavy cross-generation lineup of the entire 2026 year-end season.**
+So when KBS announced that its domestic **2026 KBS Song Festival (*Gayo Daechukje*)** would return to Seoul's compact **KBS Arena** on **Friday, December 18**—continuing the two-track Tokyo/Seoul split that began after the 2023 public backlash over overseas year-end broadcasts, the contrast in venue scale was impossible to ignore. Yet look past the arena size at the actual 28-act roster under this year's **"PLAYVERSE"** banner, and something surprising jumps out: **KBS built the boldest, most vocal-heavy cross-generation lineup of the entire 2026 year-end season.**
 
 ## 1. Quick Broadcast & Streaming Guide (Dec 18, 2026)
 
@@ -91,9 +91,9 @@ So when KBS announced that its domestic **2026 KBS Song Festival (*Gayo Daechukj
 
 ## 3. INNIS's Take: The Honest Catch Behind Tokyo Stadium vs. Seoul Arena
 
-Let's look honestly at how KBS split its year-end calendar since the 2023 controversy over holding its year-end festival in Japan: **the massive stadium-scale spectacle went to Tokyo's National Stadium, while the domestic Seoul broadcast settled into the much more compact KBS Arena.** Financially, the logic is obvious—Japanese stadium tickets fund large-scale touring production in ways a domestic TV broadcast cannot.
+Let's look honestly at how KBS split its year-end calendar since the 2023 controversy over holding its year-end festival in Japan: **the massive stadium-scale spectacle went to Tokyo's National Stadium, while the domestic Seoul broadcast settled into the much more compact KBS Arena.** Financially, the logic is obvious, Japanese stadium tickets fund large-scale touring production in ways a domestic TV broadcast cannot.
 
-**Here is the twist, though:** because the December 18 Seoul show isn't chasing stadium pyro and Big-4 headliner politics, KBS booked **live-mic killers**. Putting **Kim Jae-joong, CL, MAMAMOO, Soyeon, NMIXX, and KISS OF LIFE** under one roof—plus a nostalgic reunion stage from **BESTie**—means Friday night could quietly deliver **the best raw live vocals of December 2026**. Between Tokyo's stadium spectacle and Seoul's vocal clash, which lineup actually wins for you?
+**Here is the twist, though:** because the December 18 Seoul show isn't chasing stadium pyro and Big-4 headliner politics, KBS booked **live-mic killers**. Putting **Kim Jae-joong, CL, MAMAMOO, Soyeon, NMIXX, and KISS OF LIFE** under one roof, plus a nostalgic reunion stage from **BESTie**, means Friday night could quietly deliver **the best raw live vocals of December 2026**. Between Tokyo's stadium spectacle and Seoul's vocal clash, which lineup actually wins for you?
 
 <!-- ko -->
 

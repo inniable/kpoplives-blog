@@ -63,7 +63,7 @@ faqsEs:
     a: "Embajadores como Karina de aespa (Prada) o Lisa de BLACKPINK (Louis Vuitton) generan millones en valor mediático (EMV) y marcan tendencias globales de estilo."
 sources:
   - label: "Visit Seoul — Seongsu-dong Travel & Culture Guide"
-    url: "https://english.visitseoul.net/"
+    url: "https://english.visitseoul.net/events"
   - label: "Billboard K-Pop News & Industry Coverage"
     url: "https://www.billboard.com/c/music/pop/k-pop/"
 ---
@@ -76,14 +76,14 @@ European fashion houses no longer treat K-Pop stars as regional Asia-Pacific spo
 
 ## 2. Seongsu-dong: The World's Fastest Pop-Up Laboratory
 
-Walk through **Seongsu-dong**—long nicknamed the "Brooklyn of Seoul"—and you witness the physical architecture of the fandom economy in real time. Inside repurposed industrial warehouses, luxury houses like Dior, Loewe, and Chanel rotate alongside indie **K-Beauty** innovators and K-Pop comeback pop-ups every one to two weeks.
+Walk through **Seongsu-dong**—long nicknamed the "Brooklyn of Seoul", and you witness the physical architecture of the fandom economy in real time. Inside repurposed industrial warehouses, luxury houses like Dior, Loewe, and Chanel rotate alongside indie **K-Beauty** innovators and K-Pop comeback pop-ups every one to two weeks.
 
 - **Hyper-Scarcity Design:** Limited-edition merch, AR photo zones, and tactile art installations turn shopping into a shareable cultural pilgrimage.
 - **Multi-Industry Spillover:** A single comeback season now triggers synchronized spikes across **Seoul tourism**, cosmetics exports, fashion styling, and local café culture.
 
 ## Music as the Spark, Culture as the Ecosystem
 
-When global fans collect a photocard, queue outside a Seongsu beauty flagship, or mirror an idol's fashion-week silhouette, they aren't just consuming a three-minute song. They are participating in a borderless lifestyle economy—with Seoul firmly at its center.
+When global fans collect a photocard, queue outside a Seongsu beauty flagship, or mirror an idol's fashion-week silhouette, they aren't just consuming a three-minute song. They are participating in a borderless lifestyle economy, with Seoul firmly at its center.
 
 <!-- ko -->
 
@@ -106,20 +106,22 @@ When global fans collect a photocard, queue outside a Seongsu beauty flagship, o
 
 <!-- jp -->
 
-2026年のK-POPの真の影響力をSpotifyの再生回数やビルボードの順位だけで測るなら、その本質はまだ半分しか見えていません。パリのランウェイから東京のコスメ売り場、そしてソウル・**聖水洞（ソンスドン）**の赤レンガ路地に至るまで、K-POPは音楽ジャンルを超えて**世界の若者消費文化を動かすOS**へと進化しました。
+2026年のK-POPが持つ真の影響力を、Spotifyの再生回数やビルボードの順位だけで測るなら、その全体像の半分しか見えていません。パリのファッションウィークのランウェイから東京のコスメ売り場、そしてソウル・**聖水洞（ソンスドン）**の赤レンガが並ぶ路地に至るまで、K-POPはいまや音楽ジャンルを越えて**世界の若年層・Z世代の消費文化を動かすOS**へと進化しています。
 
 ## 1. ラグジュアリーを牽引するアンバサダー経済
 
-欧州の高級メゾンにとって、K-POPスターはもはやアジア限定の顔ではありません。**aespaのカリナ（Prada）**や**BLACKPINKのリサ（Louis Vuitton）**らのファッションウィーク登場は、数時間のうちに数百万ドル規模の**EMV（メディア換算価値）**を生み出し、欧米の伝統的セレブを凌ぐ拡散力と購買力を示しています。
+欧州の高級メゾンにとって、K-POPスターはもはやアジア太平洋地域限定の広告塔ではありません。世界中の成長を牽引する**主軸エンジン**そのものです。たとえば**aespaのカリナ（Prada）**や**BLACKPINKのリサ（Louis Vuitton）**がファッションウィークのフロントローに姿を見せるだけで、わずか数時間のうちに数百万ドル規模の**EMV（メディア換算価値）**が創出されます。そのSNS上の拡散スピードと実際の購買転換力は、従来のハリウッドのレッドカーペット報道を凌駕する水準に達しています。
 
 ## 2. 聖水洞：世界最速で姿を変えるポップアップ実験室
 
-「ソウルのブルックリン」と呼ばれる**聖水洞**では、工場跡の倉庫空間が1〜2週間ごとにDiorやLoewe、最先端の**Kビューティー**、K-POPカムバックの没入型ポップアップへと生まれ変わります。
+「ソウルのブルックリン」と称される**聖水洞**を歩けば、ファンダム経済がリアルな街並みとして立ち現れる光景を体感できます。古い工場や倉庫をリノベーションした空間では、DiorやLoewe、Chanelといった世界的ラグジュアリーブランド、新進気鋭の**Kビューティー**ブランド、そしてK-POPアーティストのカムバック企画が**1〜2週間単位**で入れ替わりながら没入型ポップアップを展開しています。
 
-- **体験型の希少性：** 限定グッズやARフォトゾーンが買い物を「聖地巡礼」へと昇華させます。
-- **多産業への波及：** 1回の大型カムバックが**ソウル観光、コスメ輸出、ファッション、カフェ文化**まで同時に動かす巨大なエコシステムが完成しています。
+- **体験型の希少性設計**：限定グッズ、ARフォトゾーン、触覚に訴えるアートインスタレーションが組み合わさり、買い物そのものをSNSで共有したくなる「聖地巡礼」へと昇華させています。
+- **多産業への波及効果**：1回の大型カムバックが、**ソウルへの観光需要、化粧品輸出、ファッションのスタイリング、街のカフェや飲食消費**まで同時に動かす巨大なマクロ経済を生み出しています。
 
-音楽を起点に、ライフスタイル全体が世界へ広がる——その重力圏の中心に、いまソウルがあります。
+## 音楽を起点に広がるライフスタイル経済
+
+世界のファンがフォトカードを集め、聖水洞のビューティー・フラッグシップ店の前に並び、お気に入りのアイドルのファッションウィークでの着こなしを取り入れるとき、彼らが消費しているのは3分間の楽曲にとどまりません。ソウルを中心点として国境を越えて循環する、ひとつの巨大なライフスタイル経済圏に参加しているのです。
 
 <!-- es -->
 

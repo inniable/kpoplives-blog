@@ -76,9 +76,9 @@ sources:
   - label: "Weverse — ADOR Official Statement on NewJeans Future Activities (Dec 8, 2026)"
     url: "https://weverse.io/"
   - label: "The Korea Herald — ADOR Announces NewJeans 2027 Plans"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "Chosun Ilbo — Haerin & Hyein NewJeans Album, Minji Acting, Hanni Solo"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 On **December 8, 2026**, **ADOR** released an official statement via **Weverse** detailing the next chapter for the members of **NewJeans**, bringing long-awaited clarity after an extended hiatus and prolonged contract disputes.

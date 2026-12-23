@@ -72,7 +72,7 @@ sources:
   - label: "Hulu Japan — Exclusive Streaming Announcement"
     url: "https://www.hulu.jp/"
   - label: "Soompi — 2026 Music Bank Global Festival in Japan Lineup"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
 ---
 
 Year-end K-Pop stadium season peaks in Tokyo this weekend as the **2026 Music Bank Global Festival in Japan** takes over **MUFG Stadium (Japan National Stadium)** on **December 12 and 13, 2026**.

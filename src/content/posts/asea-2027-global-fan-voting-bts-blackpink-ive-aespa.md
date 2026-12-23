@@ -64,7 +64,7 @@ faqsEs:
     a: "BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids y LE SSERAFIM lideran las candidaturas grupales y solistas."
 sources:
   - label: "Chosun Ilbo — ASEA 2027 global fan voting launches across Idol Champ and Mubeat"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "STARSHIP Official YouTube — IVE 'I AM' Official MV"
     url: "https://www.youtube.com/watch?v=6ZUIwj3FgUY"
 ---
@@ -111,7 +111,7 @@ Unlike Western award circuits that peak only for a few winter weeks, K-Pop's int
 
 <!-- jp -->
 
-[2026 MAMA](/jp/posts/2026-mama-awards-complete-winners-list-guide/)の熱気冷めやらぬ中、**11月26日**にIdol ChampやMubeatで***『ASEA 2027』***のグローバルファン投票がスタートしました。
+大阪で開催された[2026 MAMA Awards](/jp/posts/2026-mama-awards-complete-winners-list-guide/)の閉幕からわずか5日後。早くも世界のK-POPファンダムアプリが再び熱気を帯びています。**2026年11月26日**、**Idol Champ（アイドルチャンプ）**や**Mubeat（ミュービート）**などの主要モバイル投票プラットフォームにて、***『ASEA 2027（Asia Star Entertainer Awards）』***のグローバルファン投票が正式に開幕しました。
 
 ## 『ASEA 2027』投票概要
 
@@ -120,10 +120,22 @@ Unlike Western award circuits that peak only for a few winter weeks, K-Pop's int
 | **投票開始日** | 2026年11月26日 |
 | **公式プラットフォーム** | Idol Champ、Mubeat |
 | **主要ノミネート** | BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIM |
+| **対象部門** | グループ部門・ソロ部門全般 |
 
-## 世代を超えたトップアーティストが激突
+## 第3世代から第4世代まで揃う豪華ノミネート
 
-**BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIM**ら豪華アーティストがグループ・ソロ部門に名を連ね、世界中のファンダムによる熱い応援合戦が幕を開けています。具体的な参加手順は[ASEA 2027 投票方法ガイド](/jp/posts/asea-2027-how-to-vote-idol-champ-mubeat-guide/)をご覧ください。
+今回の初期ノミネートには、グループ・ソロの各部門を通じてK-POPを牽引するトップアーティストがずらりと顔を揃えました。
+
+- **主要ラインナップ：** **BTS**、**BLACKPINK**、**SEVENTEEN**、**TWICE**、**IVE**、**aespa**、**Stray Kids**、**LE SSERAFIM**ら、世代を代表する実力派が多数ノミネートされています。
+- **世界規模の投票戦：** 投票開始初日から、アジア、北米、欧州、中南米など世界各地のファンダムが一斉に動き出し、アプリ上では熾烈な応援合戦が繰り広げられています。
+
+## 365日続くK-POPのファン参加型エコシステム
+
+欧米の音楽賞シーズンが冬の数週間に集中するのに対し、K-POPの授賞式は複数の投票プラットフォームが連動することで、年間を通じた参加型の循環を生み出しています。
+
+年末のアワードが終わった直後に2027年春に向けた投票へとバトンが渡される構造は、世界中のファンコミュニティが時差を越えて一年中つながり続けるK-POPならではのカルチャーを映し出しています。
+
+アプリごとの具体的なポイント獲得法や投票手順については、[ASEA 2027 Idol Champ・Mubeat投票ガイド](/jp/posts/asea-2027-how-to-vote-idol-champ-mubeat-guide/)で詳しく解説しています。
 
 <!-- es -->
 

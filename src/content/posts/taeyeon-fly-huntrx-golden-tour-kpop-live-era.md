@@ -70,7 +70,7 @@ sources:
 
 Two concert announcements landed in K-Pop newsfeeds this week, and at first glance they couldn't look more different. On one side stands **Taeyeon**, one of Korean pop's most revered live vocalists, revealing stops for her upcoming solo concert tour ***F.L.Y.*** On the other stands ***KPop Demon Hunters* (HUNTR/X)**—the animated/virtual pop phenomenon—unveiling its **2027 *GOLDEN* world tour**, complete with major UK arena dates next October.
 
-Placed side by side, however, they tell the single most important story about K-Pop's live future: **audiences aren't choosing between human artistry and virtual spectacle—they want both.**
+Placed side by side, however, they tell the single most important story about K-Pop's live future: **audiences aren't choosing between human artistry and virtual spectacle, they want both.**
 
 ## 1. The Prestige of Pure Vocal Mastery
 
@@ -78,7 +78,7 @@ Taeyeon's *F.L.Y.* tour underscores a truth that algorithms can never replace: *
 
 ## 2. Virtual IP Enters Major Western Arenas
 
-Meanwhile, HUNTR/X booking major UK arenas for its 2027 *GOLDEN* world tour marks a watershed moment for **cross-media K-Pop IP**. What began as an animated story world has graduated into a bona fide global arena touring brand—drawing crossover audiences of animation fans, gamers, and pop lovers into the same venues as traditional chart-toppers.
+Meanwhile, HUNTR/X booking major UK arenas for its 2027 *GOLDEN* world tour marks a watershed moment for **cross-media K-Pop IP**. What began as an animated story world has graduated into a bona fide global arena touring brand, drawing crossover audiences of animation fans, gamers, and pop lovers into the same venues as traditional chart-toppers.
 
 ## One Ecosystem, Infinite Formats
 
@@ -104,19 +104,24 @@ From intimate solo ballads in Seoul to holographic arena spectacles in London, K
 
 <!-- jp -->
 
-今週のK-POPライブニュースに、一見すると対極にある二つのツアー発表が並びました。ひとつは韓国ポップス界屈指の歌姫**テヨン**による新ソロツアー***『F.L.Y.』***の開催都市発表。もうひとつは世界的ブームを巻き起こしたアニメ／バーチャル現象***『KPop Demon Hunters』（HUNTR/X）***による、来年10月の英国主要アリーナを含む**2027年『GOLDEN』ワールドツアー**の発表です。
+今週のK-POPライブニュースに、一見すると正反対の方向を向いた2つのツアー発表が並びました。ひとつは韓国ポップス界屈指の実力派ボーカリスト**テヨン**による新ソロコンサートツアー***『F.L.Y.』***の開催都市発表。もうひとつは世界的な社会現象を巻き起こしたアニメーション／バーチャルポップIP***『KPop Demon Hunters』（HUNTR/X）***による、来年10月の英国主要アリーナ公演を含む**2027年『GOLDEN』ワールドツアー**の発表です。
 
-この二つを並べて見ると、K-POPライブ市場の未来が鮮やかに浮かび上がります。**観客は「生歌の芸術性」か「バーチャル体験」かの二択ではなく、その両方を求めているのです。**
+この2つを並べて眺めると、2027年に向かうK-POPライブ市場の最も重要な現実が見えてきます。**観客は「生身の歌唱芸術」と「バーチャルなスペクタクル」のどちらか一方を選んでいるのではなく、その両方を求めているのです。**
 
-## 1. 揺るぎない生ボーカルの芸術性
+## 1. 揺るぎない「生ボーカル」の権威と普遍性
 
-テヨンの『F.L.Y.』ツアーは、どれほど演出技術が進化しても変わらない真理を証明しています。世代を超えて響く圧倒的な歌唱力と表現力は、K-POPの魂そのものです。
+テヨンの『F.L.Y.』ツアーが示すのは、どれほど技術が進歩してもアルゴリズムでは代替できない真理です。世代を超えて響く揺るぎない歌唱力と感情の伝達力は、いつの時代もコンサートホールを満席にします。巨大なLEDスクリーンや同期トラックが主流となった現代において、たった一音で数千人の観客を息をのませるベテラン・ソロイストの存在は、K-POPの感情的な核そのものです。
 
-## 2. 欧州大型アリーナへ進出するバーチャルIP
+## 2. 欧州の大型アリーナへ進出するバーチャルIP
 
-一方でHUNTR/Xが英国の大型アリーナを含む2027年『GOLDEN』ツアーを実現させたことは、**クロスメディアK-POP IPの新たな到達点**です。アニメと音楽、そしてライブ体験の境界が溶け合い、新たな観客層がアリーナへ集結しています。
+同時に、HUNTR/Xが来年10月の英国主要アリーナ公演を組み込んだ2027年『GOLDEN』ワールドツアーを打ち出したことは、**クロスメディアK-POP IPにおける歴史的な転換点**といえます。アニメーションの物語世界から生まれたバーチャルアーティストが、いまや従来のチャート上位アーティストと同じ大型アリーナブランドへと成長し、K-POPファンに加えてアニメファンやゲーム層までも同じ会場へ引き寄せています。
 
-2027年に向けて、K-POPのコンサートは「ひとつの型」を超え、生身の感動から次世代の没入型ショーまで自在に広げる唯一無二のエコシステムへと進化しています。
+## ひとつの生態系、無限のライブフォーマット
+
+- **生身のプレミアム体験**：ソウルをはじめとするホールで味わう濃密なソロ・バラードの極致
+- **次世代バーチャル体験**：ロンドンなどの欧州大型アリーナで展開されるホログラムや没入型ショー
+
+2027年を迎えるK-POPの公演産業は、もはや単一のテンプレートに収まりません。コンサートとは何かをひとつの定義に閉じ込めない多様性こそが、この市場を広げ続ける最大の推進力となっています。
 
 <!-- es -->
 

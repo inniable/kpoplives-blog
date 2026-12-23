@@ -82,7 +82,7 @@ For years, Seoul led the way in turning fandom into experiential travel—linkin
 - **Frictionless fan logistics:** Official tourism guides bridge the gap between stadium transit and neighborhood exploration, encouraging concertgoers to extend a two-night concert trip into a five-day cultural vacation.
 - **Regional competition:** As cities from Singapore and Bangkok to Jakarta and Osaka actively court marquee K-Pop dates, live music has become one of Asia's sharpest soft-power tourism tools.
 
-In late 2026, a K-Pop stadium tour doesn't just sell out seats—it temporarily redesigns the skyline of the host city itself.
+In late 2026, a K-Pop stadium tour doesn't just sell out seats, it temporarily redesigns the skyline of the host city itself.
 
 <!-- ko -->
 

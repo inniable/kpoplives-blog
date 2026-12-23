@@ -72,7 +72,7 @@ South Korea's longest-running music awards ceremony is setting its sights on **V
 
 ### Day 1 & Day 2 Highlights
 
-- **Opening Night (Day 1):** Breakout rookie powerhouse **CORTIS**—riding a historic autumn that combined a Billboard 200 charting EP (*GREENGREEN*) with Song of the Year at the 2026 MAMA Awards—joins fan-favorite **ZEROBASEONE** to anchor the opening ceremony.
+- **Opening Night (Day 1):** Breakout rookie powerhouse **CORTIS**—riding a historic autumn that combined a Billboard 200 charting EP (*GREENGREEN*) with Song of the Year at the 2026 MAMA Awards, joins fan-favorite **ZEROBASEONE** to anchor the opening ceremony.
 - **Night Two (Day 2):** **TOMORROW X TOGETHER's Yeonjun**, fresh off claiming Best Male Artist at the 2026 MAMA Awards in Osaka, will command the Hanoi stage with a dedicated solo performance.
 
 ### Why Hanoi Matters for K-Pop's 2027 Strategy

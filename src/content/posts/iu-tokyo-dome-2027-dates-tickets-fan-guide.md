@@ -62,7 +62,7 @@ faqsEs:
     a: "Todavía no. Hasta diciembre de 2026 no se han anunciado las fechas oficiales de preventa ni venta general en Japón."
 sources:
   - label: "The Korea Herald — IU to headline Tokyo Dome on April 7–8, 2027"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "IU Official YouTube Channel"
     url: "https://www.youtube.com/@dlwlrma"
 ---

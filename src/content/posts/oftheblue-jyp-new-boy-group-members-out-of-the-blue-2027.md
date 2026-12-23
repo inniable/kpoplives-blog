@@ -66,7 +66,7 @@ sources:
   - label: "Kprofiles — oftheblue (oblu) Members Profile & Debut Details"
     url: "https://kprofiles.com/"
   - label: "MK — JYP SQU4D pre-debut boy group oftheblue 'Aerotherapy'"
-    url: "https://www.mk.co.kr/"
+    url: "https://www.mk.co.kr/news/culture/"
 ---
 
 As K-Pop's 5th-generation boy group race heats up for 2027, **JYP Entertainment's SQU4D division**—the creative team behind [NMIXX](/posts/exo-kase-waking-up-the-city-nmixx-japan-best-december-2026/)—is preparing to launch its newest act: **oftheblue** (오브더블루, shortened **oblu**).
@@ -83,10 +83,10 @@ As K-Pop's 5th-generation boy group race heats up for 2027, **JYP Entertainment'
 
 ## Meet the 4 Members of oftheblue
 
-1. **Jayden** (제이든 — Kim Jun Won, Korean-American)
-2. **Shane** (쉐인 — Australian)
-3. **Cha Minjoon** (차민준 — Korean)
-4. **Kang Ian** (강이안 — Korean, youngest/maknae)
+1. **Jayden** (제이든, Kim Jun Won, Korean-American)
+2. **Shane** (쉐인, Australian)
+3. **Cha Minjoon** (차민준, Korean)
+4. **Kang Ian** (강이안, Korean, youngest/maknae)
 
 ## Meaning Behind the Name & Early-2027 Rookie Landscape
 
@@ -117,25 +117,30 @@ Inspired by the idiom *"out of the blue"* (an unexpected discovery) paired with 
 
 <!-- jp -->
 
-2027年の第5世代ボーイズグループ新時代へ向けて、[NMIXX](/jp/posts/exo-kase-waking-up-the-city-nmixx-japan-best-december-2026/)を擁する**JYPエンターテインメント SQU4D本部**から新4人組グループ**oftheblue（オブザブルー／略称oblu）**が誕生します。
+2027年の幕開けとともに第5世代ボーイズグループの競争が本格化するなか、[NMIXX](/jp/posts/exo-kase-waking-up-the-city-nmixx-japan-best-december-2026/)を手がける**JYPエンターテインメント SQU4D本部**から、新たな4人組ボーイズグループ**oftheblue（オブザブルー／略称：oblu）**が誕生します。2026年11月11日にプレデビュー曲「Aerotherapy（韓国語題：풍선인간）」を公開したのに続き、2027年1月11日に正式デビューを迎えます。
 
 ## oftheblue デビュー基本情報
 
-| 項目 | 詳細 |
+| 項目 | 確定情報 |
 | :--- | :--- |
 | **グループ名** | oftheblue（略称：oblu） |
-| **所属本部** | JYPエンターテインメント（SQU4D） |
+| **所属事務所 / 本部** | JYPエンターテインメント（SQU4D） |
 | **正式デビュー日** | 2027年1月11日 |
-| **デビュー作** | 1stミニアルバム『out of the blue』 |
-| **プレデビュー曲** | 「Aerotherapy」（2026年11月11日公開） |
+| **デビューアルバム** | 1stミニアルバム（EP）『out of the blue』 |
+| **プレデビューシングル** | 「Aerotherapy」（2026年11月11日リリース） |
 
-## メンバー4名一覧
-1. **ジェイデン（Jayden）** — キム・ジュンウォン（韓国系アメリカ人）
+## oftheblue メンバー4名のプロフィール
+
+1. **ジェイデン（Jayden）** — 本名キム・ジュンウォン（Kim Jun Won）、韓国系アメリカ人
 2. **シェイン（Shane）** — オーストラリア出身
-3. **チャ・ミンジュン（Cha Minjoon）** — 韓国
-4. **カン・イアン（Kang Ian）** — 韓国（マンネ）
+3. **チャ・ミンジュン（Cha Minjoon）** — 韓国出身
+4. **カン・イアン（Kang Ian）** — 韓国出身（グループ最年少・マンネ）
 
-思いがけない発見を意味する *"out of the blue"* と青春・無限の可能性を示す *"blue"* に由来するグループ名通り、グローバル対応力を持つ4名が2027年1月の注目新人として始動します。
+## グループ名の意味と2027年1月の新人戦線
+
+グループ名の**oftheblue**は、「思いがけない発見」を意味する英語の慣用句*"out of the blue"*と、青春や無限の可能性を象徴する*"blue"*を組み合わせたものです。その名が示す通り、SQU4Dは韓国・アメリカ・オーストラリアという多様なバックグラウンドとバイリンガル対応力を備えた4名を集め、デビュー初日からグローバルなファンと直接つながれる体制を整えています。
+
+2027年1月初旬にはSMエンターテインメントからも練習生チームSMTR25を軸とした新ボーイズグループのデビューが予定されており、新年早々から大型新人同士の競演が繰り広げられる見通しです。独自のカラーを掲げるoftheblueが1stミニアルバム『out of the blue』でどのような第一歩を刻むのか、2027年のK-POPシーンにおける見どころのひとつとなっています。
 
 <!-- es -->
 

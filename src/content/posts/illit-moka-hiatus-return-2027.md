@@ -71,9 +71,9 @@ faqsEs:
     a: "No de golpe. Belift Lab aclaró que su participación será flexible y aumentará de forma progresiva según su estado de salud."
 sources:
   - label: "The Korea Times — ILLIT's Moka announces gradual return after 5-month hiatus"
-    url: "https://www.koreatimes.co.kr/"
+    url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "Soompi — Belift Lab official statement on ILLIT Moka's gradual resumption of activities"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "Weverse — ILLIT Official Community Notice"
     url: "https://weverse.io/"
 ---

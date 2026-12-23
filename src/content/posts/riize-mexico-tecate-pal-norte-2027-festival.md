@@ -63,7 +63,7 @@ faqsEs:
     a: "Porque RIIZE es el único acto K-Pop en el cartel principal de uno de los festivales más grandes de América Latina."
 sources:
   - label: "The Korea Herald — RIIZE confirmed for Mexico's Tecate Pa'l Norte 2027"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "SMTOWN Official YouTube — RIIZE 'Get A Guitar' MV"
     url: "https://www.youtube.com/watch?v=iUw3LPM7OBU"
 ---

@@ -97,7 +97,7 @@ Named after the Korean word *pajang* (파장 — meaning wave or ripple), `<TY T
 
 ## 2. Seoul Ticketing Timeline & Prices (Ticketlink)
 
-If you are flying into Seoul for the opening weekend, do not wait until the general sale—both nights are at Olympic Park's **Ticketlink Live Arena** (Handball Gymnasium), an intimate venue where fanclub presales routinely absorb prime floor and lower-bowl inventory.
+If you are flying into Seoul for the opening weekend, do not wait until the general sale, both nights are at Olympic Park's **Ticketlink Live Arena** (Handball Gymnasium), an intimate venue where fanclub presales routinely absorb prime floor and lower-bowl inventory.
 
 | Step / Tier | Schedule (KST) / Price | Key Requirement |
 | :--- | :--- | :--- |
@@ -112,12 +112,12 @@ If you are flying into Seoul for the opening weekend, do not wait until the gene
 ## 3. Practical Tips for Global & Japan Fans
 
 1. **Finish Passport Verification Early:** Ticketlink Global enforces strict passport-based identity checks during the verification window. Leaving verification until 7:30 PM on December 22 risks missing the 8:00 PM presale queue.
-2. **Watch the Yokohama Arena Window:** Ending the tour with **two nights at Yokohama Arena (April 23–24)**—right inside Japan's spring Golden Week lead-up—positions Japan as the tour's largest-capacity finale. Expect Japanese fanclub lottery announcements on `nct-jp.net` shortly after the Seoul sale settles.
+2. **Watch the Yokohama Arena Window:** Ending the tour with **two nights at Yokohama Arena (April 23–24)**, right inside Japan's spring Golden Week lead-up, positions Japan as the tour's largest-capacity finale. Expect Japanese fanclub lottery announcements on `nct-jp.net` shortly after the Seoul sale settles.
 3. **Album Timing:** With SM Entertainment confirming a **new solo album in 1H 2027**, Seoul (Feb) and Yokohama (Apr) sit on either side of a prime Q1/Q2 release window, making unreleased track previews on tour a realistic possibility.
 
 ## INNIS's Take: Why Soloist Taeyong Matters in 2027
 
-Since returning from the Navy in December 2025, Taeyong has wasted zero time proving he doesn't need to wait on full-group cycles to command arenas. Packing a 10,000-plus-seat **Yokohama Arena** for two consecutive nights on a solo run—while simultaneously pre-announcing a follow-up album to *WYLD*—puts him in rare K-Pop company alongside SM's top solo touring mainstays. Still, the tight gap between the **December 17 announcement** and **December 21–22 Seoul presales** gives international fans barely five days to lock flights and passport verification. For overseas NCTzens who can't swing February in Seoul, **Yokohama (April 23–24)** looks like the strategic sweet spot with bigger capacity and potential new-album stages already in the setlist.
+Since returning from the Navy in December 2025, Taeyong has wasted zero time proving he doesn't need to wait on full-group cycles to command arenas. Packing a 10,000-plus-seat **Yokohama Arena** for two consecutive nights on a solo run, while simultaneously pre-announcing a follow-up album to *WYLD*, puts him in rare K-Pop company alongside SM's top solo touring mainstays. Still, the tight gap between the **December 17 announcement** and **December 21–22 Seoul presales** gives international fans barely five days to lock flights and passport verification. For overseas NCTzens who can't swing February in Seoul, **Yokohama (April 23–24)** looks like the strategic sweet spot with bigger capacity and potential new-album stages already in the setlist.
 
 <!-- ko -->
 

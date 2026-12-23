@@ -67,11 +67,11 @@ faqsEs:
     a: "Minho de SHINee, Karina de aespa y Dohoon de TWS."
 sources:
   - label: "MBC / iMBC — 2026 MBC Gayo Daejejeon 'SHOUT OUT' Official Announcement"
-    url: "https://www.imbc.com/"
+    url: "https://enews.imbc.com/News/List/1"
   - label: "Muniverse — MBC Global K-Pop Live Streaming Platform"
     url: "https://www.mbc.co.kr/"
   - label: "Maeil Business Newspaper / TopStarNews — 2026 MBC Gayo Daejejeon MC Lineup"
-    url: "https://www.mk.co.kr/"
+    url: "https://www.mk.co.kr/news/culture/"
 ---
 
 Two weeks before New Year's Eve, MBC just locked in one of the smartest hosting trios of the entire 2026 awards season—bridging **2nd-generation veteran stability (SHINee's Minho)**, **4th-generation headline star power (aespa's Karina)**, and **5th-generation live-show agility (TWS's Dohoon)** on a single December 31 stage.
@@ -93,8 +93,8 @@ While [KBS split its calendar between Tokyo's National Stadium and Seoul's KBS A
 ## 2. Why This 3-MC Combination Matters
 
 - **Minho (SHINee) — 4th Consecutive Year (5th Overall):** Minho becomes the first male idol to anchor the MBC Gayo Daejejeon four years straight. On a four-hour live New Year's Eve broadcast where timing has to hit 00:00:00 on the nose, his calm pacing is MBC's biggest insurance policy.
-- **Karina (aespa) — First Year-End Main MC Role:** After dominating 2025–2026 charts and global fashion campaigns, Karina steps into her first year-end network festival main host slot—instantly giving MBC's broadcast mainstream visual gravity across Korea, Japan, and global social feeds.
-- **Dohoon (TWS) — Live-Show Continuity:** Fresh off hosting duties on *Show! Music Core*, Dohoon represents MBC's 5th-generation bridge and keeps the MC booth connected to the younger fandoms driving live streaming numbers.
+- **Karina (aespa), First Year-End Main MC Role:** After dominating 2025–2026 charts and global fashion campaigns, Karina steps into her first year-end network festival main host slot, instantly giving MBC's broadcast mainstream visual gravity across Korea, Japan, and global social feeds.
+- **Dohoon (TWS), Live-Show Continuity:** Fresh off hosting duties on *Show! Music Core*, Dohoon represents MBC's 5th-generation bridge and keeps the MC booth connected to the younger fandoms driving live streaming numbers.
 
 ## 3. Official Full 37-Act Lineup (Updated Dec 14)
 
@@ -115,7 +115,7 @@ MBC's 2026 theme, **`SHOUT OUT`**, centers on artists openly paying tribute to t
 
 ## 5. INNIS's Take: Studio Scale, Midnight Monopoly
 
-Let's be honest about the trade-off: unlike SBS's two-day KINTEX mega-festival or KBS's Tokyo National Stadium edition, MBC keeps its December 31 broadcast inside its Ilsan and Sangam studios. You won't get 50,000-seat stadium acoustics—**but you get something broadcast TV still does better than any arena: tightly directed collaboration stages and the shared cultural ritual of ringing in 2027 together at midnight.** Putting Karina next to four-year anchor Minho signals that MBC isn't conceding year-end buzz to bigger venues. Now the real test is whether the upcoming performer lineup backs up the `SHOUT OUT` tribute promise with genuine live surprises rather than safe cover medleys.
+Let's be honest about the trade-off: unlike SBS's two-day KINTEX mega-festival or KBS's Tokyo National Stadium edition, MBC keeps its December 31 broadcast inside its Ilsan and Sangam studios. You won't get 50,000-seat stadium acoustics, **but you get something broadcast TV still does better than any arena: tightly directed collaboration stages and the shared cultural ritual of ringing in 2027 together at midnight.** Putting Karina next to four-year anchor Minho signals that MBC isn't conceding year-end buzz to bigger venues. Now the real test is whether the upcoming performer lineup backs up the `SHOUT OUT` tribute promise with genuine live surprises rather than safe cover medleys.
 
 <!-- ko -->
 

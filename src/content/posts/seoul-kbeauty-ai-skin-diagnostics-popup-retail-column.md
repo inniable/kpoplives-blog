@@ -63,7 +63,7 @@ faqsEs:
     a: "Porque convierte una tienda en una experiencia cultural compartible en redes que une fandom y cuidado personal."
 sources:
   - label: "Visit Seoul — Experiential K-Beauty & K-Content Tourism Programs"
-    url: "https://english.visitseoul.net/"
+    url: "https://english.visitseoul.net/events"
   - label: "Korea.net Official YouTube — Olive Young K-Beauty Review"
     url: "https://www.youtube.com/watch?v=SxVtaeAj-8A"
 ---
@@ -79,7 +79,7 @@ Today's international Gen-Z visitors—many arriving in Seoul for K-Pop concerts
 What supercharges this retail revolution is its seamless fusion with K-Pop fandom culture:
 
 - **Fandom meets fragrance & skincare:** Localized Seongsu pop-ups connected to acts like ENHYPEN, ATEEZ, Stray Kids, and top luxury-beauty ambassadors turn product launches into photo-ready cultural events.
-- **Short-form amplification:** Every AI skin score card, custom shade palette, and limited-edition charm becomes instant TikTok and Instagram Reels content—driving global e-commerce orders weeks after the flight home.
+- **Short-form amplification:** Every AI skin score card, custom shade palette, and limited-edition charm becomes instant TikTok and Instagram Reels content, driving global e-commerce orders weeks after the flight home.
 
 By turning physical stores into interactive laboratories of personal style, Seoul isn't just exporting cosmetics; it is exporting a new global blueprint for what brick-and-mortar retail can feel like in the streaming age.
 

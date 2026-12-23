@@ -68,9 +68,9 @@ faqsEs:
     a: "TWICE recaudó 183,9 millones de dólares (n.º 2 en K-Pop) y SEVENTEEN alcanzó 92,4 millones de dólares (n.º 3)."
 sources:
   - label: "Billboard — 2026 Year-End Boxscore Charts"
-    url: "https://www.billboard.com/"
+    url: "https://www.billboard.com/t/k-pop/"
   - label: "Manila Bulletin / Maeil Business Newspaper — 2026 K-Pop Tour Grosses Breakdown"
-    url: "https://www.mk.co.kr/"
+    url: "https://www.mk.co.kr/news/culture/"
   - label: "AsiaOne — BTS ARIRANG World Tour Kuala Lumpur Weekend (Dec 12–13, 2026)"
     url: "https://www.asiaone.com/"
 ---
@@ -103,7 +103,7 @@ Leading the entire global music industry—not just K-Pop—**BTS** grossed **ov
 What makes the 2026 Boxscore Top 10 truly remarkable is its **three-generation spread**:
 - **2nd-Gen Royalty:** Both **BIGBANG** as a group and **G-Dragon** as a soloist landed inside K-Pop's Top 10, proving that iconic catalog acts can command stadium economics twenty years post-debut.
 - **3rd-Gen Titans:** **TWICE ($183.9M)** and **SEVENTEEN ($92.4M)** anchored the podium with massive stadium footprints across Asia, North America, and Japan (see our [TWICE Oricon & Billboard Top Tours roundup](/posts/twice-oricon-billboard-top-tours-ateez-japan-single-tws-hearts2hearts-riaj-december-2026/)).
-- **4th-Gen Core:** **TXT, ENHYPEN, Stray Kids, LE SSERAFIM, and IVE** confirmed that the next wave of K-Pop is no longer reliant solely on album sales—it is a multi-hundred-million-dollar live touring engine (analyzed further in our [2026–2027 Japan Dome & Stadium Rush Column](/posts/2026-2027-kpop-japan-dome-stadium-rush-ticket-prices-column/)).
+- **4th-Gen Core:** **TXT, ENHYPEN, Stray Kids, LE SSERAFIM, and IVE** confirmed that the next wave of K-Pop is no longer reliant solely on album sales, it is a multi-hundred-million-dollar live touring engine (analyzed further in our [2026–2027 Japan Dome & Stadium Rush Column](/posts/2026-2027-kpop-japan-dome-stadium-rush-ticket-prices-column/)).
 
 <!-- ko -->
 

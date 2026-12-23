@@ -81,7 +81,7 @@ sources:
 
 **Six cities across Asia down, four Japanese live houses to go—and for fans chasing `WHO DAT GIRL? in JAPAN`, the December lottery window just turned a corner.** Two days after Japanese playguide lottery results began rolling out on **December 19**, **izna** enters the winter break with a completed six-city Asian debut tour (wrapping in Kuala Lumpur on December 5) and a clean March 2027 sprint across **Fukuoka, Tokyo, Nagoya, and Osaka**.
 
-Instead of rushing straight into 15,000-seat arenas on hype alone, WAKEONE and Sony Music Labels booked the six-member *I-LAND 2* group—**Mai, Bang Jeemin, Koko, Ryu Sarang, Choi Jungeun, and Jeong Saebi**—into classic **2,000–2,900 capacity Zepp venues**. That scale makes every standing floor ticket fierce competition—and makes knowing the exact schedule, pricing rules, and setlist essential before general/residual seat announcements drop.
+Instead of rushing straight into 15,000-seat arenas on hype alone, WAKEONE and Sony Music Labels booked the six-member *I-LAND 2* group—**Mai, Bang Jeemin, Koko, Ryu Sarang, Choi Jungeun, and Jeong Saebi**, into classic **2,000–2,900 capacity Zepp venues**. That scale makes every standing floor ticket fierce competition, and makes knowing the exact schedule, pricing rules, and setlist essential before general/residual seat announcements drop.
 
 ## 1. 2027 Japan Zepp Tour Schedule (`WHO DAT GIRL? in JAPAN`)
 
@@ -121,11 +121,11 @@ Across that run, the core **18-song setlist** blended their 2024–2025 foundati
 * **Main Set:** *Intro* → **IZNA** → **Mamma Mia** → **FAKE IT** → **R.I.P.** → **SASS** → **ROCK, PAPER, SCISSORS** → **BEEP** → **DRIP** → **In the Rain** → **INFINITY** → **Kissing You** → **Illusion** → **Supercrush** → **Racecar** → **SIGN** → **METRONOME**
 * **Encore:** **IWALY (Remain in Love)**
 
-For the March 2027 Japanese leg, expect Japanese versions of **"IZNA," "SIGN," and "Mamma Mia"** plus original Japanese tracks **"DUMB HOT!"** and **"HEADACHE"** from September 2026's Sony Music Labels debut EP ***HANDLE WITH CARE***—which peaked at **#4 on Oricon Weekly** and logged **18,912 copies (#15 Monthly)** in September 2026.
+For the March 2027 Japanese leg, expect Japanese versions of **"IZNA," "SIGN," and "Mamma Mia"** plus original Japanese tracks **"DUMB HOT!"** and **"HEADACHE"** from September 2026's Sony Music Labels debut EP ***HANDLE WITH CARE***, which peaked at **#4 on Oricon Weekly** and logged **18,912 copies (#15 Monthly)** in September 2026.
 
 ## INNIS's Take: Why Zepp Live Houses Are Smarter Than a Premature Arena Jump
 
-In an era when rookie K-Pop groups routinely paper half-empty arenas just to claim "arena tour" headlines, izna's four-city Zepp booking looks refreshingly disciplined. Selling roughly 10,000 total standing/balcony tickets across Fukuoka, Haneda, Nagoya, and Namba—backed by two Japanese members (**Mai** and **Koko**) and an established Sony Music Japan debut (*HANDLE WITH CARE*)—guarantees packed rooms, intense live-house acoustics, and real word-of-mouth momentum. If those four March nights sell clean through general release, izna won't need manufactured scale headlines: the jump to 8,000–10,000-seat Japanese arenas in late 2027 will happen on actual ticket demand.
+In an era when rookie K-Pop groups routinely paper half-empty arenas just to claim "arena tour" headlines, izna's four-city Zepp booking looks refreshingly disciplined. Selling roughly 10,000 total standing/balcony tickets across Fukuoka, Haneda, Nagoya, and Namba, backed by two Japanese members (**Mai** and **Koko**) and an established Sony Music Japan debut (*HANDLE WITH CARE*), guarantees packed rooms, intense live-house acoustics, and real word-of-mouth momentum. If those four March nights sell clean through general release, izna won't need manufactured scale headlines: the jump to 8,000–10,000-seat Japanese arenas in late 2027 will happen on actual ticket demand.
 
 <!-- ko -->
 

@@ -63,9 +63,9 @@ faqsEs:
     a: "Finalistas como Mombrimz, Nokinok y Peach Truck Hijackers, junto a bandas emergentes como AIWEO, OAH! y Catch The Young."
 sources:
   - label: "Top Star News — EBS Space Empathy '2026 Hello Rookie' Grand Finals at Blue Square"
-    url: "https://www.topstarnews.net/"
+    url: "https://www.topstarnews.net/news/articleList.html?sc_section_code=S1N1"
   - label: "Chosun Ilbo — KMLIA Kindy Lounge spotlights rookie bands AIWEO, OAH!, and Catch The Young"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 Walk into Seoul's Blue Square or a basement club in Hongdae this November, and you'll hear a sound that rarely fits inside a 15-second dance challenge: distorted tube amps, live drum kits, and original songwriting played without a backing track. While global headlines rightly celebrate stadium K-Pop, South Korea is quietly experiencing a formidable **live-band renaissance**.
@@ -84,7 +84,7 @@ What makes the 2026 wave different from earlier indie booms is its **institution
 
 ### Why Global K-Pop Fans Should Pay Attention
 
-As Western and Asian Gen-Z listeners increasingly gravitate toward live instrumentation—fueled by the festival crossover success of Korean bands over the past two years—today's Hongdae and Hello Rookie alumni are tomorrow's international festival headliners. A K-Music ecosystem that nurtures both synchronized stadium pop and sweaty club rock isn't just culturally richer; it is far more future-proof.
+As Western and Asian Gen-Z listeners increasingly gravitate toward live instrumentation, fueled by the festival crossover success of Korean bands over the past two years, today's Hongdae and Hello Rookie alumni are tomorrow's international festival headliners. A K-Music ecosystem that nurtures both synchronized stadium pop and sweaty club rock isn't just culturally richer; it is far more future-proof.
 
 <!-- ko -->
 
@@ -108,19 +108,25 @@ As Western and Asian Gen-Z listeners increasingly gravitate toward live instrume
 
 <!-- jp -->
 
-2026年11月、ソウルのブルースクエアや弘大（ホンデ）のライブハウスでは、15秒のショート動画では伝えきれない生演奏の熱気が渦巻いています。アイドルポップと並び、韓国音楽界では確かな**「K-バンド・ルネサンス」**が進行中です。
+2026年11月、ソウルのブルースクエアや弘大（ホンデ）の地下ライブハウスに足を踏み入れると、15秒のショート動画では伝えきれない生音の熱気が渦巻いています。歪んだチューブアンプのギター、生ドラムのビート、そしてMRに頼らないオリジナル楽曲の演奏。スタジアムを沸かせるK-POPと並行し、韓国では今、確かな**「K-バンド・ルネサンス」**が花開いています。
 
-### 2,000組超の頂点：2026 EBS『ハロールーキー』
+## 2,000組超の頂点：2026 EBS『ハロールーキー』
 
-11月20日に開催された**EBS『スペース共感』2026ハロールーキー決勝**は、**2,000組以上の応募**から選ばれた新鋭バンド（Mombrimz、Nokinok、Peach Truck Hijackersなど）が激突し、韓国インディーズ・ロックの層の厚さを改めて示しました。
+11月20日、ソウル・ブルースクエアのウリWONバンキングホールで開催された**EBS『スペース共感』2026ハロールーキー決勝**は、韓国インディーズ・シーンの現在地を凝縮した舞台となりました。
 
-### ライブハウスから単独ホールへつながる育成の梯子
+韓国のインディーズ発掘番組として高い権威を持つ同企画には、今年**2,000組を超える応募**が殺到。厳しい予選を勝ち抜いた**Mombrimz**、**Nokinok**、**Peach Truck Hijackers**といったファイナリストたちは、韓国のアンダーグラウンド・ロックやオルタナティブ音楽の層がここ10年で最も厚く、表現の幅を広げていることをステージで証明しました。
 
-- **AIWEO:** 全メンバーが作詞・作曲を手掛ける自主制作バンドとして注目され、初の単独コンサート『BE MY HUG』を実現。
-- **OAH!:** 弘大の老舗ライブハウスなどで地道にファンを増やす実力派。
-- **Catch The Young:** 中堅レーベルのバックアップと確かな演奏力で大型フェスへ進出。
+## ライブハウスから単独ホールへつながる育成の梯子
 
-生バンドサウンドへの世界的需要が高まる中、韓国インディーズの充実ぶりはKミュージック全体の未来をより強固なものにしています。
+2026年のバンド勢の躍進が一過性の流行にとどまらない背景には、インディーズ・レーベル、業界団体、公共放送が連携してライブハウスの熱量を本格的なキャリアへと橋渡しする仕組みがあります。
+
+- **AIWEO（Mound Media / Authentic）：** 韓国音楽レーベル産業協会（KMLIA）の『Kindie Lounge』でも紹介された自主制作バンド。メンバー全員が作詞・作曲に携わる制作力を武器に、YES24ワンダーロックホールでの初単独コンサート『BE MY HUG』を実現しました。
+- **OAH!（Your Summer）：** 弘大の老舗ライブハウス「クラブ・フリーバード（Club Freebird）」をはじめとする草の根のライブサーキットで観客と直接向き合い、口コミで支持を広げています。
+- **Catch The Young（Evermore Entertainment）：** 中堅レーベルのバックアップと確かな演奏力を組み合わせ、新村洞文化祭など開かれた都市型フェスティバルへと活躍の場を広げています。
+
+## 世界のリスナーが韓国インディーズに目を向ける理由
+
+この2年間で韓国バンドが海外フェスの枠を広げたこともあり、欧米やアジアのZ世代の間では生楽器によるライブ体験への関心が一段と高まっています。弘大の地下室やハロールーキーの舞台で鍛えられたバンドたちが、近い将来、国際フェスティバルのメインステージを飾る日も遠くありません。アイドルとバンドが並び立つことで、韓国音楽シーンの未来はより豊かな厚みを得ています。
 
 <!-- es -->
 

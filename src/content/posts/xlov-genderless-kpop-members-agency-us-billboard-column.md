@@ -84,11 +84,11 @@ faqsEs:
     a: "Aunque al principio hubo sorpresa y burlas en foros por su estética y coreografías con voguing, su sólido directo y la convicción artística de Wumuti revirtieron la opinión pública hacia el reconocimiento."
 sources:
   - label: "The Chosun Ilbo — XLOV Enters Billboard Charts With 'i=!' Amid Sold-Out North America Tour"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "Korea JoongAng Daily — Genderless K-Pop Group XLOV & Agency Profile"
-    url: "https://koreajoongangdaily.joins.com/"
+    url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "Maeil Business Newspaper (MK) — Wumuti on XLOV's Genderless Identity & Stage Conviction"
-    url: "https://www.mk.co.kr/"
+    url: "https://www.mk.co.kr/news/culture/"
   - label: "XLOV Official YouTube — 'Hush' Dance Practice"
     url: "https://www.youtube.com/watch?v=hfDrBfGmzqo"
 ---
@@ -125,17 +125,17 @@ In an industry where mid-size agencies often try to mimic Big Four templates on 
 XLOV's American breakthrough did not start with a major U.S. label joint venture or late-night talk show slot. Instead, they executed a **tour-first, grassroots-to-chart strategy**:
 
 1. **Latin America First (`XLOV 2026 LATAM TOUR`):** Before targeting major U.S. arenas, XLOV cultivated passionate live audiences across Latin America, testing stage stamina and building viral performance clips among Spanish- and Portuguese-speaking fans.
-2. **Sold-Out North America Expansion (`XLOV NORTH AMERICA TOUR 2026`):** Launching **December 3, 2026 in Miami**, the tour rapidly sold out early stops across **Miami, New York, Chicago, Dallas, and Los Angeles**—forcing organizers to **add extra shows in Chicago and LA** alongside Canadian dates.
+2. **Sold-Out North America Expansion (`XLOV NORTH AMERICA TOUR 2026`):** Launching **December 3, 2026 in Miami**, the tour rapidly sold out early stops across **Miami, New York, Chicago, Dallas, and Los Angeles**, forcing organizers to **add extra shows in Chicago and LA** alongside Canadian dates.
 3. **Physical & Digital Conversion (`[i=!]`):** That tour demand converted directly into album purchases when 3rd mini-album ***[i=!]*** dropped on October 28, 2026, sending the group onto **Billboard World Albums (#7)** and **Top Album Sales (#22)** for the first time since debut.
 
 ---
 
 ## 4. How Korea Reacted: From Early Mockery to "A Genre of Its Own"
 
-In South Korea—where mainstream idol boy groups still face rigid expectations around masculinity—XLOV's early 2025 debut was not met with instant universal applause.
+In South Korea, where mainstream idol boy groups still face rigid expectations around masculinity, XLOV's early 2025 debut was not met with instant universal applause.
 
 - **Initial Friction:** Bold styling choices (hair extensions, nail art, androgenous couture, and choreography incorporating voguing and twerking) triggered surprise and pockets of mockery on Korean online forums.
-- **Wumuti's Unflinching Response:** At comeback showcases, leader Wumuti addressed critics head-on, stating that the group knew from day one their path would provoke shock and negative reactions—adding that *"surprise is natural when encountering something new,"* and vowing to *"prove it on stage until shock turns into love."*
+- **Wumuti's Unflinching Response:** At comeback showcases, leader Wumuti addressed critics head-on, stating that the group knew from day one their path would provoke shock and negative reactions, adding that *"surprise is natural when encountering something new,"* and vowing to *"prove it on stage until shock turns into love."*
 - **The Cultural Reversal:** Over time, Korean netizens and music critics shifted focus from shock value to **execution**. Viral clips of Hyun and Wumuti's steady live vocals, Rui's contemporary-dance lines, and art-film music videos turned skeptics into supporters. Today, Korean commentary increasingly describes XLOV not as a marketing gimmick, but as ***"an artist team that built its own distinct genre."***
 
 <!-- ko -->

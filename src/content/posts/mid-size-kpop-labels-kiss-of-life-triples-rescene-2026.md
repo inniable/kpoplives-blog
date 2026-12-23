@@ -68,7 +68,7 @@ sources:
     url: "https://www.billboard.com/c/music/pop/k-pop/"
 ---
 
-For years, K-Pop's global narrative was framed almost exclusively around the **Big 4**—HYBE, SM, JYP, and YG. Yet scan the stages of November 2026's major year-end award ceremonies—from the **Korea Grand Music Awards (KGMA)** to the **Melon Music Awards (MMA)** and **Asia Artist Awards (AAA)**—and a different reality jumps off the screen.
+For years, K-Pop's global narrative was framed almost exclusively around the **Big 4**—HYBE, SM, JYP, and YG. Yet scan the stages of November 2026's major year-end award ceremonies—from the **Korea Grand Music Awards (KGMA)** to the **Melon Music Awards (MMA)** and **Asia Artist Awards (AAA)**, and a different reality jumps off the screen.
 
 Following the global stadium trail blazed by **ATEEZ** under **KQ Entertainment**, a new class of mid-size and independent labels is proving that **sharp creative identity can rival billion-dollar infrastructure**.
 
@@ -84,7 +84,7 @@ Following the global stadium trail blazed by **ATEEZ** under **KQ Entertainment*
 
 Big 4 labels excel at scale, but scale also brings committee-driven caution. Mid-size agencies can take **bolder aesthetic risks**. Whether it is Modhaus turning fans into active co-producers of tripleS's unit combinations, S2 letting Kiss of Life command stages with fearless live charisma, or The Muze crafting a signature sonic perfume around RESCENE, these labels thrive precisely because they refuse to blend in.
 
-In 2026, "mid-size miracle" is no longer an exception—it is the creative engine keeping K-Pop unpredictable.
+In 2026, "mid-size miracle" is no longer an exception, it is the creative engine keeping K-Pop unpredictable.
 
 <!-- ko -->
 
@@ -108,21 +108,25 @@ KQ엔터테인먼트의 **ATEEZ**가 열어젖힌 '중소기획사 글로벌 제
 
 <!-- jp -->
 
-長年にわたり世界のK-POPはHYBE・SM・JYP・YGの**「Big 4」**を中心に語られてきました。しかし2026年11月の**KGMA**や**MMA**、**AAA**といった主要年末アワードのラインナップを見渡すと、まったく新しい勢力図が浮かび上がります。
+長年にわたり、世界のK-POPはHYBE・SM・JYP・YGの**「Big 4」**を中心に語られてきました。しかし2026年11月の**コリア・グランド・ミュージック・アワード（KGMA）**や**メロン・ミュージック・アワード（MMA）**、**アジア・アーティスト・アワード（AAA）**といった主要年末アワードのラインナップを見渡すと、まったく異なる景色が広がっています。
 
-KQエンターテインメントの**ATEEZ**が切り拓いた独立系グローバル成功の道を受け継ぎ、今や**資本力ではなく明確なクリエイティブ哲学**で主流を射抜く中小レーベルが次々と台頭しています。
+KQエンターテインメントの**ATEEZ**が切り拓いた「中小事務所発のグローバル成功」という道筋を受け継ぎ、いまや**資本の規模ではなく、研ぎ澄まされた企画力と音楽的個性**で主流市場に食い込む中小・独立系レーベルが次々と存在感を示しています。
 
 ## Big 4の独占を揺るがす3つの成功モデル
 
 | グループ＆事務所 | 独自の強み | 2026年の到達点 |
 |---|---|---|
-| **Kiss of Life**（S2） | 圧倒的な生歌とR&Bポップの洗練、海外ツアー力 | 注目の新人から主要アワード常連のトップ層へ躍進 |
-| **tripleS**（MODHAUS） | ファン投票でユニットを生み出す分散型エコシステム | 極めて熱量の高いグローバルファンダムを確立 |
-| **RESCENE**（The Muze） | 感覚的な世界観と一貫したサウンドA&R | 年末アワードで存在感を放つ急成長ルーキー |
+| **Kiss of Life**（S2エンターテインメント） | 圧倒的な生歌と成熟したR&Bポップ、海外ツアー力 | 話題の新人から主要フェス・アワード常連のトップ層へ定着 |
+| **tripleS**（MODHAUS） | ファン投票でユニットと活動曲を決める分散型システム | 極めて熱量と忠誠心の高いグローバル参加型ファンダムを構築 |
+| **RESCENE**（The Muze） | 香りと感覚をテーマにした一貫したビジュアルとA&R | 年末アワードのステージやスペシャルMCとして急成長 |
+
+- **Kiss of Life（S2）**：正攻法のライブ力とR&Bポップの表現力で舞台を掌握し、海外ツアーを通じて確かな観客動員力を築き上げました。
+- **tripleS（MODHAUS）**：ファンを受動的な消費者にとどめず、ユニットや楽曲選定に関わる共創者へと変えた分散型エコシステムが強みです。
+- **RESCENE（The Muze）**：ドリームポップ基調のサウンドと香り・感覚に根ざした世界観を徹底し、第5世代のダークホースとして飛躍しました。
 
 ## ストリーミング時代に輝く「機動力」
 
-大手の強みが規模であるなら、中小レーベルの強みは**大胆な美学的実験**にあります。ファンを共創者へと変えたMODHAUS、真っ向勝負のライブ力で魅せるS2、独自の世界観を貫くThe Muze——2026年、「中小の奇跡」は例外ではなく、K-POPを最もスリリングに進化させる原動力となっています。
+大手事務所の強みは巨大なスケールにありますが、組織が大きいほど意思決定は慎重になりがちです。対して中小レーベルは、**大胆な美学的実験**を迷わず形にできる機動力を持っています。ファンを共同プロデューサーに迎えたMODHAUS、揺るぎない生歌唱で勝負するS2、独自の美意識を貫くThe Muze——2026年において「中小の奇跡」は例外的な出来事ではなく、K-POPの多様性と予測不能な面白さを支える確かな原動力となっています。
 
 <!-- es -->
 

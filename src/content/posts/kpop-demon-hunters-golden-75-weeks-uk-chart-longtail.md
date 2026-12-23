@@ -72,7 +72,7 @@ In traditional K-Pop chart cycles, even blockbuster singles often spike furiousl
 
 ### Why Story-Driven K-Pop IP Never Ages Out
 
-Nearly a year and a half after premiere—and right as the franchise appeared at New York's Macy's Thanksgiving Day Parade ahead of HUNTR/X's 2027 *GOLDEN* World Tour—*Golden*'s staying power reveals the economics of **long-tail streaming IP**:
+Nearly a year and a half after premiere, and right as the franchise appeared at New York's Macy's Thanksgiving Day Parade ahead of HUNTR/X's 2027 *GOLDEN* World Tour, *Golden*'s staying power reveals the economics of **long-tail streaming IP**:
 
 - **Continuous algorithmic onboarding:** Every week, new families and young viewers discover the film on Netflix and immediately add *"Golden"* to Spotify and Apple Music playlists.
 - **Zero promotion fatigue:** Unlike human idol cycles bound by four-week music-show schedules, animated storytelling keeps refreshing emotional context across generations.

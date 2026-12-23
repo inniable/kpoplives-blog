@@ -72,15 +72,15 @@ sources:
   - label: "KPOP LIVES — Pollstar 2026 Top 200 K-Pop 11 Acts Full Data Table"
     url: "https://kpoplives.net/posts/2026-pollstar-top-200-worldwide-kpop-tours-bts-twice-seventeen-boynextdoor/"
   - label: "YG Entertainment / Korea Herald / Chosun — 2026 Japan Dome & Tour Press Reports"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
 ---
 
 Every December, K-Pop fandom timelines fill up with viral concert attendance lists—usually stripped of dates, venue capacities, and reporting methodology. One post declares a single label has conquered the planet; another compares a rookie group's theater stop against a veteran's two-night dome residency as if both operated on the same playing field.
 
-If you want to understand how K-Pop's live touring economy *actually* worked in 2026—and where the money is flowing in 2027—you have to put **two completely different datasets side by side**:
+If you want to understand how K-Pop's live touring economy *actually* worked in 2026—and where the money is flowing in 2027, you have to put **two completely different datasets side by side**:
 
 1. **The Western-Reported Global Boxscore Engine:** Pollstar's official **2026 Year-End Top 200 Worldwide Top Touring Artists** (tracking November 13, 2025 through November 11, 2026), which recorded **$1,264,885,194 in gross ticket sales** and **7,279,631 tickets** across 11 K-Pop and HYBE-linked acts.
-2. **The Japanese Dome & Hall Ecosystem:** Verified 2026 local press reports from Osaka's **Kyocera Dome** and **Orix Theater**—a massive cash-flow market that Western boxscore spreadsheets routinely undercount.
+2. **The Japanese Dome & Hall Ecosystem:** Verified 2026 local press reports from Osaka's **Kyocera Dome** and **Orix Theater**, a massive cash-flow market that Western boxscore spreadsheets routinely undercount.
 
 When we break down Pollstar's 11 acts by Korea's **Big 4 (HYBE, JYP, YG, SM)** plus non-Big 4 standout **CUBE**, and cross-check the viral 2026 Osaka girl group figures against official press records, a far sharper, fairer, and more dramatic industry picture emerges.
 
@@ -103,22 +103,22 @@ Before jumping to conclusions about which agency "won" 2026, look at the exact d
 
 ### Three Structural Takeaways From the Big 4 Split
 
-First, **HYBE's dominance is no longer a "BTS-only" story.** Yes, **BTS** finished #1 on the entire planet with **$771,464,900** across 62 stadium dates (edging out #2 Bruno Mars at $769.17M and #3 The Weeknd at $514.16M). But strip BTS completely out of the spreadsheet and HYBE's remaining six touring acts—**SEVENTEEN ($76.04M), TXT ($50.19M), LE SSERAFIM ($44.21M), ENHYPEN ($38.25M), KATSEYE ($27.21M), and BOYNEXTDOOR ($19.39M)**—still combined for **$255,292,254** and **1,938,764 tickets** across 130 shows. That ex-BTS pipeline alone outgrossed JYP, YG, and CUBE combined.
+First, **HYBE's dominance is no longer a "BTS-only" story.** Yes, **BTS** finished #1 on the entire planet with **$771,464,900** across 62 stadium dates (edging out #2 Bruno Mars at $769.17M and #3 The Weeknd at $514.16M). But strip BTS completely out of the spreadsheet and HYBE's remaining six touring acts, **SEVENTEEN ($76.04M), TXT ($50.19M), LE SSERAFIM ($44.21M), ENHYPEN ($38.25M), KATSEYE ($27.21M), and BOYNEXTDOOR ($19.39M)**, still combined for **$255,292,254** and **1,938,764 tickets** across 130 shows. That ex-BTS pipeline alone outgrossed JYP, YG, and CUBE combined.
 
-Second, **JYP Entertainment is the undisputed #2 global touring powerhouse**, powered by two completely different stadium models. **TWICE** (#15 globally, **$157.28M**, **1,038,528 tickets** across 55 shows) remains the only K-Pop girl group in the 2026 "One Million Ticket Club," proving unmatched multi-continent durability. Meanwhile, **Stray Kids** (#85, **$34.66M**) needed **just 5 reported dates** to average **50,331 tickets and $6.93M per night**—second only to BTS in raw stadium crowd density.
+Second, **JYP Entertainment is the undisputed #2 global touring powerhouse**, powered by two completely different stadium models. **TWICE** (#15 globally, **$157.28M**, **1,038,528 tickets** across 55 shows) remains the only K-Pop girl group in the 2026 "One Million Ticket Club," proving unmatched multi-continent durability. Meanwhile, **Stray Kids** (#85, **$34.66M**) needed **just 5 reported dates** to average **50,331 tickets and $6.93M per night**, second only to BTS in raw stadium crowd density.
 
-Third, **do not misread YG (2.3%) or SM's exclusion as weak live draws.** **BLACKPINK** ranked #108 off **only 3 reported shows**, yet commanded K-Pop's highest average ticket price (**$213.03**) and **$9.73M per night**. Meanwhile, **SM Entertainment** is excluded from the Pollstar percentage split altogether because its Asian/Japanese dome dates were not reported to Pollstar—which brings us directly to the single biggest blind spot in global music journalism.
+Third, **do not misread YG (2.3%) or SM's exclusion as weak live draws.** **BLACKPINK** ranked #108 off **only 3 reported shows**, yet commanded K-Pop's highest average ticket price (**$213.03**) and **$9.73M per night**. Meanwhile, **SM Entertainment** is excluded from the Pollstar percentage split altogether because its Asian/Japanese dome dates were not reported to Pollstar, which brings us directly to the single biggest blind spot in global music journalism.
 
 ---
 
 ## 2. The Western Reporting Blind Spot: Why Pollstar Misses Half of K-Pop's Power
 
-Pollstar and Billboard Boxscore compile their year-end rankings primarily from **voluntary gross filings submitted by Western promoters** (Live Nation, AEG Presents, and major North American/European venue operators). Japanese concert promoters—which operate under local lottery systems (`ticket board`, Lawson, e+, Pia) and domestic agency partnerships—rarely submit itemized USD boxscores to U.S. trade publications.
+Pollstar and Billboard Boxscore compile their year-end rankings primarily from **voluntary gross filings submitted by Western promoters** (Live Nation, AEG Presents, and major North American/European venue operators). Japanese concert promoters, which operate under local lottery systems (`ticket board`, Lawson, e+, Pia) and domestic agency partnerships, rarely submit itemized USD boxscores to U.S. trade publications.
 
 As a result, any K-Pop act whose 2026 schedule leaned heavily toward **Japan and East Asia** becomes statistically invisible on Pollstar's Top 200:
-- **SM Entertainment's real 2026 touring footprint (IR earnings cross-check):** Even though SM registered zero Pollstar filings, SM's official 2026 quarterly disclosures tell a very different story. Parent-level concert revenue surged **+56.0% YoY in Q1 2026**, hit **₩41.6 billion (~$27.7M, +23.6% YoY) in Q2**, and recorded **₩34.5 billion (~$24.3M) in Q3**—putting SM's standalone full-year 2026 concert revenue on pace for **~₩140B–₩150B (~$95M–$105M)**. Crucially, because Korean agency earnings record *net* concert guarantees/royalties rather than *gross* ticket face value (the metric Pollstar uses), SM's equivalent global ticket gross across **aespa, NCT DREAM, NCT 127, NCT WISH, RIIZE, EXO, TVXQ, and Super Junior** is realistically estimated at **$150M–$200M+**—right alongside JYP's Pollstar total. In April 2026 alone, **aespa** packed Kyocera Dome Osaka (76,000 fans) ahead of their 2027 European arena and second Japan Dome Tour ([full SYNK : COMPLæXITY guide](/posts/aespa-2026-2027-synk-complaexity-world-tour-europe-japan-dome-guide/)).
-- **YG Entertainment's BABYMONSTER** sold out two full nights at Kyocera Dome Osaka in September 2026 (90,000 fans) on their `[CHOOM]` World Tour—none of which was tabulated in Pollstar's Western boxscore cutoff.
-- **Starship Entertainment's IVE**—a non-Big 4 powerhouse—sold out Kyocera Dome Osaka in April 2026 to roughly 90,000 total fans including restricted-view seating.
+- **SM Entertainment's real 2026 touring footprint (IR earnings cross-check):** Even though SM registered zero Pollstar filings, SM's official 2026 quarterly disclosures tell a very different story. Parent-level concert revenue surged **+56.0% YoY in Q1 2026**, hit **₩41.6 billion (~$27.7M, +23.6% YoY) in Q2**, and recorded **₩34.5 billion (~$24.3M) in Q3**, putting SM's standalone full-year 2026 concert revenue on pace for **~₩140B–₩150B (~$95M–$105M)**. Crucially, because Korean agency earnings record *net* concert guarantees/royalties rather than *gross* ticket face value (the metric Pollstar uses), SM's equivalent global ticket gross across **aespa, NCT DREAM, NCT 127, NCT WISH, RIIZE, EXO, TVXQ, and Super Junior** is realistically estimated at **$150M–$200M+**, right alongside JYP's Pollstar total. In April 2026 alone, **aespa** packed Kyocera Dome Osaka (76,000 fans) ahead of their 2027 European arena and second Japan Dome Tour ([full SYNK : COMPLæXITY guide](/posts/aespa-2026-2027-synk-complaexity-world-tour-europe-japan-dome-guide/)).
+- **YG Entertainment's BABYMONSTER** sold out two full nights at Kyocera Dome Osaka in September 2026 (90,000 fans) on their `[CHOOM]` World Tour, none of which was tabulated in Pollstar's Western boxscore cutoff.
+- **Starship Entertainment's IVE**, a non-Big 4 powerhouse, sold out Kyocera Dome Osaka in April 2026 to roughly 90,000 total fans including restricted-view seating.
 
 To see K-Pop's real 2026 balance of power, you must read **Osaka** alongside **Pollstar**.
 
@@ -138,12 +138,12 @@ In late December 2026, a viral list comparing five K-Pop girl groups' Osaka conc
 
 ### Understanding Japan's "Venue Ladder" (Theater → Arena → Dome)
 
-Putting **ILLIT's 4,000-capacity Orix Theater stop** directly underneath **BABYMONSTER's 90,000-seat Kyocera Dome residency** without explanation is classic fanwar bait—and terrible business analysis.
+Putting **ILLIT's 4,000-capacity Orix Theater stop** directly underneath **BABYMONSTER's 90,000-seat Kyocera Dome residency** without explanation is classic fanwar bait, and terrible business analysis.
 
 In Japan's live concert market, almost every successful K-Pop act climbs a disciplined three-rung ladder:
-1. **Rung 1 — Hall / Theater Tour (2,000–5,000 per show):** Where rookies build fanclub retention and test regional demand across 5+ cities. **ILLIT** sold out all 11 shows of *PRESS START♥︎* across Aichi, Osaka (Orix Theater), Fukuoka, Hyogo, and Tokyo for **~60,000 total attendees**—an exceptional debut-year conversion rate.
-2. **Rung 2 — Arena Circuit (10,000–16,000 per show):** Osaka-jo Hall, Saitama Super Arena, Yokohama K-Arena, and Kobe World Hall. This is where acts prove they can fill 100,000+ tickets per Japanese cycle.
-3. **Rung 3 — Dome Residency (38,000–55,000 per show):** Tokyo Dome, Kyocera Dome Osaka, Belluna Dome, and PayPay Dome. In 2026, **BABYMONSTER, IVE, aespa, and LE SSERAFIM** all proved that 4th- and 5th-generation girl groups can now reliably command **76,000 to 90,000 fans in a single Osaka weekend**.
+1. **Rung 1, Hall / Theater Tour (2,000–5,000 per show):** Where rookies build fanclub retention and test regional demand across 5+ cities. **ILLIT** sold out all 11 shows of *PRESS START♥︎* across Aichi, Osaka (Orix Theater), Fukuoka, Hyogo, and Tokyo for **~60,000 total attendees**, an exceptional debut-year conversion rate.
+2. **Rung 2, Arena Circuit (10,000–16,000 per show):** Osaka-jo Hall, Saitama Super Arena, Yokohama K-Arena, and Kobe World Hall. This is where acts prove they can fill 100,000+ tickets per Japanese cycle.
+3. **Rung 3, Dome Residency (38,000–55,000 per show):** Tokyo Dome, Kyocera Dome Osaka, Belluna Dome, and PayPay Dome. In 2026, **BABYMONSTER, IVE, aespa, and LE SSERAFIM** all proved that 4th- and 5th-generation girl groups can now reliably command **76,000 to 90,000 fans in a single Osaka weekend**.
 
 ---
 
@@ -155,7 +155,7 @@ Two non-Big 4 stories stand out in 2026's data and shatter the myth that only co
 - **Starship's IVE (Kyocera Dome 90,000):** Matching YG's BABYMONSTER at the top of Osaka's 2026 girl group dome table proved that elite female fandom + general-public hit catalogs in Japan translate straight into dome sellouts regardless of parent-company scale.
 
 At the same time, look closely at **average ticket pricing** heading into 2027:
-- **Ultra-Premium Tier ($175–$215):** BLACKPINK ($213.03), BTS ($202.07), i-dle ($177.41)—matching Western stadium titans like Lady Gaga ($213.12).
+- **Ultra-Premium Tier ($175–$215):** BLACKPINK ($213.03), BTS ($202.07), i-dle ($177.41), matching Western stadium titans like Lady Gaga ($213.12).
 - **Accessible Growth Tier ($100–$130):** **BOYNEXTDOOR ($104.38)**, **KATSEYE ($126.41)**, **TXT ($126.72)**, and **LE SSERAFIM ($126.84)**. Keeping entry prices near $100–$125 allows younger fans to attend multiple nights and fuels rapid word-of-mouth expansion.
 
 ---
@@ -165,9 +165,9 @@ At the same time, look closely at **average ticket pricing** heading into 2027:
 If 2026 was the year K-Pop reclaimed the #1 global touring crown, **2027 is already locked in to break the ceiling again**:
 - **BTS** adds 9 newly announced Japanese dates including Sapporo Dome and **seven nights at Tokyo's National Stadium** ([ticket & pricing breakdown](/posts/bts-2027-arirang-japan-tour-sapporo-tokyo-national-stadium-tickets-guide/)).
 - **aespa** opens a 9-city European arena run in January 2027 before returning to Tokyo Dome (Mar 6–7) and Kyocera Dome Osaka (Apr 3–4) for their second Japan Dome Tour.
-- **BIGBANG's 20th-anniversary domes**, **IU's historic Tokyo Dome debut**, and **5th-generation climbers** (BABYMONSTER, ILLIT, BOYNEXTDOOR, and rising acts like RESCENE) ensure that both engines—Western stadium pricing and Japan's dome-to-hall ecosystem—will run at full throttle throughout 2027.
+- **BIGBANG's 20th-anniversary domes**, **IU's historic Tokyo Dome debut**, and **5th-generation climbers** (BABYMONSTER, ILLIT, BOYNEXTDOOR, and rising acts like RESCENE) ensure that both engines, Western stadium pricing and Japan's dome-to-hall ecosystem, will run at full throttle throughout 2027.
 
-The lesson of 2026 is unmistakable: **streams build awareness, but live touring builds empires.** And any serious observer of K-Pop in 2027 must track both sides of the Pacific—with verified numbers, not fandom rumors.
+The lesson of 2026 is unmistakable: **streams build awareness, but live touring builds empires.** And any serious observer of K-Pop in 2027 must track both sides of the Pacific, with verified numbers, not fandom rumors.
 
 <!-- ko -->
 

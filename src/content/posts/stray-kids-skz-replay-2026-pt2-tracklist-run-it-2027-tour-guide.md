@@ -72,16 +72,16 @@ sources:
   - label: "JYP Entertainment Official — Stray Kids Discography & Tour Updates"
     url: "https://www.jype.com/"
   - label: "Korea JoongAng Daily — Stray Kids Gocheok Sky Dome <RUN IT SEOUL SPECIAL>"
-    url: "https://koreajoongangdaily.joins.com/"
+    url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "Soompi — Stray Kids 'SKZ-REPLAY 2026 Pt. 2' Release Details"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "Pollstar — Stray Kids 2027 Stadium Tour Routing & 2026 Year-End Touring Data"
     url: "https://www.pollstar.com/"
 ---
 
 21 vault tracks on December 17, two dome nights to ring in January 1–2, and 20+ global stadiums stretching from Yokohama to Milan's San Siro—yet the clock ticking loudest inside **Stray Kids'** 2027 rollout isn't a countdown timer, it's an enlistment calendar.
 
-Just hours after **Coupang Play** opened livestream pass sales on **December 15, 2026 at 2:00 PM KST** for the January 2 finale of **`Stray Kids World Tour <RUN IT SEOUL SPECIAL>`**, STAYs are staring at a 48-hour sprint to **`SKZ-REPLAY 2026 Pt. 2`**, dropping worldwide on **December 17, 2026 at 2:00 PM KST**. Paired with Pollstar's 2026 Year-End touring data—which clocked Stray Kids at **#85 globally with an average of 50,331 tickets per show** across five reported dates—the back-to-back release and stadium routing mark both a commercial peak and the final full-eight chapter before military service reshapes the lineup.
+Just hours after **Coupang Play** opened livestream pass sales on **December 15, 2026 at 2:00 PM KST** for the January 2 finale of **`Stray Kids World Tour <RUN IT SEOUL SPECIAL>`**, STAYs are staring at a 48-hour sprint to **`SKZ-REPLAY 2026 Pt. 2`**, dropping worldwide on **December 17, 2026 at 2:00 PM KST**. Paired with Pollstar's 2026 Year-End touring data—which clocked Stray Kids at **#85 globally with an average of 50,331 tickets per show** across five reported dates, the back-to-back release and stadium routing mark both a commercial peak and the final full-eight chapter before military service reshapes the lineup.
 
 ## 1. 'SKZ-REPLAY 2026 Pt. 2' Release Details & Full 21-Track List
 
@@ -141,7 +141,7 @@ Before Stray Kids head back out onto open-air stadiums, the group is spending Ne
 
 ## INNIS's Take: Why "Irreplaceable" Hits Differently Before Q1 2027
 
-In November 2026, JYP Entertainment confirmed that **Lee Know** will be the first Stray Kids member to enter mandatory South Korean military service in **Q1 2027**—meaning he will appear in turn-of-the-year schedules before sitting out the North American and European legs of `<RUN IT>`, which will proceed as a seven-member stadium run from May through July. Viewed through that lens, *SKZ-REPLAY 2026 Pt. 2* is more than a year-end streaming dump of SoundCloud-era deep cuts. Pairing a full-group single titled **"Irreplaceable"** with HAN and Lee Know's *"Want so BAD,"* a stadium-ready *"Side Effects (Festival Ver.),"* and a New Year's Day dome stand turns December 17 and January 1–2 into an intentional emotional bookmark—one last, loud archival handshake before Stray Kids enter their enlistment era.
+In November 2026, JYP Entertainment confirmed that **Lee Know** will be the first Stray Kids member to enter mandatory South Korean military service in **Q1 2027**, meaning he will appear in turn-of-the-year schedules before sitting out the North American and European legs of `<RUN IT>`, which will proceed as a seven-member stadium run from May through July. Viewed through that lens, *SKZ-REPLAY 2026 Pt. 2* is more than a year-end streaming dump of SoundCloud-era deep cuts. Pairing a full-group single titled **"Irreplaceable"** with HAN and Lee Know's *"Want so BAD,"* a stadium-ready *"Side Effects (Festival Ver.),"* and a New Year's Day dome stand turns December 17 and January 1–2 into an intentional emotional bookmark, one last, loud archival handshake before Stray Kids enter their enlistment era.
 
 <!-- ko -->
 

@@ -91,11 +91,11 @@ Fans collecting year-end merch for rising genderless K-Pop quartet **XLOV** have
 5. **Deco Sticker**
 6. **Postcard Set** (4 cards — full member set)
 7. **Photocard Set** (4 cards — full member set)
-8. **Mini Poster Set** (4 posters — full member set)
+8. **Mini Poster Set** (4 posters, full member set)
 9. **ID Photo Keyring & ID Photo Set** (pixel *UNLOV BUG* acrylic charm + acrylic ID photos)
 
 ## Bizent Mall Pre-Order Benefit (POB)
-Ordering through participating **Bizent Mall** pre-order channels includes an **Exclusive Unreleased Selfie Photocard Set (4 cards)**—one each for **Wumuti, Rui, Hyun, and Haru**. New to the group? Read our [XLOV complete members & Billboard breakthrough profile](/posts/xlov-genderless-kpop-members-agency-us-billboard-column/).
+Ordering through participating **Bizent Mall** pre-order channels includes an **Exclusive Unreleased Selfie Photocard Set (4 cards)**, one each for **Wumuti, Rui, Hyun, and Haru**. New to the group? Read our [XLOV complete members & Billboard breakthrough profile](/posts/xlov-genderless-kpop-members-agency-us-billboard-column/).
 
 <!-- ko -->
 

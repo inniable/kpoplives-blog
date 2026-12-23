@@ -64,7 +64,7 @@ faqsEs:
     a: "Su sello independiente se llama EMITHAUS."
 sources:
   - label: "Chosun Ilbo — TWICE's Jihyo becomes first K-Pop soloist invited to Chile's Viña del Mar Festival"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "JYP Entertainment Official YouTube — JIHYO 'Killin' Me Good' M/V"
     url: "https://www.youtube.com/watch?v=jyw_vrI4ySg"
 ---
@@ -84,7 +84,7 @@ Known across the Spanish-speaking world as Latin America's most prestigious—an
 
 Arriving following the launch of her independent label **EMITHAUS**, Jihyo's Viña del Mar invitation signals two defining shifts in modern K-Pop:
 
-1. **Vocal power travels everywhere:** Viña del Mar's famous Quinta Vergara audience ("El Monstruo") rewards fearless live vocals above all else—making Jihyo's powerhouse belt and stage command a natural fit.
+1. **Vocal power travels everywhere:** Viña del Mar's famous Quinta Vergara audience ("El Monstruo") rewards fearless live vocals above all else, making Jihyo's powerhouse belt and stage command a natural fit.
 2. **Artist-owned global ambition:** Alongside [RIIZE's 2027 booking in Mexico](/posts/riize-mexico-tecate-pal-norte-2027-festival/) and [BABYMONSTER's March 2027 Latin America expansion](/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/), Jihyo proves that veteran 3rd-generation stars running independent labels can open brand-new global territories on their own artistic terms.
 
 <!-- ko -->
@@ -105,17 +105,23 @@ Arriving following the launch of her independent label **EMITHAUS**, Jihyo's Vi�
 
 <!-- jp -->
 
-ラテンアメリカ最古・最高峰の音楽祭、チリの***『フェスティバル・デ・ビニャ・デル・マール』***（2027年2月22〜27日）に、独立レーベル**EMITHAUS**を設立した**TWICEジヒョ**が**K-POPソロ史上初めて**公式招待されました。
+スペイン語圏において、ラテンアメリカで60年以上の歴史と最高の権威を誇り、同時に最も評価が厳しいライブの殿堂として知られるのが、チリの***『フェスティバル・デ・ビニャ・デル・マール（Festival Internacional de la Canción de Viña del Mar）』***です。世界の伝説的アーティストを迎えてきたこの舞台に、**2027年2月22日〜27日**、K-POP史に刻まれる初の記録が誕生します。独立レーベル**EMITHAUS**を設立したTWICEのリーダーであり実力派ボーカリストの**ジヒョ**が、**K-POPソロアーティストとして史上初めて**公式招待を受けました。
 
-## 開催概要＆歴史的ポイント
+## ビニャ・デル・マール2027 出演概要
 
-| 項目 | 詳細 |
+| 項目 | 確定情報 |
 | :--- | :--- |
 | **出演アーティスト** | ジヒョ（TWICE） |
-| **独立レーベル** | EMITHAUS |
-| **開催日程・会場** | 2027年2月22〜27日 · チリ（キンタ・ベルガラ） |
+| **所属レーベル** | EMITHAUS（ジヒョ設立の独立レーベル） |
+| **音楽祭名称** | 2027 Festival Internacional de la Canción de Viña del Mar |
+| **開催日程・会場** | 2027年2月22日〜27日 · チリ・ビニャ・デル・マール「キンタ・ベルガラ」 |
 
-生歌唱が厳しく評価される伝統の舞台「キンタ・ベルガラ」に、圧倒的なボーカル力を武器に挑むジヒョの姿は、3世代アーティストによる独立レーベル展開の新たな成功モデルとして世界中から注目されています（中南米展開の関連動向：[RIIZE メキシコフェス](/jp/posts/riize-mexico-tecate-pal-norte-2027-festival/)／[BABYMONSTER 中南米ツアー](/jp/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/)）。
+## 独立レーベルEMITHAUSで切り拓いた南米最高峰の舞台
+
+自身の独立レーベル**EMITHAUS**の始動に続いて届いた今回の招待は、現在のK-POPが迎えている2つの大きな変化を鮮明に示しています。
+
+- **国境を越えて通用する圧倒的な生歌唱力**：会場となる「キンタ・ベルガラ」の観客は、その熱狂と審美眼の厳しさから「エル・モンストルオ（El Monstruo）」と呼ばれ、ごまかしのない生歌とステージ掌握力だけが評価される場として有名です。力強いハイトーンと表現力を備えたジヒョのライブ力は、この伝統の舞台に真っ向から挑める資質そのものです。
+- **アーティスト主導レーベルによる新たな海外展開**：大手事務所の看板に頼らず、自ら立ち上げた独立レーベルを通じて南米主流フェスティバルの扉を開いた点は、第3世代ベテラン・ソロアーティストの新たなロールモデルといえます。[RIIZEの2027年3月メキシコ・フェス出演](/jp/posts/riize-mexico-tecate-pal-norte-2027-festival/)や[BABYMONSTERの中南米ツアー展開](/jp/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/)と並び、中南米におけるK-POPの広がりをさらに押し広げる快挙です。
 
 <!-- es -->
 

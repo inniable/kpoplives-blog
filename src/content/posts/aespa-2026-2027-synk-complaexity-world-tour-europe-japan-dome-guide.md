@@ -74,7 +74,7 @@ sources:
   - label: "ticket board — aespa 2027 Japan Dome Tour Ticketing"
     url: "https://ticket.tickebo.jp/"
   - label: "Live Nation — aespa SYNK : COMPLæXITY World Tour Dates"
-    url: "https://www.livenation.com/"
+    url: "https://www.livenation.com/events"
   - label: "Weverse — aespa Official Tour Notices"
     url: "https://weverse.io/aespa/notice"
 ---
@@ -85,7 +85,7 @@ Add a stubborn late-year chart run—their Japanese EP title track **"KISS N TEL
 
 ## 1. 2027 UK & Europe Arena Schedule (Jan 14 – Feb 2, 2027)
 
-After launching in August 2026 across Seoul's Gocheok Sky Dome and Taipei Dome—then sweeping four Latin American stadiums/arenas and ten North American stops through October—aespa enters Europe with nine arena dates packed into twenty days.
+After launching in August 2026 across Seoul's Gocheok Sky Dome and Taipei Dome, then sweeping four Latin American stadiums/arenas and ten North American stops through October, aespa enters Europe with nine arena dates packed into twenty days.
 
 | Date (2027) | City & Country | Venue | Ticketing Channel |
 | :--- | :--- | :--- | :--- |
@@ -103,7 +103,7 @@ For fans still hunting late-release or verified fan-to-fan seats in London, Berl
 
 ## 2. Second Japan Dome Tour (`SYNK : COMPLæXITY in JAPAN`) & Ticket Guide
 
-Just one month after Paris, aespa returns to Japan for their **second dome tour**, booking two nights apiece at Tokyo Dome and Kyocera Dome Osaka—an escalation in scale and confidence for a group whose 2026 Japanese mini-album *KISS N TELL* crossed back into Korean streaming charts.
+Just one month after Paris, aespa returns to Japan for their **second dome tour**, booking two nights apiece at Tokyo Dome and Kyocera Dome Osaka, an escalation in scale and confidence for a group whose 2026 Japanese mini-album *KISS N TELL* crossed back into Korean streaming charts.
 
 | Date (2027) | City | Venue | Doors / Start (JST) | Ticket Price |
 | :--- | :--- | :--- | :--- | :--- |
@@ -113,7 +113,7 @@ Just one month after Paris, aespa returns to Japan for their **second dome tour*
 | **Apr 4 (Sun)** | Osaka | **Kyocera Dome Osaka** | 14:00 / 16:00 | **¥14,800** (tax incl.) |
 
 * **Ticketing Platform:** **ticket board** (free membership required; **¥1,000** system fee per ticket, up to 4 tickets per show per application).
-* **Lottery Timeline:** The December advance lottery (**Dec 8, 18:00 – Dec 20, 23:59 JST**) reveals results on **Friday, December 25 at 20:00 JST**—meaning Japanese MYs will effectively get their dome seat confirmation as a Christmas night verdict before any general-sale/trade rounds follow in early 2027.
+* **Lottery Timeline:** The December advance lottery (**Dec 8, 18:00 – Dec 20, 23:59 JST**) reveals results on **Friday, December 25 at 20:00 JST**, meaning Japanese MYs will effectively get their dome seat confirmation as a Christmas night verdict before any general-sale/trade rounds follow in early 2027.
 
 ## 3. Full 2026 Tour Footprint: Seoul, Taipei & the Americas
 
@@ -123,7 +123,7 @@ Musically, the show bridges two 2026 releases: May's second full-length album **
 
 ## INNIS's Take: Two Concerts, Two Very Different Exams
 
-Nine European arenas in twenty days is a brutal winter routing test, and **Manchester through Paris** will measure whether aespa's late-2026 English push around *KISS N TELL* converts casual listeners into full-price arena buyers without domestic holiday momentum. Japan is a different story: four dome nights across Tokyo and Osaka already treat aespa as entrenched stadium-tier royalty—even while competing in the same spring 2027 dome calendar as BTS, BIGBANG, and TXT. If both legs hold firm between January and April, *SYNK : COMPLæXITY* will quietly cement aespa's status as one of SM Entertainment's highest-earning global touring assets of the decade.
+Nine European arenas in twenty days is a brutal winter routing test, and **Manchester through Paris** will measure whether aespa's late-2026 English push around *KISS N TELL* converts casual listeners into full-price arena buyers without domestic holiday momentum. Japan is a different story: four dome nights across Tokyo and Osaka already treat aespa as entrenched stadium-tier royalty, even while competing in the same spring 2027 dome calendar as BTS, BIGBANG, and TXT. If both legs hold firm between January and April, *SYNK : COMPLæXITY* will quietly cement aespa's status as one of SM Entertainment's highest-earning global touring assets of the decade.
 
 <!-- ko -->
 

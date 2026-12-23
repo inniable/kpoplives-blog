@@ -87,7 +87,7 @@ What separated ENHYPEN's 2026 run from standard release calendars was **narrativ
 
 While much of the current pop landscape pivots toward bite-sized, disposable viral hooks, ENHYPEN's triumph proves that **lore-driven, album-length storytelling** still commands fierce loyalty. Pairing *THE SIN: PARALLEL WORLD* with the ongoing *BLOOD SAGA* world tour kept international listeners immersed from spring through late autumn.
 
-As 2026 draws to a close, ENHYPEN's blueprint is unmistakable: when sonic identity, touring scale, and conceptual mythology align, a group doesn't just ride the global chart cycle—it defines it.
+As 2026 draws to a close, ENHYPEN's blueprint is unmistakable: when sonic identity, touring scale, and conceptual mythology align, a group doesn't just ride the global chart cycle, it defines it.
 
 <!-- ko -->
 

@@ -84,9 +84,9 @@ faqsEs:
     a: "Nacida como Kim Eun-jae, fue aprendiz de SM Entertainment durante más de una década desde 2003 antes de estudiar en NYU Tisch y coescribir 'Psycho' de Red Velvet y participar en 'Armageddon' y 'Drama' de aespa. Su fama mundial estalló como la voz cantante de Rumi y coautora de 'Golden' en 'KPop Demon Hunters'."
 sources:
   - label: "The Korea Herald — EJAE & RIIZE at the 100th Macy's Thanksgiving Day Parade"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "Korea JoongAng Daily — 'KPop Demon Hunters' balloons & EJAE Macy's Parade Coverage"
-    url: "https://koreajoongangdaily.joins.com/"
+    url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "GRAMMY.com — EJAE on Her Journey from SM Trainee to 'Psycho' and 'KPop Demon Hunters'"
     url: "https://www.grammy.com/"
   - label: "Still Watching Netflix — KPop Demon Hunters | The Birth of 'Golden'"
@@ -122,18 +122,18 @@ For Western families discovering her voice for the first time during holiday bro
 
 - **The Long Trainee Era (2003–2013+):** Joining **SM Entertainment** as a preteen in 2003, EJAE spent over ten years training in Seoul's demanding idol system without making a final group debut.
 - **Reinventing Through Songwriting:** After stepping away from idol training and studying at **NYU's Tisch School of the Arts**, she pivoted into top-line songwriting and vocal production.
-- **The K-Pop Hitmaker Catalog:** At a 2017 SM songwriting camp, she co-wrote the haunting melody behind **Red Velvet's *"Psycho"***—and later wrote or recorded demos for **aespa's *"Armageddon"*** and ***"Drama"***, **TWICE**, and **LE SSERAFIM**.
-- **Breakthrough as Rumi (*KPop Demon Hunters*):** Cast as the singing voice of lead character **Rumi** and co-writer of ***"Golden"***, EJAE channeled every nuance of authentic K-Pop vocal phrasing into a Billboard Hot 100 No. 1 anthem—bridging Seoul's songwriting camps directly with Grammy stages and Manhattan parades.
+- **The K-Pop Hitmaker Catalog:** At a 2017 SM songwriting camp, she co-wrote the haunting melody behind **Red Velvet's *"Psycho"***, and later wrote or recorded demos for **aespa's *"Armageddon"*** and ***"Drama"***, **TWICE**, and **LE SSERAFIM**.
+- **Breakthrough as Rumi (*KPop Demon Hunters*):** Cast as the singing voice of lead character **Rumi** and co-writer of ***"Golden"***, EJAE channeled every nuance of authentic K-Pop vocal phrasing into a Billboard Hot 100 No. 1 anthem, bridging Seoul's songwriting camps directly with Grammy stages and Manhattan parades.
 
 ---
 
 ## 3. Why Animation + Holiday Traditions Create Long-Tail K-Pop IP
 
-Billboard debuts prove short-term fandom mobilization; returning to America's 100-year-old Thanksgiving parade proves **multi-generational household permanence**. Grandparents, parents, and elementary-school children watching NBC on Saturday morning now recognize *Derpy Tiger* alongside classic American icons—and immediately stream the soundtrack afterward.
+Billboard debuts prove short-term fandom mobilization; returning to America's 100-year-old Thanksgiving parade proves **multi-generational household permanence**. Grandparents, parents, and elementary-school children watching NBC on Saturday morning now recognize *Derpy Tiger* alongside classic American icons, and immediately stream the soundtrack afterward.
 
 That exact dynamic explains why ***"Golden"*** recently hit its **75th consecutive week on the UK Official Singles Chart** while holding steady in the top half of the Billboard 200 ([read our full UK chart 75-week long-tail analysis](/posts/kpop-demon-hunters-golden-75-weeks-uk-chart-longtail/)), and why Netflix and AEG Presents are rolling out HUNTR/X's **2027 *GOLDEN* World Tour** across North America, Europe, and London's O2 Arena ([explore our K-Pop live touring evolution column](/posts/taeyeon-fly-huntrx-golden-tour-kpop-live-era/)).
 
-In Manhattan, EJAE didn't just sing a holiday song—she closed the loop between Seoul's studio rooms and America's living rooms.
+In Manhattan, EJAE didn't just sing a holiday song, she closed the loop between Seoul's studio rooms and America's living rooms.
 
 <!-- ko -->
 

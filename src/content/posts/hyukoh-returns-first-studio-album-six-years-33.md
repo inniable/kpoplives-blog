@@ -64,7 +64,7 @@ faqsEs:
     a: "Porque devuelve a uno de los referentes más respetados del rock indie coreano en pleno auge mundial de las bandas de Seúl."
 sources:
   - label: "The Korea Herald — HYUKOH returns with first full-length studio album in six years, '33'"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "HYUKOH Official YouTube — 'TOMBOY' Official MV"
     url: "https://www.youtube.com/watch?v=pC6tPEaAiYU"
 ---
@@ -86,7 +86,7 @@ Before the current 2026 surge of Korean rock bands and [EBS *Hello Rookie 2026* 
 
 ## Why *33* Matters Beyond Idol Charts
 
-Landing right in the middle of late-2026's idol-heavy award season, *33* reminds global listeners that South Korea's music export powerhouse runs far deeper than pop choreography—stretching all the way into bold, unhurried indie authorship supported by a growing [global K-Indie rights ecosystem](/posts/kmlia-kindy-lounge-korean-indie-labels-global-rights/).
+Landing right in the middle of late-2026's idol-heavy award season, *33* reminds global listeners that South Korea's music export powerhouse runs far deeper than pop choreography, stretching all the way into bold, unhurried indie authorship supported by a growing [global K-Indie rights ecosystem](/posts/kmlia-kindy-lounge-korean-indie-labels-global-rights/).
 
 <!-- ko -->
 
@@ -111,20 +111,26 @@ Landing right in the middle of late-2026's idol-heavy award season, *33* reminds
 
 <!-- jp -->
 
-6年の歳月を経て、韓国インディーズロックの象徴**HYUKOH（ヒョゴ）**がついに帰ってきました。**2026年11月26日**にフルアルバム***『33』***をリリースし、国内外のオルタナティブロック・ファンから熱狂的な歓迎を受けています。
+6年という長い待ち時間を経て、韓国インディーズロックを象徴するバンド**HYUKOH（ヒョゴ）**がついにシーンへ戻ってきました。**2026年11月26日**、6年ぶりとなるフルスタジオアルバム***『33』***をリリースし、ソウルのオルタナティブ・シーンから海外の音楽コミュニティまで大きな反響が広がっています。
 
 ## フルアルバム『33』リリース概要
 
 | 項目 | 内容 |
 | :--- | :--- |
-| **アーティスト** | HYUKOH（ヒョゴ） |
+| **アーティスト** | HYUKOH（フロントマン オ・ヒョク＆カルテット） |
 | **アルバム名** | 『33』（6年ぶりのフルスタジオアルバム） |
 | **リリース日** | 2026年11月26日 |
-| **代表曲** | 「Wi Ing Wi Ing」「TOMBOY」ほか |
+| **代表曲** | 「Wi Ing Wi Ing」「TOMBOY」「Comes And Goes」 |
 
-## 韓国バンドルネサンスを牽引する原点の帰還
+## K-バンド・ルネサンスの渦中に戻った先駆者
 
-2026年は[Hello Rookie 2026](/jp/posts/ebs-hello-rookie-2026-korean-indie-band-renaissance/)をはじめとする韓国バンド勢の躍進が際立っていますが、弘大インディーズからCoachellaや欧州ツアー、韓国チャート1位までを最初に切り拓いたのがHYUKOHでした。オ・ヒョクの唯一無二の歌声と研ぎ澄まされたバンドアンサンブルが、年末のK-POP授賞式シーズンに圧倒的な芸術的厚みをもたらしています。
+2026年は[Hello Rookie 2026](/jp/posts/ebs-hello-rookie-2026-korean-indie-band-renaissance/)のファイナリストをはじめとする新鋭バンドの活躍が際立つ年となりましたが、その道筋を最初に切り拓いた存在こそHYUKOHでした。弘大のインディーズ・シーンから飛び出し、Coachellaのステージや欧州クラブツアーを成功させながら、同時に韓国のメインストリーム音源チャートでもトップを獲得できることを身をもって示してきたのです。
+
+フロントマンであるオ・ヒョクの唯一無二のかすれた歌声と、無駄を削ぎ落としながらジャンルを軽やかに横断するギターとバンドのアンサンブルは、同時代から後続世代の韓国オルタナティブ・アーティストにまで深い影響を与え続けてきました。
+
+## 年末の授賞式シーズンに響く『33』の創作姿勢
+
+年末の大型音楽授賞式が相次ぎ、華やかなアイドル・パフォーマンスがチャートの話題をさらう11月末のタイミングで届けられた『33』。焦ることなく自らのペースで作り込まれたこのフルアルバムは、韓国の音楽輸出の底力がポップスの振付や短期チャートにとどまらず、[グローバルなK-Indieの権利・流通エコシステム](/jp/posts/kmlia-kindy-lounge-korean-indie-labels-global-rights/)に支えられた息の長い作品作りへと広がっていることを改めて印象づけています。
 
 <!-- es -->
 

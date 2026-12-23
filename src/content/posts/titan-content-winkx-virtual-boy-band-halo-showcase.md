@@ -63,7 +63,7 @@ faqsEs:
     a: "Priorizan la calidez emocional y el efecto sanador de su música frente a propuestas meramente futuristas."
 sources:
   - label: "Korea JoongAng Daily — Virtual boy band WINKX debuts 'Halo' at Seoul showcase"
-    url: "https://koreajoongangdaily.joins.com/"
+    url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "WINKX Official YouTube Channel (Titan Content)"
     url: "https://www.youtube.com/@WINKX_TITAN"
 ---
@@ -72,11 +72,11 @@ South Korea's fast-expanding virtual-idol wave just gained a heavyweight new ent
 
 ### Pitching Warmth Over Sci-Fi Spectacle
 
-While many tech-first virtual and AI projects lean into cyberpunk lore or photorealistic novelty, WINKX struck a noticeably warmer chord at their showcase. Speaking about their artistic mission, the group highlighted the **distinct healing power of virtual idol music**—positioning their melodies and interactive storytelling as an accessible emotional refuge for global listeners.
+While many tech-first virtual and AI projects lean into cyberpunk lore or photorealistic novelty, WINKX struck a noticeably warmer chord at their showcase. Speaking about their artistic mission, the group highlighted the **distinct healing power of virtual idol music**, positioning their melodies and interactive storytelling as an accessible emotional refuge for global listeners.
 
 ### A Rapidly Diversifying Virtual Ecosystem
 
-WINKX's arrival—just days after AI startup KAIVERSE unveiled hyper-realistic boy group *H3ARUS*, and following the chart-topping blueprint proven by motion-capture phenomenon *PLAVE*—signals that virtual K-Pop is no longer a single niche. Instead, traditional K-Pop executives and tech startups are now competing across distinct sub-genres, from spy-thriller AI pop to warm, comfort-driven virtual boy bands.
+WINKX's arrival, just days after AI startup KAIVERSE unveiled hyper-realistic boy group *H3ARUS*, and following the chart-topping blueprint proven by motion-capture phenomenon *PLAVE*, signals that virtual K-Pop is no longer a single niche. Instead, traditional K-Pop executives and tech startups are now competing across distinct sub-genres, from spy-thriller AI pop to warm, comfort-driven virtual boy bands.
 
 <!-- ko -->
 

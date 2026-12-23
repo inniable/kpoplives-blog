@@ -66,7 +66,7 @@ faqsEs:
     a: "En agosto de 2026 Mystic Story anunció su pausa temporal por motivos de salud, por lo que Billlie promociona temporalmente con seis integrantes."
 sources:
   - label: "Korea JoongAng Daily — Billlie & Mystic Story Profile and Milestones"
-    url: "https://koreajoongangdaily.joins.com/"
+    url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "Weverse — Billlie Official Community & 5th Anniversary 'The Heist Squad'"
     url: "https://weverse.io/"
 ---
@@ -89,31 +89,31 @@ Celebrating their fifth anniversary in late 2026, **Mystic Story's** seven-membe
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:1.75rem 0;">
   <iframe src="https://www.youtube.com/embed/YKKh8d4wZbU" title="Billlie | 'GingaMingaYo (the strange world)' Official M/V" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
 </div>
-<p style="font-size:0.875rem;opacity:0.75;margin-top:-1rem;margin-bottom:1.5rem;">Official M/V: Billlie — <em>"GingaMingaYo (the strange world)"</em> (Source: Billlie Official YouTube Channel)</p>
+<p style="font-size:0.875rem;opacity:0.75;margin-top:-1rem;margin-bottom:1.5rem;">Official M/V: Billlie, <em>"GingaMingaYo (the strange world)"</em> (Source: Billlie Official YouTube Channel)</p>
 
 ## 2. The Double-Edged Sword of Mystic Story
 
 Understanding Billlie requires understanding **Mystic Story**. Operating as a subsidiary of SM Entertainment but rooted in founder Yoon Jong-shin's singer-songwriter and indie-pop DNA, Mystic Story never built Billlie as a disposable trend-chasing act.
 
-- **What Mystic Story got brilliantly right:** Musical ambition and artistic identity. From the eerie mystery-thriller lore of *"Billlie Love,"* purple rain, and the 11th bell to jazz-inflected R&B, alternative rock, and lush vocal harmonies across *the collective soul and unconscious* series, Billlie's B-sides routinely rival—and outlast—mainstream title tracks. Equally important, Mystic Story consistently prioritized member mental and physical recovery whenever hiatuses were needed.
-- **Where the label hit a ceiling:** Unlike Big-4 flagship divisions that can blanket global playlists, variety shows, and luxury campaigns simultaneously, Mystic Story operates on a mid-size marketing budget—a structural reality we also examined in our [mid-size K-Pop global playbooks analysis](/posts/p1harmony-billlie-mid-size-kpop-global-playbooks/).
+- **What Mystic Story got brilliantly right:** Musical ambition and artistic identity. From the eerie mystery-thriller lore of *"Billlie Love,"* purple rain, and the 11th bell to jazz-inflected R&B, alternative rock, and lush vocal harmonies across *the collective soul and unconscious* series, Billlie's B-sides routinely rival, and outlast, mainstream title tracks. Equally important, Mystic Story consistently prioritized member mental and physical recovery whenever hiatuses were needed.
+- **Where the label hit a ceiling:** Unlike Big-4 flagship divisions that can blanket global playlists, variety shows, and luxury campaigns simultaneously, Mystic Story operates on a mid-size marketing budget, a structural reality we also examined in our [mid-size K-Pop global playbooks analysis](/posts/p1harmony-billlie-mid-size-kpop-global-playbooks/).
 
 ## 3. Why Billlie Still Hasn't Broken Into the Mainstream Top Tier
 
 Looking objectively at their five-year run, three honest factors explain the gap between their artistry and their commercial scale:
 
-1. **High-concept complexity in a 15-second TikTok era:** While *"RING X RING"* and Billlie's intricate thriller lore earned instant respect from music critics, dense storytelling and experimental chord progressions require active listening—a tougher sell than minimalist, easy-listening hooks designed for 15-second short-form loops.
+1. **High-concept complexity in a 15-second TikTok era:** While *"RING X RING"* and Billlie's intricate thriller lore earned instant respect from music critics, dense storytelling and experimental chord progressions require active listening, a tougher sell than minimalist, easy-listening hooks designed for 15-second short-form loops.
 2. **Momentum interrupted at the exact wrong moments:** Just as Tsuki's 2022 viral wave and *"EUNOIA"*'s April 2023 first win signaled a commercial breakout, necessary personal and health hiatuses for Moon Sua and Suhyeon paused full-group momentum for nearly a year. In August 2026, Japanese maknae **Haruna's** temporary health hiatus again required the team to pivot to a six-member lineup.
 3. **Intense 4th-gen competition:** Debuting in late 2021 placed Billlie directly alongside mega-capital launches (IVE, LE SSERAFIM, NewJeans, NMIXX), squeezing domestic digital chart visibility for every mid-size label act.
 
 ## 4. Why You Still Shouldn't Look Away From Billlie
 
-Despite every obstacle, counting Billlie out would be a mistake—for four concrete reasons:
+Despite every obstacle, counting Billlie out would be a mistake, for four concrete reasons:
 
 1. **A critic-proof discography and real live vocals:** Haram, Suhyeon, and Moon Sua anchor one of the most technically assured vocal-and-rap foundations in their generation. As K-Pop audiences grow fatigued by over-processed studio tracks, real live vocalists age better than viral gimmicks.
-2. **A rare dual-Japanese bridge (Tsuki & Haruna):** With two native Japanese members—led by Tsuki's massive variety-show charisma—Billlie possesses organic credibility in Japan that most mid-size groups spend years trying to manufacture.
-3. **Battle-tested teamwork at Year 5:** Surviving multiple lineup pauses without fracturing—and still selling out their November 2026 5th-anniversary fan concert *The Heist Squad* while expanding with the Moon Sua × Siyoon sub-unit—proves *Belllie've* is a genuine, durable fandom.
-4. **Longevity beats overnight hype:** History in K-Pop favors groups with unmistakable musical fingerprints. Billlie doesn't sound like anyone else—and in an increasingly homogeneous 2027 landscape, that originality is their greatest long-term asset.
+2. **A rare dual-Japanese bridge (Tsuki & Haruna):** With two native Japanese members, led by Tsuki's massive variety-show charisma, Billlie possesses organic credibility in Japan that most mid-size groups spend years trying to manufacture.
+3. **Battle-tested teamwork at Year 5:** Surviving multiple lineup pauses without fracturing, and still selling out their November 2026 5th-anniversary fan concert *The Heist Squad* while expanding with the Moon Sua × Siyoon sub-unit, proves *Belllie've* is a genuine, durable fandom.
+4. **Longevity beats overnight hype:** History in K-Pop favors groups with unmistakable musical fingerprints. Billlie doesn't sound like anyone else, and in an increasingly homogeneous 2027 landscape, that originality is their greatest long-term asset.
 
 <!-- ko -->
 

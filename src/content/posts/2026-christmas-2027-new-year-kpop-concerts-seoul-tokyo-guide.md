@@ -84,9 +84,9 @@ faqsEs:
     a: "A través de los portales oficiales globales de Interpark (NOL Ticket), Melon Ticket, YES24 y Ticketlink, verificando con antelación los plazos de preventa de fanclubs."
 sources:
   - label: "Soompi — Winter 2026–2027 K-Pop Concert & New Year Dome Specials"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "Melon Ticket — December 2026 Seoul Concert Listings (DAY6, THE BOYZ, Crush)"
-    url: "https://ticket.melon.com/"
+    url: "https://ticket.melon.com/concert/index.htm"
   - label: "Mint Paper — COUNTDOWN FANTASY 2026–2027 Official Lineup & KINTEX Guide"
     url: "https://www.mintpaper.co.kr/"
   - label: "DAY6 Official YouTube — 'Welcome to the Show' Concert Live"
@@ -111,7 +111,7 @@ Whether you are planning a winter K-Pop trip to Korea or Japan or tracking your 
 | **Gummy** | National Tour *〈LOVE〉* Christmas & NYE Stops | **Dec. 25–26 / Dec. 31** | Gwangju Arts Center / Songdo Convensia (Incheon) |
 
 ### Why December's Solo Circuit Stands Out
-- **KSPO Dome Double-Header:** Olympic Park's flagship arena hosts two radically different holiday traditions back-to-back—**DAY6's** sing-along band warmth (*〈The Present〉*) followed immediately by **THE BOYZ's** four-night Christmas Eve-to-weekend extravaganza (Dec. 24–27).
+- **KSPO Dome Double-Header:** Olympic Park's flagship arena hosts two radically different holiday traditions back-to-back, **DAY6's** sing-along band warmth (*〈The Present〉*) followed immediately by **THE BOYZ's** four-night Christmas Eve-to-weekend extravaganza (Dec. 24–27).
 - **Fifth-Gen Holiday Fan Bonding:** JYP's Korea–Japan boy group **NEXZ** taps directly into Christmas week with *〈MERRY MERRY NEX2Y!〉* at KINTEX, drawing heavy travel demand from both Korean and Japanese fans.
 - **Christmas Day Vocal Comfort:** For fans seeking soulful winter ballads over choreography spectacles, **Crush's** *〈CRUSH H♥UR〉* and **Lim Han-byul's** three-night run deliver intimate holiday atmospheres.
 
@@ -151,7 +151,7 @@ Rather than slowing down after December 31, top acts immediately kick off 2027 w
 1. **Official Global Ticketing Portals:** Korean year-end concerts sell primarily through **Interpark Global (NOL Ticket)**, **Melon Ticket Global**, **YES24 Global**, and **Ticketlink**. Watch for **cancellation-ticket releases** (often shortly after midnight KST) and late **restricted-view seat** drops if general sales have closed.
 2. **KINTEX vs. Olympic Park vs. Gocheok Dome Transit:**
    - **KSPO Dome (Olympic Park):** Direct access via Seoul Subway Lines 5 & 9 (*Olympic Park Station*).
-   - **Gocheok Sky Dome:** Line 1 (*Guil Station*) — expect heavy winter crowds after 10 PM; allow 20–30 extra minutes for station entry.
+   - **Gocheok Sky Dome:** Line 1 (*Guil Station*), expect heavy winter crowds after 10 PM; allow 20–30 extra minutes for station entry.
    - **KINTEX (Ilsan/Goyang):** Located northwest of central Seoul (GTX-A *KINTEX Station* or Subway Line 3 *Daehwa Station*). Plan return transport early on Dec. 31 after midnight!
 
 <!-- ko -->

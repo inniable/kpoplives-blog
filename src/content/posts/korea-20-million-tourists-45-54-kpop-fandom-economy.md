@@ -63,7 +63,7 @@ faqsEs:
     a: "Porque su alto poder adquisitivo impulsa las ventas de box sets coleccionistas y los viajes internacionales para asistir a conciertos."
 sources:
   - label: "Visit Korea / Visit Seoul Official Tourism Portal"
-    url: "https://english.visitseoul.net/"
+    url: "https://english.visitseoul.net/events"
   - label: "Billboard K-Pop Industry Reports"
     url: "https://www.billboard.com/c/music/pop/k-pop/"
 ---
@@ -74,7 +74,7 @@ First, South Korea officially surpassed **20 million annual foreign tourists** f
 
 ## From Youth Subculture to Institutional Economy
 
-South Korea's cultural policymakers are already adapting to this shift. Plans unveiled for ***FANOMENON 2027***—envisioned as Korea's global festival counterpart to Coachella—flip the traditional award model by honoring **global fandoms themselves** based on measurable cultural and community impact.
+South Korea's cultural policymakers are already adapting to this shift. Plans unveiled for ***FANOMENON 2027***—envisioned as Korea's global festival counterpart to Coachella, flip the traditional award model by honoring **global fandoms themselves** based on measurable cultural and community impact.
 
 - **Tourism Beyond Seoul:** Visitors drawn initially by music videos and dramas are now exploring regional cities, local food, and heritage landmarks across the country.
 - **Language as a Cultural Bridge:** Global enrollment in Korean language courses continues to climb, turning pop fandom into long-term cultural literacy.

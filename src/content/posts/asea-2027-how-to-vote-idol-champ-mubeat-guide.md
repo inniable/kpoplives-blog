@@ -62,7 +62,7 @@ faqsEs:
     a: "Sí. Tanto Idol Champ como Mubeat permiten acumular puntos gratuitos con registro diario, misiones y anuncios dentro de la app."
 sources:
   - label: "Chosun Ilbo — ASEA 2027 global fan voting opens on Idol Champ & Mubeat"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
 ---
 
 Following our report on the [ASEA 2027 voting launch](/posts/asea-2027-global-fan-voting-bts-blackpink-ive-aespa/), here is a practical **step-by-step voting tutorial** for international fans using **Idol Champ** and **Mubeat**.
@@ -95,18 +95,30 @@ Following our report on the [ASEA 2027 voting launch](/posts/asea-2027-global-fa
 
 <!-- jp -->
 
-[ASEA 2027 グローバル投票開幕ニュース](/jp/posts/asea-2027-global-fan-voting-bts-blackpink-ive-aespa/)に続き、**Idol Champ**および**Mubeat**での具体的な投票手順を解説します。
+2026年11月26日にスタートした[ASEA 2027 グローバル投票開幕ニュース](/jp/posts/asea-2027-global-fan-voting-bts-blackpink-ive-aespa/)に続き、日本を含む海外ファンが公式アプリ**Idol Champ**および**Mubeat**を使って実際に投票へ参加するための手順を4ステップで解説します。どちらも課金なしで無料ポイントを貯めて投票に参加できます。
 
-## Idol Champ・Mubeat 投票ステップ
+## Idol Champ・Mubeat 投票手順（4ステップ）
 
-1. **アプリ導入＆ログイン：** App Store / Google Playから「Idol Champ」または「Mubeat」をインストールしてログインします。
-2. **無料投票ポイントを集める：**
-   - **Idol Champ：** 毎日の出席チェックやクイズ、動画広告視聴で無料ポイントを貯めます。
-   - **Mubeat：** 動画広告視聴やミッションで「Heart Beats」を獲得します（有効期限に注意）。
-3. **ASEA 2027バナーを開く：** アプリ内の投票（Vote）タブから**ASEA 2027**特設ページへ進みます。
-4. **部門・アーティストを選択して投票：** グループ・ソロ各部門で推しアーティスト（BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIMなど）を選び投票します。
+1. **アプリの導入とログイン**
+   App StoreまたはGoogle Playから「**Idol Champ**」または「**Mubeat**」をダウンロードし、Google・Apple・各種SNSアカウントでログインします。
+2. **無料の投票ポイントを集める**
+   各アプリ内のショップやリワード機能を活用し、日々のルーティンで無料ポイントを貯めます。
+   - **Idol Champ：** 毎日の出席チェック、クイズ、動画広告の視聴を通じて無料の「チャムシム（Chamsim）」を獲得できます。
+   - **Mubeat：** 毎日提供される動画広告の視聴やコミュニティミッションの達成で「ハートビート（Heart Beats）」を獲得します（アプリ内の有効期限ルールを事前にご確認ください）。
+3. **ASEA 2027専用バナーを開く**
+   各アプリのホーム画面または投票（Vote）タブに表示されている**ASEA 2027**の公式投票バナーをタップして特設ページへ進みます。
+4. **部門とアーティストを選んで投票確定**
+   グループ部門またはソロ部門から希望のカテゴリーを選び、応援するノミネートアーティストを選択して投票を完了します。
 
-※ラウンドごとの締切時間や1日の投票上限はアプリ内イベントページでご確認ください。
+## 主なノミネートと投票時の注意点
+
+| 項目 | ガイド内容 |
+| :--- | :--- |
+| **主な対象アーティスト** | BTS、BLACKPINK、SEVENTEEN、TWICE、IVE、aespa、Stray Kids、LE SSERAFIM ほか |
+| **無料投票の方法** | 毎日ログイン・ミッション・リワード広告視聴の併用 |
+| **見落としやすいポイント** | ラウンドごとの正確な締切時刻・1日の投票上限・ポイント有効期限 |
+
+※ラウンドごとの締切時間や1日の投票上限数、獲得ポイントの失効タイミングはアプリ内のASEA 2027イベントページに明記されています。せっかく集めたポイントが期限切れにならないよう、締切前に余裕を持って投票を完了させるのがおすすめです。
 
 <!-- es -->
 

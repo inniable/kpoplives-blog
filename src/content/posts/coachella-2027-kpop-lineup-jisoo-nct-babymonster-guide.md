@@ -64,7 +64,7 @@ faqsEs:
     a: "JISOO los viernes (9 y 16 de abril), NCT los sábados (10 y 17) y BABYMONSTER los domingos (11 y 18)."
 sources:
   - label: "The Korea Herald — Coachella 2027 K-Pop lineup featuring JISOO, NCT & BABYMONSTER"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "Coachella Official Festival Dates (Indio, California)"
     url: "https://www.coachella.com/"
 ---
@@ -85,7 +85,7 @@ The **Coachella Valley Music and Arts Festival 2027**—returning to the Empire 
 - **NCT (Saturdays):** Marking NCT's first-ever Coachella appearance, fans can expect high-energy subunit choreography and vocal layering from units including NCT 127 and NCT DREAM.
 - **BABYMONSTER (Sundays):** Fresh off topping 7.18M views at the 2026 MAMA Awards and expanding their global *CHOOM* tour into Latin America, Europe, and Saitama, BABYMONSTER's raw handheld-mic live power makes them a natural fit for Sunday night desert crowds.
 
-*(Note: For fans checking rumors about RIIZE, see our [RIIZE 2027 live schedule check](/posts/riize-2027-live-festivals-album-schedule-guide/)—RIIZE is not on the 2027 Coachella bill and is instead booked for Mexico's Tecate Pa'l Norte.)*
+*(Note: For fans checking rumors about RIIZE, see our [RIIZE 2027 live schedule check](/posts/riize-2027-live-festivals-album-schedule-guide/), RIIZE is not on the 2027 Coachella bill and is instead booked for Mexico's Tecate Pa'l Norte.)*
 
 <!-- ko -->
 
@@ -103,17 +103,25 @@ The **Coachella Valley Music and Arts Festival 2027**—returning to the Empire 
 
 <!-- jp -->
 
-**2027年4月9〜11日**および**4月16〜18日**に米カリフォルニア州インディオで開催される***『Coachella 2027』***では、K-POPアーティストが金・土・日の全日程に登場します。
+米カリフォルニア州インディオのエンパイア・ポロ・クラブで開催される***『Coachella 2027』***（**2027年4月9〜11日／4月16〜18日**）では、K-POP勢が金・土・日の全日程に出演します。
 
 ## コーチェラ 2027 K-POP日程表
 
 | 曜日 | Weekend 1 | Weekend 2 | 出演アーティスト | 注目ポイント |
 | :--- | :--- | :--- | :--- | :--- |
-| **金曜日** | 2027年4月9日 | 2027年4月16日 | **JISOO（ジス）** | BLACKPINKでの歴史的ステージに続くソロ出演 |
+| **金曜日** | 2027年4月9日 | 2027年4月16日 | **JISOO（ジス）** | BLACKPINKでの伝説的ステージに続くソロ出演 |
 | **土曜日** | 2027年4月10日 | 2027年4月17日 | **NCT** | NCT 127・NCT DREAMらを擁するコーチェラ初出演 |
 | **日曜日** | 2027年4月11日 | 2027年4月18日 | **BABYMONSTER** | [2026–27『CHOOM』ワールドツアー](/jp/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/)と連動した初出演 |
 
-（なお、一部で噂されたRIIZEの出演有無については[RIIZE 2027年ライブ日程まとめ](/jp/posts/riize-2027-live-festivals-album-schedule-guide/)をご確認ください。）
+## 3世代のK-POPが揃う砂漠の週末
+
+キャリアもカラーも異なる3組が3日間それぞれを担う点が、2027年の大きな見どころです。
+
+- **金曜日｜JISOO：** [2026 SBS歌謡大典](/jp/posts/2026-sbs-gayo-daejeon-30th-anniversary-lineup-hosts-guide/)での活躍も光るJISOOが、BLACKPINKとして歴史を刻んだ砂漠のステージへソロセットで帰還します。
+- **土曜日｜NCT：** コーチェラ初登場となるNCTは、NCT 127やNCT DREAMなどのユニットによる高密度なダンスと重層的なボーカルで観客を沸かせます。
+- **日曜日｜BABYMONSTER：** 2026 MAMAで718万回再生を記録し、中南米・欧州・さいたまへ広がるツアーを駆けるBABYMONSTERが日曜日に初参戦。ハンドマイクでの生歌が最終日を締めくくります。
+
+なお、一部で噂されたRIIZEは2027年コーチェラには出演せず、3月26日のメキシコ『Tecate Pa'l Norte』に出演予定です（詳細：[RIIZE 2027年ライブ日程まとめ](/jp/posts/riize-2027-live-festivals-album-schedule-guide/)）。
 
 <!-- es -->
 

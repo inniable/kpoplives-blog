@@ -70,13 +70,13 @@ faqsEs:
     a: "Gracias al éxito sostenido de 'LOVE ATTACK' (#5 en canciones con 4.7%), RESCENE debutó en el Top 10 de Gallup Korea directamente en el #4 (11.9%), por encima de aespa y BLACKPINK."
 sources:
   - label: "The Korea Herald — BTS reclaims Gallup Korea's Singer of the Year, Lim Young-woong extends streak"
-    url: "https://www.koreaherald.com/"
+    url: "https://www.koreaherald.com/Kpop"
   - label: "Newsis — 한국갤럽 2026 올해를 빛낸 가수·가요 30대 이하/40대 이상 전체 순위"
-    url: "https://www.newsis.com/"
+    url: "https://www.newsis.com/entertain/"
   - label: "Hankyoreh — BTS 4년 만에 1위 탈환·아이오아이 '갑자기'·리센느 4위"
-    url: "https://www.hani.co.kr/"
+    url: "https://www.hani.co.kr/arti/culture/music"
   - label: "Soompi — Gallup Korea Announces 2026 Singers And Songs Of The Year"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
 ---
 
 **A 10th-anniversary girl group reunion beat every 2026 mega-comeback for Song of the Year, while a mid-tier 2024 rookie outpolled both aespa and BLACKPINK.** Released on December 21 from **5,259 face-to-face interviews** conducted across South Korea (excluding Jeju) in July, September, and November, **Gallup Korea's 2026 "Singers and Songs of the Year"** survey delivered one of the sharpest reality checks of the year.
@@ -85,7 +85,7 @@ At the very top, **BTS** reclaimed **#1 Singer of the Year (ages 13–39)** at *
 
 ## 1. 2026 Singer of the Year Top 10 (Ages 13–39 vs. 40+)
 
-Gallup Korea separates its national sample (aged 13+) into **under-40 (13–39)** and **40+** cohorts, letting respondents freely name up to three favorite artists. Only **two pop acts—BTS and IU—cracked the Top 10 across both generations**:
+Gallup Korea separates its national sample (aged 13+) into **under-40 (13–39)** and **40+** cohorts, letting respondents freely name up to three favorite artists. Only **two pop acts, BTS and IU, cracked the Top 10 across both generations**:
 
 | Rank | Ages 13–39 | Share | Ages 40+ | Share |
 | :--- | :--- | :--- | :--- | :--- |
@@ -100,32 +100,32 @@ Gallup Korea separates its national sample (aged 13+) into **under-40 (13–39)*
 | **9** | **ILLIT** | **5.7%** | **BTS** | **6.1%** |
 | **10** | **I.O.I** *(New)* | **5.0%** | **Sung Si-kyung** | **5.6%** |
 
-Look closely at #4 in the 13–39 table: **RESCENE**—a five-member girl group outside the Big 4 labels—jumped straight into the Top 10 for the first time at **11.9%**, edging past **aespa (11.4%)** and **BLACKPINK (10.7%)**.
+Look closely at #4 in the 13–39 table: **RESCENE**, a five-member girl group outside the Big 4 labels, jumped straight into the Top 10 for the first time at **11.9%**, edging past **aespa (11.4%)** and **BLACKPINK (10.7%)**.
 
 ## 2. 2026 Song of the Year Rankings (Ages 13–39 & 40+ Top 3)
 
 Even more revealing than the artist vote is what everyday Korean listeners actually sang and remembered when interviewers asked for their top three songs of 2026:
 
 ### Ages 13–39 Top 10 Songs
-1. **I.O.I — "Suddenly" (갑자기)** — **6.5%** *(May 2026 10th-anniversary mini-album `I.O.I : LOOP`)*
-2. **Hwasa — "Good, Goodbye"** — **5.8%**
-3. **BTS — "SWIM"** — **5.0%**
-4. **IVE — "BANG BANG"** — **4.8%**
-5. **RESCENE — "LOVE ATTACK"** — **4.7%**
-6. **AKMU — "Paradise of Rumors" (소문의 낙원)** — **4.4%**
-7. **aespa — "LEMONADE"** — **3.9%**
-8. **BTS — "Spring Day" (봄날)** — **3.8%** *(2017 classic still charting nearly a decade later)*
-9. **Soyeon (i-dle) — "I'm gonna TOESA" (퇴사할게요)** — **3.5%**
-10. **BLACKPINK — "JUMP" (뛰어)** — **3.3%**
+1. **I.O.I, "Suddenly" (갑자기)**, **6.5%** *(May 2026 10th-anniversary mini-album `I.O.I : LOOP`)*
+2. **Hwasa, "Good, Goodbye"**, **5.8%**
+3. **BTS, "SWIM"**, **5.0%**
+4. **IVE, "BANG BANG"**, **4.8%**
+5. **RESCENE, "LOVE ATTACK"**, **4.7%**
+6. **AKMU, "Paradise of Rumors" (소문의 낙원)**, **4.4%**
+7. **aespa, "LEMONADE"**, **3.9%**
+8. **BTS, "Spring Day" (봄날)**, **3.8%** *(2017 classic still charting nearly a decade later)*
+9. **Soyeon (i-dle), "I'm gonna TOESA" (퇴사할게요)**, **3.5%**
+10. **BLACKPINK, "JUMP" (뛰어)**, **3.3%**
 
 ### Ages 40+ Top 3 Songs
-1. **Lim Young-woong — "Love Always Runs Away" (사랑은 늘 도망가)** — **8.5%**
-2. **Jang Yoon-jeong — "First Marriage" (초혼)** — **5.4%**
-3. **Jin Sung — "At Andong Station" (안동역에서)** — **3.6%**
+1. **Lim Young-woong, "Love Always Runs Away" (사랑은 늘 도망가)**, **8.5%**
+2. **Jang Yoon-jeong, "First Marriage" (초혼)**, **5.4%**
+3. **Jin Sung, "At Andong Station" (안동역에서)**, **3.6%**
 
 ## INNIS's Take: Public Memory Beats Fandom Streaming Farms
 
-Fandom-driven music shows and first-week album tallies measure who has the loudest core fanbase; Gallup Korea's unaided street-level interview measures **who actually broke through to normal people**. That is why **"Suddenly"**—a nostalgic synth-pop reunion single written with Jeon So-mi for I.O.I's 10th anniversary—walked past far bigger export campaigns to win Song of the Year, and why BTS placed *both* 2026's **"SWIM"** and 2017's **"Spring Day"** in the same Top 10. Equally telling is **RESCENE** at **#4 Singer** and **#5 Song ("LOVE ATTACK")**: in a year dominated by Big 4 stadium tours, an unforced earworm can still out-poll the biggest brands in K-Pop inside Korea itself.
+Fandom-driven music shows and first-week album tallies measure who has the loudest core fanbase; Gallup Korea's unaided street-level interview measures **who actually broke through to normal people**. That is why **"Suddenly"**, a nostalgic synth-pop reunion single written with Jeon So-mi for I.O.I's 10th anniversary, walked past far bigger export campaigns to win Song of the Year, and why BTS placed *both* 2026's **"SWIM"** and 2017's **"Spring Day"** in the same Top 10. Equally telling is **RESCENE** at **#4 Singer** and **#5 Song ("LOVE ATTACK")**: in a year dominated by Big 4 stadium tours, an unforced earworm can still out-poll the biggest brands in K-Pop inside Korea itself.
 
 <!-- ko -->
 

@@ -72,17 +72,17 @@ For years, Western music analysts tended to lump East Asia into a single "Asian 
 
 ### BTS Sweeps Integrated Totals and Japan's Line Music
 
-At the top of the combined regional scoreboard stood **BTS**. Following their full-length comeback album ***Arirang***, BTS captured the integrated daily No. 1 position on **59 out of 143 days**—powered by an astonishing clean sweep in Japan, where they ranked **No. 1 on Line Music every single day** of the tracking window.
+At the top of the combined regional scoreboard stood **BTS**. Following their full-length comeback album ***Arirang***, BTS captured the integrated daily No. 1 position on **59 out of 143 days**, powered by an astonishing clean sweep in Japan, where they ranked **No. 1 on Line Music every single day** of the tracking window.
 
 ### Three Countries, Three Distinct Tastes
 
 Look beneath the integrated total, however, and the regional split becomes unmistakable:
 
-- **South Korea — RESCENE's domestic surge:** Mid-size label girl group **RESCENE** led domestic listening trends, reflecting Korean listeners' strong appetite for dreamy, melody-first pop discovery.
-- **China — aespa's futuristic reign:** SM Entertainment's **aespa** topped the Chinese metrics, where high-concept visuals, metallic synth production, and bold performance charisma command massive digital engagement.
-- **Japan — Deep legacy fandom loyalty:** Japan's unbroken daily support for BTS underscores how sustained touring and multi-generational fanbases anchor the world's second-largest music market.
+- **South Korea, RESCENE's domestic surge:** Mid-size label girl group **RESCENE** led domestic listening trends, reflecting Korean listeners' strong appetite for dreamy, melody-first pop discovery.
+- **China, aespa's futuristic reign:** SM Entertainment's **aespa** topped the Chinese metrics, where high-concept visuals, metallic synth production, and bold performance charisma command massive digital engagement.
+- **Japan, Deep legacy fandom loyalty:** Japan's unbroken daily support for BTS underscores how sustained touring and multi-generational fanbases anchor the world's second-largest music market.
 
-For K-Pop labels planning 2027 comebacks, Melon's Global-K breakdown delivers a clear strategic takeaway: winning East Asia no longer means one uniform campaign—it means mastering three sharply different listener ecosystems.
+For K-Pop labels planning 2027 comebacks, Melon's Global-K breakdown delivers a clear strategic takeaway: winning East Asia no longer means one uniform campaign, it means mastering three sharply different listener ecosystems.
 
 <!-- ko -->
 

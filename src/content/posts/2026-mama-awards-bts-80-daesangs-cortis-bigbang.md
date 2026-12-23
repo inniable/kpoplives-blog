@@ -63,7 +63,7 @@ faqsEs:
     a: "Se celebraron durante dos noches, el 20 y 21 de noviembre de 2026, en el Kyocera Dome de Osaka, Japón."
 sources:
   - label: "Soompi — 2026 MAMA Awards Winners Coverage"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
   - label: "Billboard K-Pop News"
     url: "https://www.billboard.com/c/music/pop/k-pop/"
 ---
@@ -106,18 +106,28 @@ At the same time, **CORTIS** proved the future is wide open, taking home three t
 
 <!-- jp -->
 
-11月20日〜21日の2日間、日本・大阪の**京セラドーム**で開催された**2026 MAMA Awards**が、K-POPレジェンドたちの金字塔と新星の劇的な躍進を刻みながら閉幕しました。
+2026年11月20日から21日の2日間にわたり、大阪の**京セラドーム**で開催された**2026 MAMA Awards**。K-POPの歴史を塗り替えるレジェンドの金字塔と、新世代アーティストによる劇的な大躍進が交差する、記憶に残る2夜となりました。
 
 ## 2026 MAMA Awards 4大「大賞」受賞結果
 
-| 大賞部門 | 受賞者 | 作品／記録 |
+| 大賞部門 | 受賞者 | 主な作品・記録 |
 |---|---|---|
-| **Artist of the Year** | **BTS** | 歴代最多**8度目**（通算大賞80個） |
+| **Artist of the Year** | **BTS** | 歴代最多**8度目**の受賞（通算大賞80個を達成） |
 | **Album of the Year** | **BTS** | 『ARIRANG』 |
 | **Song of the Year** | **CORTIS** | 「RedRed」（計3冠の大躍進） |
-| **Fans' Choice of the Year** | **ENHYPEN** | 映画『Dune: Part Three』着想ステージが話題 |
+| **Fans' Choice of the Year** | **ENHYPEN** | 映画『Dune: Part Three』着想のコラボステージが話題 |
 
-**BTS**は計**5冠**で最多受賞を飾り、**BIGBANG**も**Music Visionary of the Year**受賞と圧巻のスペシャルステージで会場を熱狂させました。一方で新星**CORTIS**が「RedRed」で今年の歌を制したことは、2026年のK-POPシーンのダイナミックな広がりを象徴しています。
+## BTSの5冠＆通算大賞80回とBIGBANGの特別ステージ
+
+今年の最多受賞者に輝いたのは**BTS**です。Artist of the Year（歴代最多8度目）とアルバム『ARIRANG』でのAlbum of the Yearの2大賞に加え、ベスト男性グループ、Fans' Choice Top 10、そして「Swim」でのBest Song Top 10を手中に収め、計**5冠**を達成しました。これにより通算大賞受賞数は80個という前人未到の領域に到達しています。
+
+さらに**BIGBANG**は**Music Visionary of the Year**を受賞し、大阪のステージで圧巻のスペシャルパフォーマンスを披露。会場のファンはもちろん、世界中の視聴者から熱い歓声が寄せられました。
+
+## 新星CORTISの3冠達成と世代を超えたステージ
+
+世代を超えた祭典を象徴するもう一つの主役が、新星**CORTIS**です。「RedRed」で今年の歌（Song of the Year）の大賞を射止めるとともに、男性グループ・ベストダンスパフォーマンス部門を含め計**3冠**を獲得し、2026年のK-POPシーンに鮮やかな新風を吹き込みました。
+
+また、Fans' Choice of the Yearを受賞した**ENHYPEN**による映画『Dune: Part Three』から着想を得たシネマティックなコラボステージも大きな話題をさらっています。激戦となった女性部門では**ILLIT**、**IVE**、**LE SSERAFIM**らが主要部門に名を連ね、K-POPの層の厚さとダイナミックな広がりを大阪のステージ上で証明しました。
 
 <!-- es -->
 

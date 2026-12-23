@@ -90,11 +90,11 @@ faqsEs:
     a: "Tras el éxito del álbum grupal 'ARIRANG' (ganador de Artista y Álbum del Año en los 2026 MAMA Awards), su agenda 2027 gira en torno a la gira mundial 'ARIRANG' de BTS."
 sources:
   - label: "The Chosun Ilbo — BTS Jin Incheon Munhak Stadium Encore & 'Awake' Return"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "Weverse Official — #RUNSEOKJIN_EP.TOUR THE MOVIE & BTS ARIRANG Announcements"
     url: "https://weverse.io/"
   - label: "Billboard — BTS Live Viewing & Global Touring Coverage"
-    url: "https://www.billboard.com/"
+    url: "https://www.billboard.com/t/k-pop/"
   - label: "HYBE LABELS Official YouTube — Jin 'Running Wild' Official MV"
     url: "https://www.youtube.com/watch?v=uoHol5Dr_go"
 ---
@@ -139,7 +139,7 @@ Across two unforgettable nights at **Incheon Munhak Stadium (October 31 – Nove
 If you missed the arena and stadium stops across Goyang, Japan, North America, London, and Amsterdam, Jin's solo run lived on through global cinemas:
 
 - ***#RUNSEOKJIN_EP.TOUR THE MOVIE*:** Screened worldwide on **December 27–28, 2025** (opening **December 31, 2025** in South Korea, with select European and Asian theater circuits extending into **early January 2026**). Available in **ScreenX** and **4DX**, the film captured concert highlights, mission games, and backstage moments across *Happy* and *Echo*.
-- **Tour Live Viewings & 2026 Follow-Up:** During the 2025 tour, stops such as Amsterdam broadcast simultaneous cinema Live Viewings—setting the blueprint for **BTS's *ARIRANG* Japan Live Viewing in April 2026** and subsequent Japanese TV specials (such as TBS Channel broadcasts).
+- **Tour Live Viewings & 2026 Follow-Up:** During the 2025 tour, stops such as Amsterdam broadcast simultaneous cinema Live Viewings, setting the blueprint for **BTS's *ARIRANG* Japan Live Viewing in April 2026** and subsequent Japanese TV specials (such as TBS Channel broadcasts).
 
 ---
 

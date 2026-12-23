@@ -72,11 +72,11 @@ sources:
   - label: "YG Entertainment — BIGBANG Official Tour & Press Updates"
     url: "https://www.ygfamily.com/"
   - label: "Maeil Business Newspaper (MK) — BIGBANG Tokyo Dome 165,000 Fans Recap"
-    url: "https://www.mk.co.kr/"
+    url: "https://www.mk.co.kr/news/culture/"
   - label: "Chosun Ilbo — BIGBANG <XX : COSMOS> IN JAPAN 9-Year Return"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "AEG Presents Asia — BIGBANG 2027 Asia Stadium Tour Info"
-    url: "https://www.aegpresents.com/"
+    url: "https://www.aegpresents.com/tours/"
 ---
 
 165,000 fans across three consecutive nights, nine years since their last Tokyo Dome stand, and a 20th-anniversary tour built around a three-member lineup—how many second-generation K-Pop groups can walk back into Japan's most demanding concert hall in December 2026 and sell out every seat without relying on nostalgia alone?
@@ -87,7 +87,7 @@ On **December 16, 2026**, **YG Entertainment** confirmed that **BIGBANG** (**G-D
 
 - **Tour Title:** `BIGBANG 2026–2027 WORLD TOUR [ XX : COSMOS ] IN JAPAN` (20th Debut Anniversary)
 - **Performing Lineup:** G-Dragon, Taeyang, Daesung
-- **Tokyo Dome Run:** December 13 (Sun), 14 (Mon), and 15 (Tue), 2026 — **3 nights, 165,000 fans (sold out)**
+- **Tokyo Dome Run:** December 13 (Sun), 14 (Mon), and 15 (Tue), 2026, **3 nights, 165,000 fans (sold out)**
 - **Historical Gap:** First Tokyo Dome concerts in ~9 years (last performed in 2017)
 
 Addressing the crowd during the Tokyo run, the members directly referenced the gap since their previous dome tour: *"The promise we made nine years ago that we would definitely return has finally been fulfilled. Above all, being able to sing with so many fans for 20 years has been a precious and great miracle."*
@@ -122,7 +122,7 @@ For the upcoming **Fukuoka** finale and **2027 Asian stadium stops**, official u
 
 ## INNIS's Take: Why a 3-Member BIGBANG Still Owns Tokyo Dome
 
-In a year when Pollstar's Year-End chart proved K-Pop's 3rd- and 4th-generation giants can move millions of stadium tickets globally, BIGBANG pulling **165,000 fans into Tokyo Dome** as a three-member, 20-year-old act hits a completely different nerve. Modern K-Pop touring often runs on synchronized choreography, multi-version album bundling, and relentless comeback cycles. BIGBANG stripped away the excess—opening with a brand-new song (*"GiiiRIP"*) instead of hiding behind a museum setlist, leaning on a live band, and trusting that three veterans with unmistakable vocal signatures can still command a 55,000-seat room on sheer presence. The real test after Fukuoka won't be whether longtime VIPs show up in Kuala Lumpur or Kaohsiung—it's whether *"GiiiRIP"* signals a sustained creative chapter in 2027 rather than just a triumphant victory lap.
+In a year when Pollstar's Year-End chart proved K-Pop's 3rd- and 4th-generation giants can move millions of stadium tickets globally, BIGBANG pulling **165,000 fans into Tokyo Dome** as a three-member, 20-year-old act hits a completely different nerve. Modern K-Pop touring often runs on synchronized choreography, multi-version album bundling, and relentless comeback cycles. BIGBANG stripped away the excess, opening with a brand-new song (*"GiiiRIP"*) instead of hiding behind a museum setlist, leaning on a live band, and trusting that three veterans with unmistakable vocal signatures can still command a 55,000-seat room on sheer presence. The real test after Fukuoka won't be whether longtime VIPs show up in Kuala Lumpur or Kaohsiung, it's whether *"GiiiRIP"* signals a sustained creative chapter in 2027 rather than just a triumphant victory lap.
 
 <!-- ko -->
 

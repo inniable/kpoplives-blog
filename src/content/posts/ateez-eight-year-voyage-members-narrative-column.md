@@ -88,13 +88,13 @@ Unlike acts that reinvent their identity every comeback to chase fleeting social
 At the very beginning, ATEEZ received almost no mainstream attention in South Korea. Rather than fighting for scraps inside a cramped, conglomerate-dominated domestic market, they chose a far bolder path: taking their music directly to the world themselves. Just four months after launching with *TREASURE EP.1: All To Zero* (**October 24, 2018**), they embarked on their first overseas theater tour across North America and Europe. Tracks like ***"Pirate King," "Say My Name," "HALA HALA," "WAVE,"*** and the orchestral anthem ***"WONDERLAND"*** turned intimate 1,500-seat halls into seismic experiences. Spectators left telling every friend they knew: *"You have to see these eight kids live."*
 
 ### 2. The *FEVER* Era (2020–2021): Youth, Fracture, and Resilience
-As the global pandemic halted touring, ATEEZ pivoted inward with the prequel ***ZERO : FEVER*** series (*"INCEPTION," "THANXX," "Fireworks (I'm The One)," "Deja Vu"*). Rather than losing momentum without live crowds, they deepened their lore—exploring the anxieties and burning ambition of youth—and showcased unforgettable theatrical staging on Mnet's *Kingdom: Legendary War*, winning over a massive wave of domestic and Asian fans.
+As the global pandemic halted touring, ATEEZ pivoted inward with the prequel ***ZERO : FEVER*** series (*"INCEPTION," "THANXX," "Fireworks (I'm The One)," "Deja Vu"*). Rather than losing momentum without live crowds, they deepened their lore, exploring the anxieties and burning ambition of youth, and showcased unforgettable theatrical staging on Mnet's *Kingdom: Legendary War*, winning over a massive wave of domestic and Asian fans.
 
 ### 3. The *THE WORLD* Era (2022–2023): Rebellion and the First Crown
-When arenas reopened, ATEEZ returned louder, darker, and fiercer. ***THE WORLD*** trilogy—anchored by the cyber-rock revolt of ***"Guerrilla,"*** the dystopian grandeur of ***"HALAZIA,"*** the cheeky swagger of ***"BOUNCY (K-HOT CHILLI PEPPERS),"*** and ***"Crazy Form"***—shattered K-Pop's glass ceiling. In December 2023, ***THE WORLD EP.FIN : WILL*** debuted at **No. 1 on the Billboard 200**, proving a small-label group could beat the biggest names in global pop.
+When arenas reopened, ATEEZ returned louder, darker, and fiercer. ***THE WORLD*** trilogy, anchored by the cyber-rock revolt of ***"Guerrilla,"*** the dystopian grandeur of ***"HALAZIA,"*** the cheeky swagger of ***"BOUNCY (K-HOT CHILLI PEPPERS),"*** and ***"Crazy Form"***, shattered K-Pop's glass ceiling. In December 2023, ***THE WORLD EP.FIN : WILL*** debuted at **No. 1 on the Billboard 200**, proving a small-label group could beat the biggest names in global pop.
 
 ### 4. The *GOLDEN HOUR* Era (2024–2026): Coachella, Stadiums, and Dynasty
-In April 2024, ATEEZ made history on the Sahara Stage at **Coachella**—singing live over a roaring band, wielding traditional Korean motifs, and silencing every skeptic of K-Pop live stamina. From *GOLDEN HOUR : Part.1* (*"WORK"*) all the way to November 2026's ***GOLDEN HOUR : Part.6*** (*"UP"*), their fourth Billboard 200 No. 1 turned an underdog miracle into an established global dynasty.
+In April 2024, ATEEZ made history on the Sahara Stage at **Coachella**, singing live over a roaring band, wielding traditional Korean motifs, and silencing every skeptic of K-Pop live stamina. From *GOLDEN HOUR : Part.1* (*"WORK"*) all the way to November 2026's ***GOLDEN HOUR : Part.6*** (*"UP"*), their fourth Billboard 200 No. 1 turned an underdog miracle into an established global dynasty.
 
 ---
 
@@ -109,28 +109,28 @@ The first trainee to walk into KQ Entertainment, **Hongjoong** is the architectu
 Eldest member **Seonghwa** is ATEEZ's ultimate chameleon. Vocally, he glides effortlessly from airy, angelic falsettos to gritty, dramatic live belts; visually, he transforms from serene elegance into terrifying intensity the second the spotlight hits. Alongside Hongjoong ("Matz"), he serves as the warm emotional caretaker who keeps an eight-member team grounded through grueling world tours.
 
 ### 3. Yunho (윤호) — The Performance Engine and Golden Energizer
-At 186 cm, **Yunho** defies every stereotype about tall dancers—delivering razor-clean footwork, expansive athletic lines, and unshakeable stamina that anchor ATEEZ's most punishing formations. His warm, resonant tenor-baritone vocals bring bright emotional lift to choruses, while his sunny charisma makes him the group's natural mood-maker.
+At 186 cm, **Yunho** defies every stereotype about tall dancers, delivering razor-clean footwork, expansive athletic lines, and unshakeable stamina that anchor ATEEZ's most punishing formations. His warm, resonant tenor-baritone vocals bring bright emotional lift to choruses, while his sunny charisma makes him the group's natural mood-maker.
 
 ### 4. Yeosang (여상) — The Velvet Baritone and Quiet Steel
 In a group famed for explosive high energy, **Yeosang** provides the irreplaceable sonic counterweight: a rich, velvety **low-register vocal tone** that gives ATEEZ's tracks cinematic weight and mystery (unforgettable in *"HALAZIA"* and *"Dune"*). Paired with sculptural visuals and years of quiet, relentless dance and vocal improvement, he embodies ATEEZ's ethos of steady self-mastery.
 
 ### 5. San (산) — The Possessed Stage Demon and Expressive Core
-Ask any international K-Pop fan who converted them into an ATINY, and **San** is often the first name mentioned. Widely regarded as one of K-Pop's most electrifying live performers, San treats every three-minute song like a full-length film—combining ferocious body isolation and cinematic facial storytelling with surprisingly delicate, honey-smooth live vocals.
+Ask any international K-Pop fan who converted them into an ATINY, and **San** is often the first name mentioned. Widely regarded as one of K-Pop's most electrifying live performers, San treats every three-minute song like a full-length film, combining ferocious body isolation and cinematic facial storytelling with surprisingly delicate, honey-smooth live vocals.
 
 ### 6. Mingi (민기) — The Seismic Bass Rapper and Co-Lyricist
 The instant you hear *"Fix On!"* echo through a stadium, the floor shakes. **Mingi** brings a thunderous, low-tone rap delivery that turns arena concerts into rock-festival mosh pits. Co-writing ATEEZ's signature defiant lyrics alongside Hongjoong, Mingi's towering physique and raw hip-hop groove give ATEEZ's sound its unmistakable punch.
 
 ### 7. Wooyoung (우영) — The Groove Master and Heart of Team Chemistry
-**Wooyoung** brings fluid, sensual dance dynamics and effortless musicality that soften and elevate ATEEZ's razor-sharp choreography. His playful, fearless stage presence draws audiences straight into the show, while off-stage his fiercely loyal, affectionate personality acts as the social glue binding all eight members—and connecting ATEEZ deeply to fans.
+**Wooyoung** brings fluid, sensual dance dynamics and effortless musicality that soften and elevate ATEEZ's razor-sharp choreography. His playful, fearless stage presence draws audiences straight into the show, while off-stage his fiercely loyal, affectionate personality acts as the social glue binding all eight members, and connecting ATEEZ deeply to fans.
 
 ### 8. Jongho (종호) — The Fourth-Generation Vocal Fortress
-Every legendary live group needs an anchor who makes audiences gasp, and **Jongho** is ATEEZ's vocal superpower. Widely acclaimed as one of K-Pop's strongest live main vocalists, the youngest member delivers soaring, rock-solid four-octave belts *while* executing full-throttle choreography—earning global viral fame both for his vocal mastery and his playful party trick of splitting apples bare-handed while singing.
+Every legendary live group needs an anchor who makes audiences gasp, and **Jongho** is ATEEZ's vocal superpower. Widely acclaimed as one of K-Pop's strongest live main vocalists, the youngest member delivers soaring, rock-solid four-octave belts *while* executing full-throttle choreography, earning global viral fame both for his vocal mastery and his playful party trick of splitting apples bare-handed while singing.
 
 ---
 
 ## Epilogue: A Blueprint for Every Small Label Dreaming Big
 
-Eight years after *"Pirate King,"* ATEEZ's motto—**"8 Makes 1 Team"**—reads less like a slogan and more like a proven business philosophy. They proved to every small and mid-size agency in Seoul that you do not need a conglomerate's capital to headline stadiums or top the Billboard 200 four times. When eight fiercely individual artists share one compass, trust their live microphones, and treat every concert like their last, the whole world eventually climbs aboard.
+Eight years after *"Pirate King,"* ATEEZ's motto, **"8 Makes 1 Team"**, reads less like a slogan and more like a proven business philosophy. They proved to every small and mid-size agency in Seoul that you do not need a conglomerate's capital to headline stadiums or top the Billboard 200 four times. When eight fiercely individual artists share one compass, trust their live microphones, and treat every concert like their last, the whole world eventually climbs aboard.
 
 Explore ATEEZ's complete music videos and behind-the-scenes voyage on the [ATEEZ Official YouTube Channel](https://www.youtube.com/@ATEEZofficial) and [KQ ENTERTAINMENT Official YouTube](https://www.youtube.com/@KQENT).
 

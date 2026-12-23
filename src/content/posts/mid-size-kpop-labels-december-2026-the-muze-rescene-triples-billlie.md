@@ -84,11 +84,11 @@ faqsEs:
     a: "FIFTY FIFTY cierra '[Still LoBubble]' en Kuala Lumpur (12 dic.) y Singapur (13 dic.), mientras ONF celebrará 'DAY and NIGHT' el 9 y 10 de enero de 2027 en el KBS Arena de Seúl."
 sources:
   - label: "The Chosun Ilbo — RESCENE 'PULSE' Comeback & Brand Expansion"
-    url: "https://www.chosun.com/"
+    url: "https://www.chosun.com/entertainments/"
   - label: "Star News Korea — Woni Brand Reputation, Billlie in Spain & FIFTY FIFTY Asia Tour"
     url: "https://www.starnewskorea.com/"
   - label: "Top Star News — ONF 2027 Solo Concert & AAA 2026 Kaohsiung Lineup"
-    url: "https://www.topstarnews.net/"
+    url: "https://www.topstarnews.net/news/articleList.html?sc_section_code=S1N1"
   - label: "RESCENE Official YouTube — 'LOVE ATTACK' Official MV"
     url: "https://www.youtube.com/watch?v=9XttLI0oH0I"
 ---
@@ -117,7 +117,7 @@ Following our earlier spotlight on [StrangeLab's genderless trailblazers XLOV cr
 No mid-size agency story in late 2026 is more instructive than **The Muze Entertainment** and its five-member girl group **RESCENE** ([read our full RESCENE narrative column](/posts/rescene-scent-to-stardom-complete-narrative-column/)).
 
 - **Musical Identity (`PULSE` & Musk Scent Concept):** Released on **November 3, 2026**, RESCENE's 4th mini-album ***PULSE*** paired the group's signature perfumery motif with a warm **musk** note and "pulse point" imagery through title track ***"With"***—cementing an unmistakable sonic lane.
-- **Organic Viral-to-Mainstream Conversion:** Riding member **Woni's** breakout YouTube charisma and viral memes—which propelled Woni to **No. 1 in November 2026's individual idol brand reputation rankings**—RESCENE crossed effortlessly into mainstream Korean TV (including KBS's *2 Days & 1 Night*).
+- **Organic Viral-to-Mainstream Conversion:** Riding member **Woni's** breakout YouTube charisma and viral memes—which propelled Woni to **No. 1 in November 2026's individual idol brand reputation rankings**, RESCENE crossed effortlessly into mainstream Korean TV (including KBS's *2 Days & 1 Night*).
 - **Aggressive December Brand Touchpoints:** Instead of vanishing after music shows, The Muze stacked real-world lifestyle collaborations across Seoul and gaming:
   - **Wacky WiLLy Winter Home Party Pop-Up** launching **December 1**
   - **CU Convenience Store** *PULSE* pop-up & themed lunchbox stamp promotions
@@ -128,7 +128,7 @@ No mid-size agency story in late 2026 is more instructive than **The Muze Entert
 
 ## 3. Europe, Southeast Asia & Modular Units: How Five More Labels Are Winning
 
-1. **Modhaus (`tripleS Aura`, Dec. 11):** Just days after closing their `<ANDLESS>` North American run and performing at **AAA 2026**, Modhaus keeps its 24-member modular ecosystem humming with the **December 11 debut of `tripleS Aura`**—proving year-round release velocity without member burnout.
+1. **Modhaus (`tripleS Aura`, Dec. 11):** Just days after closing their `<ANDLESS>` North American run and performing at **AAA 2026**, Modhaus keeps its 24-member modular ecosystem humming with the **December 11 debut of `tripleS Aura`**, proving year-round release velocity without member burnout.
 2. **Mystic Story (`Billlie` in Spain):** While most agencies funnel budgets into Tokyo and Los Angeles, Mystic Story's repeat commitment to **Barcelona's *Korea Spotlight 2026*** paid off with a high-profile appearance at Spain's **60th-anniversary LOS40 Music Awards Santander 2026**, opening direct doors to Spanish-language pop media.
 3. **WM Entertainment (`ONF` Jan. 9–10):** Fresh off *ONF:MY SELF* and international fanmeetings, ONF opened general Ticketlink sales for ***2027 ONF CONCERT : DAY and NIGHT*** at Seoul's **KBS Arena** ([see our full Winter 2026–2027 Seoul Concert Guide](/posts/2026-christmas-2027-new-year-kpop-concerts-seoul-tokyo-guide/)).
 4. **ATTRAKT (`FIFTY FIFTY`) & S2 (`KISS OF LIFE`):** **FIFTY FIFTY** locks in Southeast Asian momentum with back-to-back **`[Still LoBubble]`** stops in **Kuala Lumpur (Dec. 12)** and **Singapore's Capitol Theatre (Dec. 13)** while launching official **TWENY 1st Generation** membership on Weverse, and **KISS OF LIFE** joins RESCENE and tripleS on the **AAA 2026** stage in Taiwan.

@@ -92,11 +92,11 @@ faqsEs:
     a: "Sí; los organizadores indicaron que próximamente se anunciarán nuevas etapas para Latinoamérica y la región de Asia-Pacífico."
 sources:
   - label: "Forbes — 'KPop Demon Hunters' Golden World Tour 2027 Schedule & AEG Rollout"
-    url: "https://www.forbes.com/"
+    url: "https://www.forbes.com/entertainment/"
   - label: "AEG Presents UK — KPop Demon Hunters Golden World Tour Arena Dates"
     url: "https://www.aegpresents.co.uk/"
   - label: "Billboard — KPop Demon Hunters Tour Launch & London O2 Finale Coverage"
-    url: "https://www.billboard.com/"
+    url: "https://www.billboard.com/t/k-pop/"
   - label: "Sony Pictures Animation Official YouTube — 'Golden' Official Lyric Video"
     url: "https://www.youtube.com/watch?v=yebNIHKAC4A"
 ---
@@ -180,10 +180,10 @@ After a brief late-August break, the production crosses the Atlantic to Switzerl
 
 ## 4. What to Expect Inside the Show: Stage Tech, Setlist & Cast Clarification
 
-Before buying tickets, fans—especially devoted followers of the soundtrack—should understand exactly how the arena experience is structured:
+Before buying tickets, fans, especially devoted followers of the soundtrack, should understand exactly how the arena experience is structured:
 
 ### 1) Dedicated Live Performers vs. Original Film Cast
-Official tour advisories clarify that the *Golden World Tour* brings **HUNTR/X** (**Rumi, Mira, and Zoey**) to stage via **cutting-edge animation visuals paired with dedicated live touring singers, dancers, stunt performers, and acrobats**. It is **not** a concert headlined nightly by the film's speaking voice actors (**Arden Cho, May Hong, Ji-young Yoo**) or soundtrack studio vocalists (**EJAE, Audrey Nuna, Rei Ami**)—though online fandom speculation continues around potential surprise appearances in major hub cities like Los Angeles or New York.
+Official tour advisories clarify that the *Golden World Tour* brings **HUNTR/X** (**Rumi, Mira, and Zoey**) to stage via **cutting-edge animation visuals paired with dedicated live touring singers, dancers, stunt performers, and acrobats**. It is **not** a concert headlined nightly by the film's speaking voice actors (**Arden Cho, May Hong, Ji-young Yoo**) or soundtrack studio vocalists (**EJAE, Audrey Nuna, Rei Ami**), though online fandom speculation continues around potential surprise appearances in major hub cities like Los Angeles or New York.
 
 ### 2) Characters & Music Beyond HUNTR/X
 Alongside soundtrack anthems led by ***"Golden"***, the live storyline incorporates fan-favorite antagonists the **Saja Boys** as well as scene-stealing spirit companion **Derpy the Tiger**, turning the arena into a synchronized musical stunt-and-projection spectacle tailored for both K-Pop concertgoers and younger animation fans (hence the weekend matinee schedules).

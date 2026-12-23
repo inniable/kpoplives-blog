@@ -56,7 +56,7 @@ faqsEs:
     a: "Yeonjun de TXT ganó Mejor Artista Masculino y Soyeon de (G)I-DLE ganó Mejor Artista Femenina."
 sources:
   - label: "Soompi — 2026 MAMA Awards Coverage"
-    url: "https://www.soompi.com/"
+    url: "https://www.soompi.com/latest"
 ---
 
 Among the standout individual victories at the **2026 MAMA Awards** in Osaka, two fourth-generation powerhouses took home the ceremony's top solo honors: **TXT's Yeonjun** won **Best Male Artist**, while **(G)I-DLE's Soyeon** claimed **Best Female Artist**.
@@ -75,7 +75,7 @@ Both wins underscore how far K-Pop's solo ecosystem has matured in 2026:
 - **Yeonjun (TXT):** Long celebrated as a quintessential fourth-generation all-rounder, Yeonjun translated his razor-sharp choreography, stage charisma, and hip-hop-inflected solo style into mainstream solo acclaim—even as TXT's group album [*PERFECT STORM*](/posts/txt-perfect-storm-1-5-million-sales-column/) simultaneously shattered physical sales milestones. His solo momentum also carries directly into his confirmed [Day 2 solo stage at the 2027 Golden Disc Awards in Hanoi](/posts/2027-golden-disc-awards-hanoi-lineup-cortis-zb1-yeonjun/).
 - **Soyeon ((G)I-DLE):** One of K-Pop's most influential songwriter-producers, Soyeon's victory recognizes an artist who commands every layer of her music—from sharp lyrical hooks to fearless conceptual direction.
 
-Rather than waiting for group hiatuses, K-Pop's leading fourth-generation voices are now building **parallel solo legacies** at the peak of their group careers—a shift clearly visible across the [2026 MAMA Awards complete winners list](/posts/2026-mama-awards-complete-winners-list-guide/).
+Rather than waiting for group hiatuses, K-Pop's leading fourth-generation voices are now building **parallel solo legacies** at the peak of their group careers, a shift clearly visible across the [2026 MAMA Awards complete winners list](/posts/2026-mama-awards-complete-winners-list-guide/).
 
 <!-- ko -->
 
