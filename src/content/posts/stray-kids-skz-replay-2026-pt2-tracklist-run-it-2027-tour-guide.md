@@ -18,6 +18,7 @@ readTimeEs: "7 min de lectura"
 tags: ["Stray Kids", "SKZ-REPLAY 2026 Pt. 2", "Irreplaceable", "RUN IT World Tour", "Gocheok Sky Dome", "Lee Know", "NMIXX Bae", "K-Pop Concerts"]
 coverImage: "/images/cover-stray-kids-skz-replay-2026-run-it.webp"
 coverAlt: "Atmospheric crimson and metallic silver dome stadium stage with laser beams and glowing lightstick ocean representing Stray Kids SKZ-REPLAY 2026 Pt. 2 and RUN IT 2027 World Tour"
+coverCredit: "Original Editorial Artwork by KPOP LIVES"
 featured: true
 summaryEn: "Stray Kids are closing out 2026 with a two-part sprint: 'SKZ-REPLAY 2026 Pt. 2' drops December 17 at 2:00 PM KST with 21 tracks led by new full-group title track 'Irreplaceable' and HAN's '1, 2, 3, 4, 5 (feat. Bae of NMIXX),' right after Coupang Play opened streaming passes on December 15 for the January 2 finale of their <RUN IT SEOUL SPECIAL> dome shows (Jan 1–2 at Gocheok Sky Dome). Those New Year dates open a massive 2027 stadium run across Japan, North America, and Europe—carrying extra emotional weight because Lee Know will enlist in Q1 2027 and sit out the western stadium legs."
 summaryKo: "스트레이 키즈가 연말과 새해를 잇는 초대형 2연타에 나섰습니다. 12월 15일 오후 2시 쿠팡플레이가 2027년 1월 2일 고척스카이돔 <RUN IT SEOUL SPECIAL> 파이널 생중계 이용권 판매를 시작한 데 이어, 12월 17일 오후 2시(KST)에는 신곡 'Irreplaceable'과 NMIXX 배이 피처링곡 등 총 21트랙을 담은 'SKZ-REPLAY 2026 Pt. 2'가 전 세계 동시 발매됩니다. 일본 닛산·얀마 스타디움과 북미·유럽 스타디움으로 이어지는 2027 <RUN IT> 투어는 리노의 2027년 1분기 군 입대 공백 전 8인 완전체와 호흡하는 결정적 분기점이 됩니다."

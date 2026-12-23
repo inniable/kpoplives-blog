@@ -18,6 +18,7 @@ readTimeEs: "4 min de lectura"
 tags: ["ASEA 2027", "How to Vote", "Idol Champ", "Mubeat", "K-Pop Awards"]
 coverImage: "/images/cover-asea-2027-global-voting.webp"
 coverAlt: "ASEA 2027 global fan voting guide cover"
+coverCredit: "Original Editorial Artwork by KPOP LIVES"
 featured: false
 summaryEn: "Global fan voting for the Asia Star Entertainer Awards (ASEA) 2027 opened on November 26, 2026 across mobile apps including Idol Champ and Mubeat. Here is a clear step-by-step guide on how international fans can collect voting tickets and cast votes for top nominees such as BTS, BLACKPINK, SEVENTEEN, TWICE, IVE, aespa, Stray Kids, and LE SSERAFIM."
 summaryKo: "2026년 11월 26일 개막한 'ASEA 2027' 글로벌 팬 투표는 아이돌챔프(Idol Champ)와 뮤빗(Mubeat) 등 공식 모바일 앱에서 진행됩니다. 해외·국내 팬들이 앱 설치부터 투표권 수집, 부문별 투표까지 바로 따라 할 수 있는 단계별 가이드와 주요 후보를 정리했습니다."

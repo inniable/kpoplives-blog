@@ -19,6 +19,7 @@ readTimeEs: "4 min de lectura"
 tags: ["RIIZE", "Live Schedule", "Tecate Pa'l Norte", "2027 Comeback", "SM Entertainment"]
 coverImage: "/images/cover-riize-pal-norte-2027.webp"
 coverAlt: "RIIZE live performance promotional cover"
+coverCredit: "Photo by TenAsia / Wikimedia Commons (CC BY 3.0)"
 featured: false
 summaryEn: "Looking for RIIZE's confirmed 2027 live schedule? RIIZE is officially booked for Mexico's Tecate Pa'l Norte festival on March 26, 2027 (as the sole K-Pop act) and is preparing their 2nd full-length studio album for Q1 2027. Meanwhile, RIIZE is not on the official 2027 Coachella lineup, and no standalone 2027 Japan tour dates have been announced yet."
 summaryKo: "라이즈(RIIZE)의 2027년 확정 라이브 일정을 정리했습니다. 라이즈는 2027년 3월 26일 멕시코 'Tecate Pa'l Norte' 페스티벌 개막일 무대에 K-POP 유일 아티스트로 출연을 확정했으며, 2027년 1분기(Q1) 정규 2집 발매를 준비 중입니다. 코첼라 2027 공식 라인업에는 포함되지 않았으며, 2027년 일본 단독 투어 일정은 아직 발표되지 않았습니다."

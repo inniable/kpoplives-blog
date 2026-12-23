@@ -19,6 +19,7 @@ readTimeEs: "5 min de lectura"
 tags: ["SBS Gayo Daejeon", "2026 Lineup", "Christmas K-Pop", "Stray Kids", "IVE"]
 coverImage: "/images/cover-2026-christmas-2027-newyear-kpop-concerts.webp"
 coverAlt: "2026 SBS Gayo Daejeon 30th anniversary lineup cover"
+coverCredit: "Original Editorial Artwork by KPOP LIVES"
 featured: false
 summaryEn: "Celebrating its 30th anniversary, the 2026 SBS Gayo Daejeon expands into a 2-day Christmas festival on December 24 and 25 at KINTEX, featuring 44 acts across K-Pop generations—from BoA, U-KNOW, SHINee, CL, and T-ARA to Stray Kids, TXT, ENHYPEN, IVE, RIIZE, BABYMONSTER, and CORTIS—alongside special homage and senior-junior collaboration stages."
 summaryKo: "30주년을 맞은 '2026 SBS 가요대전'이 사상 첫 이틀 축제(12월 24~25일, 일산 킨텍스)로 확대 개최됩니다. BoA·유노윤호·SHINee·CL·티아라 등 레전드부터 Stray Kids·TXT·ENHYPEN·IVE·RIIZE·BABYMONSTER·CORTIS까지 총 44팀이 날짜별로 무대에 오르며 30년사를 돌아보는 오마주·선후배 합동 무대를 선보입니다."

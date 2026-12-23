@@ -18,6 +18,7 @@ readTimeEs: "5 min de lectura"
 tags: ["Virtual K-Pop", "WINKX", "H3ARUS", "PLAVE", "AI Idols"]
 coverImage: "/images/cover-winkx-virtual-boyband.webp"
 coverAlt: "Virtual K-Pop groups 2026 2027 hub guide cover"
+coverCredit: "Photo by SteveHopson / Wikimedia Commons (CC BY 3.0)"
 featured: false
 summaryEn: "Late 2026 marked a turning point for virtual K-Pop as new models diverged sharply: Titan Content debuted healing virtual boy band WINKX ('Halo'), KAIVERSE launched hyper-realistic generative AI group H3ARUS ('CRUSH'), and Mnet teamed with Bandai Namco for a new virtual boy group survival IP—all chasing the live-fandom benchmark set by PLAVE."
 summaryKo: "2026년 하반기 K-POP 버추얼 시장은 세 갈래로 빠르게 분화하고 있습니다. 실시간 모션캡처와 인간 아티스트 기반의 플레이브(PLAVE)가 세운 팬덤 공식을 잇는 타이탄콘텐츠의 'WINKX(Halo)', 완전 생성형 AI를 전면에 내세운 KAIVERSE의 'H3ARUS(CRUSH)', 그리고 Mnet×반다이남코의 신규 서바이벌 IP까지 2026–2027 핵심 흐름을 한눈에 정리했습니다."

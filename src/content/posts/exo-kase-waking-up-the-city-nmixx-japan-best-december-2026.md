@@ -19,6 +19,7 @@ readTimeEs: "4 min de lectura"
 tags: ["EXO-KASE", "Kai", "Sehun", "NMIXX", "December 2026"]
 coverImage: "/images/cover-skz-suiatsu-txt-oricon.webp"
 coverAlt: "EXO-KASE and NMIXX December 2026 releases cover"
+coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
 featured: false
 summaryEn: "December 2026 opened with major unit and Japan-market releases: SM Entertainment launched EXO-KASE (Kai & Sehun) with the hip-hop dance mini album 'Waking Up The City' on December 1 ahead of their 2027 'SILENT CITY' fancon tour, while JYP's NMIXX prepares to release their Japanese best album 'N=MIXX' on December 9."
 summaryKo: "2026년 12월 초 가요계는 대형 유닛 출격과 일본 베스트 앨범으로 문을 열었습니다. SM엔터테인먼트는 12월 1일 EXO 카이·세훈의 신규 유닛 EXO-KASE('Waking Up The City')를 론칭하며 2027년 팬콘 투어 'SILENT CITY'를 예고했고, NMIXX는 12월 9일 일본 베스트 앨범 'N=MIXX'를 발매합니다."

@@ -18,6 +18,7 @@ readTimeEs: "4 min de lectura"
 tags: ["oftheblue", "oblu", "JYP Entertainment", "SQU4D", "2027 Debut"]
 coverImage: "/images/cover-5th-gen.webp"
 coverAlt: "oftheblue JYP SQU4D 2027 rookie boy group guide cover"
+coverCredit: "Original Editorial Artwork by KPOP LIVES"
 featured: false
 summaryEn: "JYP Entertainment's SQU4D division (home to NMIXX) is launching a new 4-member boy group named oftheblue (also known as oblu) on January 11, 2027 with their debut mini-album 'out of the blue.' Following their November 11, 2026 pre-debut single 'Aerotherapy,' members Jayden, Shane, Cha Minjoon, and Kang Ian are poised to lead early-2027 5th-gen rookie buzz."
 summaryKo: "NMIXX가 소속된 JYP엔터테인먼트 SQU4D 본부가 4인조 신인 보이그룹 'oftheblue(오브더블루, 약칭 oblu)'를 2027년 1월 11일 정식 데뷔시킵니다. 11월 11일 공개한 프리데뷔 싱글 'Aerotherapy(풍선인간)'에 이어, 제이든·쉐인·차민준·강이안 4명의 멤버가 첫 미니앨범 'out of the blue'로 2027년 새해 5세대 보이그룹 판도에 합류합니다."

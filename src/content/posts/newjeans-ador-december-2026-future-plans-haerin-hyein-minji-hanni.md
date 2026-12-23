@@ -18,6 +18,7 @@ readTimeEs: "5 min de lectura"
 tags: ["NewJeans", "ADOR", "Haerin", "Hyein", "Minji", "Hanni"]
 coverImage: "/images/cover-seoul-studio.webp"
 coverAlt: "Seoul K-Pop music studio editorial backdrop for ADOR NewJeans 2027 roadmap coverage"
+coverCredit: "Original Editorial Artwork by KPOP LIVES"
 featured: true
 summaryEn: "On December 8, 2026, ADOR issued an official statement on Weverse outlining the next chapter for NewJeans. Haerin and Hyein will continue under the NewJeans name and release a new album in the first half of 2027—the group's first music in nearly three years since 'Supernatural' (June 2024). Meanwhile, Minji is preparing to pursue an acting career, and Hanni is working on solo music. ADOR confirmed that all four members remain open to future group activities together, while Danielle—whose exclusive contract was terminated in December 2025—was not included in the announcement."
 summaryKo: "2026년 12월 8일 어도어(ADOR)가 위버스 공식 공지를 통해 뉴진스 멤버들의 향후 활동 로드맵을 발표했습니다. 해린과 혜인은 '뉴진스(NewJeans)' 이름으로 2027년 상반기 새 앨범(2024년 6월 'Supernatural' 이후 약 3년 만의 신보)을 발매하며, 민지는 배우 활동, 하니는 솔로 가수 활동을 준비합니다. 어도어는 4인 모두 향후 팀 활동 가능성을 열어두고 있다고 밝혔으며, 2025년 12월 전속계약이 해지된 다니엘은 이번 발표에서 제외되었습니다."

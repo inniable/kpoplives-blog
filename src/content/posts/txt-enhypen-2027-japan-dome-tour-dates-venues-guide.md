@@ -18,6 +18,7 @@ readTimeEs: "4 min de lectura"
 tags: ["TXT", "ENHYPEN", "Japan Dome Tour", "2027 Concerts", "HYBE"]
 coverImage: "/images/cover-txt-storm.webp"
 coverAlt: "TXT and ENHYPEN 2027 Japan dome tours cover"
+coverCredit: "Photo by Dispatch / Wikimedia Commons (CC BY 3.0)"
 featured: false
 summaryEn: "Both TOMORROW X TOGETHER (<STEAL THE WIND>) and ENHYPEN ('BLOOD SAGA') have locked in major 4-dome Japan schedules running from December 2026 through February 2027 across Tokyo Dome, Kyocera Dome Osaka, Mizuho PayPay Dome Fukuoka, and Vantelin Dome Nagoya."
 summaryKo: "투모로우바이투게더(TXT)와 엔하이픈(ENHYPEN)이 2026년 12월부터 2027년 2월까지 일본 4대 돔(도쿄·오사카·후쿠오카·나고야)을 순회하는 대규모 돔 투어 일정을 확정했습니다. 두 그룹의 도시별 정확한 공연 날짜와 공연장을 한눈에 비교할 수 있도록 정리했습니다."

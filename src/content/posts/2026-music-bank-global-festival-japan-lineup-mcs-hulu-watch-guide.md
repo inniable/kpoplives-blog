@@ -18,6 +18,7 @@ readTimeEs: "6 min de lectura"
 tags: ["Music Bank Global Festival", "Stray Kids", "MISAMO", "aespa", "IVE", "RIIZE", "Hulu"]
 coverImage: "/images/cover-world-tour.webp"
 coverAlt: "2026 Music Bank Global Festival in Japan stadium concert guide cover"
+coverCredit: "KPOP LIVES Editorial Archive"
 featured: true
 summaryEn: "The 2026 Music Bank Global Festival in Japan takes over Tokyo's MUFG Stadium (Japan National Stadium) on December 12 and 13, 2026. Hosted by actor Kim Jae-won alongside Day 1 co-MC Sana (MISAMO/TWICE) and Day 2 co-MC Jang Won-young (IVE), the two-night stadium festival features 25 top acts including MISAMO, Nayeon, aespa, ATEEZ, RIIZE, Stray Kids, IVE, LE SSERAFIM, and ZEROBASEONE. In Japan, Hulu will stream both nights exclusively on December 29 and 30 at 20:30 JST at no extra cost for subscribers, followed by catch-up VOD."
 summaryKo: "2026년 12월 12일(토)~13일(일) 도쿄 MUFG 스타디움(국립경기장)에서 초대형 K-POP 축제 '2026 뮤직뱅크 글로벌 페스티벌 인 재팬'이 개최됩니다. 배우 김재원이 양일 진행을 맡고 1일차 사나(MISAMO), 2일차 장원영(IVE)이 스페셜 MC로 호흡을 맞춥니다. Stray Kids, MISAMO, aespa, IVE, LE SSERAFIM, ATEEZ, RIIZE 등 총 25팀의 날짜별 라인업과 일본 Hulu 독점 방송(12월 29~30일 20:30)·다시보기 방법을 완벽 정리했습니다."

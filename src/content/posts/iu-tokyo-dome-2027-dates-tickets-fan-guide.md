@@ -18,6 +18,7 @@ readTimeEs: "4 min de lectura"
 tags: ["IU", "Tokyo Dome", "2027 Tour", "Tickets", "Japan Concert"]
 coverImage: "/images/cover-iu-tokyo-dome-2027.webp"
 coverAlt: "IU Tokyo Dome 2027 concert guide cover"
+coverCredit: "Photo by 티비텐 / Wikimedia Commons (CC BY 4.0)"
 featured: false
 summaryEn: "IU will hold two historic standalone concerts at Japan's Tokyo Dome on April 7 and 8, 2027—becoming the first Korean female solo artist ever to headline the 55,000-seat venue—as part of a new international tour beginning in January 2027. While Japan fanclub presale and general ticket dates have not yet been announced by EDAM Entertainment, fans can prepare key ticketing accounts in advance."
 summaryKo: "아이유(IU)가 2027년 1월 시작되는 새 글로벌 투어의 일환으로 2027년 4월 7~8일 한국 여성 솔로 가수 최초의 도쿄돔 단독 콘서트를 개최합니다. 일본 팬클럽 선행 및 일반 예매 일정은 아직 공식 발표 전이지만, 티켓 오픈 전 미리 준비해 두어야 할 핵심 체크리스트를 정리했습니다."

@@ -18,6 +18,7 @@ readTimeEs: "4 min de lectura"
 tags: ["Golden Disc Awards", "2027 GDA", "Hanoi", "How to Watch", "Lineup"]
 coverImage: "/images/cover-golden-disc-2027-hanoi.webp"
 coverAlt: "2027 Golden Disc Awards in Hanoi promotional cover"
+coverCredit: "Photo by TV10 / Wikimedia Commons (CC BY 4.0)"
 featured: false
 summaryEn: "The 41st Golden Disc Awards will take place on January 9 and 10, 2027 at 8:00 PM KST on an outdoor stage at the Vietnam Exposition Center (VEC) in Hanoi. Sung Si-kyung and Mun Ka-young return as MCs, alongside first-wave performers CORTIS, ZEROBASEONE, and TXT's Yeonjun. Official global TV and streaming platforms will be announced closer to the ceremony."
 summaryKo: "제41회 골든디스크 어워즈가 2027년 1월 9일(토)과 10일(일) 양일간 오후 8시(KST) 베트남 하노이 Vietnam Exposition Center(VEC) 야외 특설 무대에서 열립니다. MC는 성시경·문가영이 맡으며 1차 라인업으로 CORTIS, ZEROBASEONE, TXT 연준이 확정되었습니다. 공식 TV 생중계 및 글로벌 OTT 스트리밍 채널은 추후 공지될 예정입니다."

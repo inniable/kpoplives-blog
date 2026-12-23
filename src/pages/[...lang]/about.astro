@@ -42,13 +42,21 @@ const leads: Record<Lang, string> = {
           <h2>우리가 다루는 이야기</h2>
           <ul>
             <li><strong>글로벌 K-POP 뉴스:</strong> 컴백 소식, 빌보드·스포티파이 글로벌 차트 성과, 월드 투어 일정 등 핵심 이슈를 정확하고 빠르게 전합니다.</li>
-            <li><strong>심층 영문 칼럼 &amp; 음악 비평:</strong> 5세대 사운드 트렌드, 송캠프 프로덕션, 팬덤 문화, 글로벌 공연 산업을 깊이 있게 분석합니다.</li>
+            <li><strong>심층 칼럼 &amp; 음악 비평:</strong> 5세대 사운드 트렌드, 송캠프 프로덕션, 팬덤 문화, 글로벌 공연 산업을 깊이 있게 분석합니다.</li>
             <li><strong>4개 국어 현지화 에디션:</strong> 전 세계 독자들이 자연스럽게 읽을 수 있도록 영어(EN)·한국어(KR)·일본어(JP)·스페인어(ES) 전용 페이지를 제공합니다.</li>
           </ul>
 
-          <h2>편집 원칙</h2>
-          <p>모든 기사는 공식 기획사 발표, 공식 채널, 공인 차트 데이터를 기반으로 사실 확인을 거쳐 발행하며, 아티스트와 저작권자의 권리를 존중합니다.</p>
-          <p>제보, 협업, 문의 사항은 <a href={localizePath(lang, '/contact')}>문의하기 페이지</a>를 통해 편하게 연락해 주세요.</p>
+          <h2>편집국 &amp; 필진 소개</h2>
+          <ul>
+            <li><strong>INNIS (수석 에디터 · 음악 비평 &amp; 라이브 데스크):</strong> 서울을 기반으로 글로벌 K-POP 투어, 일본 돔·스타디움 티켓팅 구조, 음반·프로덕션 비평을 총괄합니다.</li>
+            <li><strong>TOM.PAGE (산업·차트 분석):</strong> 빌보드·오리콘·스포티파이 글로벌 데이터와 엔터테인먼트 산업 구조·투어 경제를 분석합니다.</li>
+            <li><strong>JANE.LEE (컬처 &amp; 팬덤 데스크):</strong> 해외 팬덤 문화, 한국 현지 라이프스타일, 글로벌 K-컬처 트렌드를 다룹니다.</li>
+            <li><strong>KPOP LIVES Desk (뉴스룸 공동 데스크):</strong> 공식 기획사 발표·시상식·컴백 일정의 다국어 교차 검증 및 속보 업데이트를 담당합니다.</li>
+          </ul>
+
+          <h2>편집 · 팩트체크 및 저작권 원칙</h2>
+          <p>모든 기사는 공식 기획사 보도자료, 아티스트 공식 채널, 공인 차트(Billboard·Oricon·Spotify·Circle) 등 1차 출처를 교차 검증해 발행합니다. 가십·루머·팬덤 갈등 조장 기사는 다루지 않으며, 사이트 내 모든 사진과 그래픽은 공식 CC BY 라이선스 또는 편집국 자체 제작 에디토리얼 아트워크만 사용합니다.</p>
+          <p>제보, 정정 요청, 협업 문의는 <a href={localizePath(lang, '/contact')}>문의하기 페이지</a>를 통해 편하게 연락해 주세요.</p>
         </>
       ) : lang === 'jp' ? (
         <>
@@ -59,8 +67,16 @@ const leads: Record<Lang, string> = {
             <li><strong>4言語ネイティブ版：</strong> 世界中の読者が自然に楽しめるよう、英語・韓国語・日本語・スペイン語の専用エディションを展開しています。</li>
           </ul>
 
-          <h2>編集方針</h2>
-          <p>すべての記事は公式発表・公式チャンネル・公認チャートデータに基づいて執筆し、アーティストと著作権者の権利を尊重しています。お問い合わせは<a href={localizePath(lang, '/contact')}>お問い合わせページ</a>よりご連絡ください。</p>
+          <h2>編集部・執筆陣</h2>
+          <ul>
+            <li><strong>INNIS（チーフエディター・音楽批評＆ライブ担当）：</strong>ソウルを拠点に、日本ドーム・スタジアム公演のチケット戦略、音楽プロダクション批評を統括。</li>
+            <li><strong>TOM.PAGE（チャート・産業分析）：</strong>Billboard・オリコン・SpotifyのグローバルデータとK-POPライブ市場を分析。</li>
+            <li><strong>JANE.LEE（カルチャー＆ファンダム担当）：</strong>世界のファンダム文化や韓国ローカルのトレンドを取材・執筆。</li>
+            <li><strong>KPOP LIVES Desk（ニュースルーム共同デスク）：</strong>公式発表・授賞式・カムバック日程の多言語ファクトチェックおよび速報更新を担当。</li>
+          </ul>
+
+          <h2>編集・ファクトチェック・著作権方針</h2>
+          <p>すべての記事は公式発表・公式チャンネル・公認チャートデータに基づいて事実確認を行い、ゴシップや扇情的な噂記事は扱いません。掲載画像はCC BYライセンス確認済み素材または編集部オリジナル制作物のみを使用しています。訂正依頼やお問い合わせは<a href={localizePath(lang, '/contact')}>お問い合わせページ</a>よりご連絡ください。</p>
         </>
       ) : lang === 'es' ? (
         <>
@@ -71,8 +87,16 @@ const leads: Record<Lang, string> = {
             <li><strong>Cuatro ediciones internacionales:</strong> Contenido dedicado en inglés, coreano, japonés y español pensado para lectores de todo el mundo.</li>
           </ul>
 
-          <h2>Estándares editoriales</h2>
-          <p>Cada artículo se verifica con fuentes oficiales, sellos discográficos y listas reconocidas, respetando estrictamente los derechos de autor. Puedes escribirnos desde nuestra <a href={localizePath(lang, '/contact')}>página de contacto</a>.</p>
+          <h2>Equipo editorial y autores</h2>
+          <ul>
+            <li><strong>INNIS (Editor jefe · Crítica musical y giras):</strong> Con base en Seúl, dirige la cobertura de giras en estadios de Japón y el mundo, guías de boletos y crítica de producción.</li>
+            <li><strong>TOM.PAGE (Datos e industria):</strong> Analiza listas globales de Billboard, Oricon y Spotify junto con la economía de los conciertos K-Pop.</li>
+            <li><strong>JANE.LEE (Cultura y fandom):</strong> Explora la cultura fan internacional, el contexto cultural coreano y los nuevos talentos emergentes.</li>
+            <li><strong>KPOP LIVES Desk (Redacción multilingüe):</strong> Encargada de la verificación cruzada en cuatro idiomas de comunicados oficiales, premios y calendarios.</li>
+          </ul>
+
+          <h2>Estándares editoriales y derechos de autor</h2>
+          <p>Cada artículo se verifica con fuentes primarias oficiales, sellos discográficos y listas reconocidas, evitando el amarillismo o rumores sin confirmar. Todas las imágenes provienen de fuentes con licencia CC BY verificada o arte editorial original. Para correcciones o prensa, contáctanos desde nuestra <a href={localizePath(lang, '/contact')}>página de contacto</a>.</p>
         </>
       ) : (
         <>
@@ -83,9 +107,16 @@ const leads: Record<Lang, string> = {
             <li><strong>Four Native Editions:</strong> Dedicated English, Korean, Japanese, and Spanish editions tailored for K-Pop readers worldwide.</li>
           </ul>
 
-          <h2>Our Editorial Commitment</h2>
-          <p>Every dispatch is fact-checked against official agency statements, verified channels, and recognized chart providers, while strictly respecting artist and media copyrights.</p>
-          <p>For press releases, pitches, or inquiries, please visit our <a href={localizePath(lang, '/contact')}>Contact page</a>.</p>
+          <h2>Editorial Team &amp; Authors</h2>
+          <ul>
+            <li><strong>INNIS (Chief Editor · Music Criticism &amp; Live Desk):</strong> Seoul-based editor covering global stadium tours, Japan dome ticketing systems, and K-Pop production criticism.</li>
+            <li><strong>TOM.PAGE (Charts &amp; Industry Analysis):</strong> Focuses on Billboard, Oricon, and Spotify global data alongside touring and label economics.</li>
+            <li><strong>JANE.LEE (Culture &amp; Fandom Desk):</strong> Covers international fandom culture, Korean local context, and rising underdog artists.</li>
+            <li><strong>KPOP LIVES Desk (Multilingual Newsroom):</strong> Handles cross-language fact-checking and schedule verification for official agency announcements and year-end broadcasts.</li>
+          </ul>
+
+          <h2>Editorial, Fact-Checking &amp; Copyright Standards</h2>
+          <p>Every dispatch is verified against primary agency announcements, official channels, and recognized chart providers—never anonymous forum rumors or fanwar clickbait. All imagery uses verified Creative Commons (CC BY) press sources with explicit attribution or original editorial artwork. For corrections, press releases, or inquiries, please visit our <a href={localizePath(lang, '/contact')}>Contact page</a>.</p>
         </>
       )}
     </div>
