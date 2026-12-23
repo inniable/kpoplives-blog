@@ -226,7 +226,7 @@ export const UI: Record<
     siteTagline: 'Global K-Pop News, Deep-Dive Columns & Culture — in EN, KR, JP, and ES.',
     nav: { home: 'Home', news: 'News', columns: 'Columns', culture: 'Culture', about: 'About' },
     footer: {
-      desc: 'Independent K-Pop newsroom & cultural criticism. Dedicated SEO editions in English, Korean, Japanese, and Spanish.',
+      desc: 'Independent K-Pop newsroom & cultural criticism. Dedicated editions in English, Korean, Japanese, and Spanish.',
       privacy: 'Privacy Policy',
       terms: 'Copyright & Terms',
       contact: 'Contact',
