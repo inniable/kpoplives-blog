@@ -323,10 +323,10 @@ const encodedTitle = encodeURIComponent(loc.title);
         <div class="reactions-wrap">
           <span class="engage-label">{ic.reactTitle}</span>
           <div class="reactions-row">
-            <button type="button" class="react-btn" data-react="fire">🔥 <span data-count>0</span></button>
-            <button type="button" class="react-btn" data-react="love">💜 <span data-count>0</span></button>
-            <button type="button" class="react-btn" data-react="bop">🎵 <span data-count>0</span></button>
-            <button type="button" class="react-btn" data-react="insight">💡 <span data-count>0</span></button>
+            <button type="button" class="react-btn" data-react="fire" aria-label="Fire" aria-pressed="false">🔥</button>
+            <button type="button" class="react-btn" data-react="love" aria-label="Love" aria-pressed="false">💜</button>
+            <button type="button" class="react-btn" data-react="bop" aria-label="Great music" aria-pressed="false">🎵</button>
+            <button type="button" class="react-btn" data-react="insight" aria-label="Insightful" aria-pressed="false">💡</button>
           </div>
         </div>
 
@@ -759,6 +759,12 @@ const encodedTitle = encodeURIComponent(loc.title);
     transition: var(--transition);
   }
 
+  .react-btn {
+    font-size: 1rem;
+    line-height: 1.2;
+    padding: 7px 14px;
+  }
+
   .react-btn:hover,
   .share-btn:hover {
     border-color: var(--accent-cyan);
@@ -802,22 +808,13 @@ const encodedTitle = encodeURIComponent(loc.title);
       saved = JSON.parse(localStorage.getItem(key) || '{}');
     } catch {}
 
-    const baseSeed = slug.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
-    const seedOffsets: Record<string, number> = {
-      fire: 12 + (baseSeed % 19),
-      love: 18 + (baseSeed % 23),
-      bop: 9 + (baseSeed % 14),
-      insight: 6 + (baseSeed % 11),
-    };
-
     engageBar.querySelectorAll('.react-btn').forEach((btn) => {
       const el = btn as HTMLElement;
       const type = el.dataset.react || 'fire';
-      const countEl = el.querySelector('[data-count]');
       const renderState = () => {
         const active = Boolean(saved[type]);
         el.classList.toggle('is-active', active);
-        if (countEl) countEl.textContent = String((seedOffsets[type] || 5) + (active ? 1 : 0));
+        el.setAttribute('aria-pressed', String(active));
       };
       renderState();
       el.addEventListener('click', () => {
