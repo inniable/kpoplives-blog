@@ -27,7 +27,7 @@ DEFAULT_TARGETS = {
 
 
 def verify_cc_video(vid: str):
-    cmd = ["yt-dlp", "--dump-json", "--no-download", f"https://youtu.be/{vid}"]
+    cmd = ["yt-dlp", "--no-cache-dir", "--dump-json", "--no-download", f"https://youtu.be/{vid}"]
     p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if p.returncode != 0 or not p.stdout.strip():
         return None
@@ -57,7 +57,7 @@ def search_target(tid: str, queries: list[str], limit: int = 3):
     for q in queries[:3]:
         # sp=EgIwAQ%253D%253D = YouTube Creative Commons filter
         url = f"https://www.youtube.com/results?search_query={urllib.parse.quote(q)}&sp=EgIwAQ%253D%253D"
-        cmd = ["yt-dlp", "--flat-playlist", "--dump-json", "--playlist-end", "6", url]
+        cmd = ["yt-dlp", "--no-cache-dir", "--flat-playlist", "--dump-json", "--playlist-end", "6", url]
         p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
         for ln in p.stdout.splitlines():
             try:
@@ -91,6 +91,7 @@ def extract_contact_sheet(vid: str, out_dir: str, timestamps: list[int] | None =
     if not os.path.exists(vpath):
         cmd = [
             "yt-dlp",
+            "--no-cache-dir",
             "-f",
             "bestvideo[height<=1080][ext=mp4]/best[height<=1080][ext=mp4]/best[height<=1080]",
             "-o",
