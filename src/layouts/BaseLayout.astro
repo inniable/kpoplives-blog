@@ -42,19 +42,55 @@ function buildSerpTitle(rawTitle: string, currentLang: Lang): string {
   if (trimmed.length <= maxBaseLen) {
     return `${trimmed}${suffix}`;
   }
-  // Prefer breaking cleanly at a natural separator (— / : / —) if within reasonable length
+  // Prefer breaking cleanly at a natural separator (— / : / ｜) if within reasonable length
   const sepIdx = Math.max(
     trimmed.lastIndexOf(' — ', maxBaseLen),
     trimmed.lastIndexOf('——', maxBaseLen),
     trimmed.lastIndexOf(': ', maxBaseLen),
-    trimmed.lastIndexOf('：', maxBaseLen)
+    trimmed.lastIndexOf('：', maxBaseLen),
+    trimmed.lastIndexOf('｜', maxBaseLen),
+    trimmed.lastIndexOf(' | ', maxBaseLen)
   );
   if (sepIdx >= Math.floor(maxBaseLen * 0.55)) {
     return `${trimmed.slice(0, sepIdx).trim()}${suffix}`;
   }
-  // Otherwise break at last space (or char limit for CJK) without awkward trailing punctuation
   const slice = trimmed.slice(0, maxBaseLen);
-  const spaceIdx = currentLang === 'jp' ? -1 : slice.lastIndexOf(' ');
+
+  // Japanese-aware natural boundary cutting (avoid mid-word cuts like 「…トレー…」)
+  if (currentLang === 'jp') {
+    const minInc = Math.floor(maxBaseLen * 0.58);
+    const minExc = Math.floor(maxBaseLen * 0.58);
+    let bestBoundary = -1;
+
+    // Inclusive closing delimiters (keep the delimiter itself)
+    for (const ch of ['！', '？', '』', '」', '】', '）']) {
+      const idx = slice.lastIndexOf(ch);
+      if (idx >= minInc) {
+        bestBoundary = Math.max(bestBoundary, idx + 1);
+      }
+    }
+    // Exclusive separators (cut before the separator)
+    for (const ch of ['＆', '、', '・', '／', ' ', '　']) {
+      const idx = slice.lastIndexOf(ch);
+      if (idx >= minExc) {
+        bestBoundary = Math.max(bestBoundary, idx);
+      }
+    }
+
+    let cut = bestBoundary > 0 ? slice.slice(0, bestBoundary) : slice;
+    // Strip any unclosed opening bracket left near the end (e.g. 「『FULL」)
+    cut = cut.replace(/[『「（【][^』」）】]*$/u, (match, offset) =>
+      offset >= Math.floor(maxBaseLen * 0.55) ? '' : match
+    );
+    cut = cut.replace(/[\s　,:;\-—·&＆、・／]+$/u, '');
+    if (cut.endsWith('！') || cut.endsWith('？')) {
+      return `${cut}${suffix}`;
+    }
+    return `${cut}…${suffix}`;
+  }
+
+  // Otherwise break at last space (or char limit for Korean) without awkward trailing punctuation
+  const spaceIdx = slice.lastIndexOf(' ');
   const cut = spaceIdx >= Math.floor(maxBaseLen * 0.65) ? slice.slice(0, spaceIdx) : slice;
   return `${cut.replace(/[\s,:;\-—·&]+$/u, '')}…${suffix}`;
 }
