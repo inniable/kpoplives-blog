@@ -9,7 +9,7 @@ descriptionJp: "休養中だったILLITモカがWeverseで段階的復帰を報�
 descriptionEs: "Moka (ILLIT) comunicó en Weverse su retorno gradual para reunir al quinteto, mientras BABYMONSTER lidera las reproducciones de los MAMA 2026 con más de 7,18 millones de vistas."
 category: "news"
 pubDate: 2026-11-28
-updatedDate: 2026-12-04
+updatedDate: 2026-12-25
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
@@ -22,10 +22,10 @@ coverCredit: "Photo by TV10 / Wikimedia Commons (CC BY 4.0)"
 youtubeId: "2wA_b6YHjqQ"
 youtubeTitle: "BABYMONSTER - 'SHEESH' Official M/V — BABYMONSTER"
 featured: false
-summaryEn: "Fifth-generation girl-group fandoms celebrated two major weekend milestones: ILLIT's Moka shared a warm Weverse message announcing her gradual return after a five-month health hiatus to reunite the full five-member lineup, while YG's BABYMONSTER surged past 7.18 million views on Mnet's YouTube channel to claim the No. 1 most-watched performance of the 2026 MAMA Awards."
-summaryKo: "5세대 걸그룹 팬덤을 뜨겁게 달군 두 가지 희소식이 주말을 장식했습니다. 건강 및 불안 증세로 5개월간 휴식기를 가졌던 아일릿(ILLIT) 모카가 위버스를 통해 점진적 복귀와 5인 완전체 귀환을 알렸으며, 베이비몬스터(BABYMONSTER)는 2026 MAMA 공식 무대 영상이 718만 뷰를 돌파하며 전체 출연 아티스트 중 조회수 1위에 올랐습니다."
-summaryJp: "第5世代ガールズグループから2つの朗報が届きました。健康上の理由で5カ月間休養していたILLITのモカがWeverseで段階的復帰を発表し5人完全体へ。さらにBABYMONSTERは2026 MAMA公式ステージ映像が718万再生を超え全出演者1位を獲得しました。"
-summaryEs: "El fin de semana dejó dos grandes noticias en la quinta generación femenina: Moka de ILLIT anunció en Weverse su regreso gradual tras cinco meses de pausa por salud, mientras BABYMONSTER lideró las vistas de los MAMA 2026 con 7,18 millones de reproducciones."
+summaryEn: "Updated Dec 25, 2026: ILLIT's Moka officially returned to the live stage as part of the full five-member lineup at LaLa arena TOKYO-BAY during 'ILLIT LIVE \"PRESS START♥\" ENCORE in JAPAN' (Dec 23–24, 26–27), fulfilling her November Weverse promise after a five-month health hiatus. Meanwhile, BABYMONSTER's 2026 MAMA stage topped all performances at 7.18M+ YouTube views."
+summaryKo: "2026년 12월 25일 업데이트: 건강 회복을 위해 5개월간 휴식했던 아일릿(ILLIT) 모카가 일본 치바현 LaLa arena TOKYO-BAY에서 열린 앙코르 공연 'ILLIT LIVE PRESS START♥ ENCORE in JAPAN'(12/23·24·26·27)을 통해 드디어 5인 완전체 라이브 무대에 공식 복귀했습니다. 함께 다룬 베이비몬스터는 2026 MAMA 공식 무대 조회수 718만 뷰로 전체 1위를 기록했습니다."
+summaryJp: "【2026年12月25日追記】健康上の理由で5カ月間休養していたILLITのモカが、千葉県LaLa arena TOKYO-BAYで開催された『ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN』（12月23・24・26・27日）でついに5人完全体のライブステージへ復帰しました。あわせて、2026 MAMA公式ステージ動画全体1位（718万再生）のBABYMONSTER記録もまとめています。"
+summaryEs: "Actualizado el 25 de diciembre de 2026: Moka de ILLIT concretó oficialmente su regreso en vivo con la formación completa de cinco integrantes en el LaLa arena TOKYO-BAY durante 'ILLIT LIVE PRESS START♥ ENCORE in JAPAN' (23–24, 26–27 dic), cumpliendo su anuncio de noviembre. Además, BABYMONSTER lideró las vistas de los MAMA 2026 con más de 7,18 millones."
 keyTakeaways:
   - "ILLIT's Moka posted a heartfelt Weverse update confirming her gradual return after a five-month health and anxiety hiatus, restoring ILLIT's 5-member lineup."
   - "BABYMONSTER's 2026 MAMA Awards live performance surpassed 7.18 million views on Mnet's official YouTube channel—ranking No. 1 among all ceremony stages."
@@ -43,40 +43,46 @@ keyTakeawaysEs:
   - "BABYMONSTER alcanzó 7,18 millones de vistas con su actuación en los MAMA 2026, liderando todo el evento."
   - "La transparencia sobre bienestar y la fuerza vocal en directo impulsan a la quinta generación femenina."
 faqs:
-  - q: "Is ILLIT's Moka returning to group activities?"
-    a: "Yes. Following a five-month hiatus for health and anxiety recovery, Moka shared a warm Weverse message confirming she will gradually resume activities with ILLIT's full five-member lineup."
+  - q: "Has ILLIT's Moka actually returned onstage with all 5 members?"
+    a: "Yes. Following her November 27–28 gradual return announcement, Moka reunited onstage with Yunah, Minju, Wonhee, and Iroha at LaLa arena TOKYO-BAY during 'ILLIT LIVE PRESS START♥ ENCORE in JAPAN' (December 23, 24, 26, and 27, 2026)."
   - q: "Which group had the most-watched 2026 MAMA Awards stage on YouTube?"
     a: "BABYMONSTER's live performance on Mnet's official YouTube channel surpassed 7.18 million views, ranking No. 1 among all 2026 MAMA Awards stages."
 faqsKo:
-  - q: "아일릿 모카가 팀 활동에 복귀하나요?"
-    a: "네, 5개월간의 건강 회복 휴식을 마치고 위버스 메시지를 통해 점진적 복귀와 5인 완전체 활동을 직접 알렸습니다."
+  - q: "아일릿 모카가 실제로 5인 완전체 무대에 복귀했나요?"
+    a: "네. 11월 27~28일 점진적 복귀 발표에 이어, 2026년 12월 23·24·26·27일 일본 LaLa arena TOKYO-BAY에서 열린 'ILLIT LIVE PRESS START♥ ENCORE in JAPAN' 공연에서 5인 완전체 라이브 무대에 공식 복귀했습니다."
   - q: "2026 MAMA Awards에서 유튜브 조회수 1위를 기록한 무대는 누구인가요?"
     a: "베이비몬스터(BABYMONSTER)의 공식 라이브 무대 영상이 718만 뷰를 돌파하며 전체 출연진 중 1위를 기록했습니다."
 faqsJp:
-  - q: "ILLITのモカは活動復帰しますか？"
-    a: "はい、5カ月間の休養を経てWeverseで段階的な復帰と5人完全体への合流を報告しました。"
+  - q: "ILLITのモカは実際にライブステージへ復帰しましたか？"
+    a: "はい。11月27〜28日の復帰報告に続き、2026年12月23・24・26・27日に千葉県LaLa arena TOKYO-BAYで開催された『ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN』で5人完全体のステージ復帰を果たしました。"
   - q: "2026 MAMAでYouTube再生数1位となったステージは？"
     a: "BABYMONSTERの公式ステージ映像が718万回再生を突破し全体1位を獲得しました。"
 faqsEs:
-  - q: "¿Vuelve Moka a las actividades con ILLIT?"
-    a: "Sí, tras cinco meses de descanso por salud, anunció en Weverse su reincorporación gradual al grupo."
+  - q: "¿Moka de ILLIT ya regresó oficialmente al escenario con el quinteto?"
+    a: "Sí. Tras su anuncio de noviembre, Moka se reunió en vivo con sus cuatro compañeras en el LaLa arena TOKYO-BAY durante 'ILLIT LIVE PRESS START♥ ENCORE in JAPAN' (23, 24, 26 y 27 de diciembre de 2026)."
   - q: "¿Qué actuación de los MAMA 2026 fue la más vista en YouTube?"
     a: "La presentación en vivo de BABYMONSTER en el canal oficial de Mnet superó los 7,18 millones de vistas, ocupando el puesto número 1."
 sources:
+  - label: "Oricon News — ILLIT LaLa arena TOKYO-BAY Encore & Moka Full-Group Return (Dec 2026)"
+    url: "https://www.oricon.co.jp/news/2502225/full/"
   - label: "The Korea Times — ILLIT's Moka announces gradual return after five-month hiatus"
     url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "Chosun Ilbo — BABYMONSTER's 2026 MAMA Awards stage tops 7.18M YouTube views"
     url: "https://www.chosun.com/entertainments/"
 ---
 
-Two of 5th-generation K-Pop's defining girl groups gave global fans major reasons to celebrate over the November 27–28, 2026 weekend—highlighting both **artist wellness transparency** and **live-stage replay power**.
+Two of 5th-generation K-Pop's defining girl groups gave global fans major reasons to celebrate over the November 27–28, 2026 weekend, highlighting both **artist wellness transparency** and **live-stage replay power**.
 
 ## Weekend Highlights Summary
 
 | Group | Milestone | Key Figure / Date |
 | :--- | :--- | :--- |
-| **ILLIT (Moka)** | Gradual return announced after health hiatus | Nov 27–28, 2026 (after 5-month pause) |
+| **ILLIT (Moka)** | Live OT5 return at LaLa arena TOKYO-BAY | Dec 23–24, 26–27, 2026 (after Nov 27–28 announcement) |
 | **BABYMONSTER** | No. 1 most-watched 2026 MAMA stage on YouTube | 7.18M+ views on Mnet's official channel |
+
+## [Dec 25 Update] Moka Reunites OT5 Live at LaLa arena TOKYO-BAY
+
+Less than a month after her November 27 Weverse letter, **Moka officially stepped back onto the live stage with all five members of ILLIT** during **`ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN`** at **LaLa arena TOKYO-BAY** in Chiba (**December 23, 24, 26, and 27, 2026**). Joining Yunah, Minju, Wonhee, and Iroha across the sold-out four-show finale (alongside her surprise appearance in the holiday special video `"Pop (Holiday Ver.)"`), Moka delivered an emotional reunion highlighted by full-group performances including `"You're Under Arrest"`.
 
 ## ILLIT's Moka Returns to Complete the 5-Member Lineup
 
@@ -94,8 +100,12 @@ Meanwhile, YG Entertainment's **BABYMONSTER** proved once again that raw live-st
 
 | 그룹 | 주요 소식 | 핵심 수치 / 날짜 |
 | :--- | :--- | :--- |
-| **아일릿 (모카)** | 건강 회복 휴식기 후 점진적 복귀 발표 | 2026년 11월 27~28일 (5개월 휴식 후) |
+| **아일릿 (모카)** | 라라아레나 도쿄베이 5인 완전체 라이브 복귀 | 2026년 12월 23·24·26·27일 (11/27~28 발표 후) |
 | **베이비몬스터** | 2026 MAMA 공식 무대 유튜브 조회수 전체 1위 | 718만 뷰 돌파 (Mnet 공식 채널) |
+
+## [12월 25일 업데이트] 라라아레나 도쿄베이 5인 완전체 무대 복귀
+
+11월 27일 위버스 복귀 인사 이후 채 한 달도 되지 않아, **아일릿 모카가 실제 라이브 무대에 5인 완전체로 복귀했습니다.** 치바현 **LaLa arena TOKYO-BAY**에서 열린 4회 전석 매진 앙코르 공연 **`ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN`(12월 23·24·26·27일)**에 합류해 윤아·민주·원희·이로하와 함께 무대를 채웠으며, 직전 공개된 홀리데이 스페셜 영상 `'Pop (Holiday Ver.)'`에도 깜짝 등장해 팬덤 글릿(GLLIT)에게 최고의 크리스마스 선물을 안겼습니다.
 
 ## 아일릿 모카, 5개월 만의 따뜻한 복귀 인사
 
@@ -113,8 +123,14 @@ Meanwhile, YG Entertainment's **BABYMONSTER** proved once again that raw live-st
 
 | グループ | トピック | 確認された数値・日程 |
 | :--- | :--- | :--- |
-| **ILLIT（モカ）** | 健康休養からの段階的復帰を報告 | 2026年11月27〜28日（5カ月の休養後） |
+| **ILLIT（モカ）** | LaLa arena TOKYO-BAYで5人完全体ライブ復帰 | 2026年12月23・24・26・27日（11/27〜28発表後） |
 | **BABYMONSTER** | 2026 MAMA公式ステージ動画全体1位 | Mnet公式YouTubeで718万回再生突破 |
+
+## 【12月25日追記】LaLa arena TOKYO-BAYで5人完全体ステージ復帰！
+
+11月27日のWeverse報告からわずか約1カ月、**モカが実際のライブステージで5人完全体復帰を果たしました。** 千葉県・**LaLa arena TOKYO-BAY**で開催されたアンコール日本公演**『ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN』（2026年12月23日・24日・26日・27日）**にユナ・ミンジュ・ウォンヒ・イロハとともに合流し、全4公演のステージを盛り上げています。
+
+直前に公開されたホリデー特別映像「Pop (Holiday Ver.)」へのサプライズ登場に続く完全体での「You're Under Arrest」披露など、GLLITにとって忘れられないクリスマスプレゼントとなりました。
 
 ## ILLITモカ、5カ月ぶりの復帰報告と5人完全体への期待
 
@@ -134,7 +150,9 @@ Dos referentes de la quinta generación femenina brillaron al cierre de noviembr
 
 | Grupo | Noticia | Dato clave |
 | :--- | :--- | :--- |
-| **ILLIT (Moka)** | Regreso gradual tras pausa por salud | 27–28 de noviembre de 2026 |
+| **ILLIT (Moka)** | Regreso en vivo OT5 en LaLa arena TOKYO-BAY | 23–24, 26–27 de diciembre de 2026 |
 | **BABYMONSTER** | Actuación más vista de MAMA 2026 | Más de 7,18 millones de vistas en YouTube |
+
+**Actualización (25 de diciembre de 2026):** Moka volvió oficialmente al escenario junto a Yunah, Minju, Wonhee e Iroha durante los cuatro conciertos con entradas agotadas **`ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN`** en el **LaLa arena TOKYO-BAY** (23, 24, 26 y 27 de diciembre de 2026), además de aparecer por sorpresa en el video especial `"Pop (Holiday Ver.)"`.
 
 **Moka de ILLIT** anunció en Weverse su regreso gradual tras cinco meses de recuperación, devolviendo al grupo su formación completa de cinco integrantes (consulta nuestra [cronología completa del regreso de Moka](/es/posts/illit-moka-hiatus-return-2027/)). En paralelo, **BABYMONSTER** superó los **7,18 millones de vistas** y lideró los [MAMA Awards 2026](/es/posts/2026-mama-awards-complete-winners-list-guide/), impulsando su [gira mundial *CHOOM* 2026–2027](/es/posts/babymonster-2026-2027-choom-world-tour-latam-europe-saitama-guide/).

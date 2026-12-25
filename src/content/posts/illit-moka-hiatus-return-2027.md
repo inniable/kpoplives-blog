@@ -9,7 +9,7 @@ descriptionJp: "ILLITのモカは2026年11月27日にWeverseで復帰を報告�
 descriptionEs: "¡Sí! Moka de ILLIT confirmó su regreso gradual tras su hiatus el 27–28 de nov 2026 (Weverse y Belift Lab). Fechas oficiales, estado actual y agenda 2027."
 category: "news"
 pubDate: 2026-12-02
-updatedDate: 2026-12-16
+updatedDate: 2026-12-25
 author: "KPOP LIVES Desk"
 authorRole: "Global K-Pop News Editor"
 readTime: "4 min read"
@@ -70,6 +70,8 @@ faqsEs:
   - q: "¿Participará de inmediato en toda la agenda del grupo?"
     a: "No de golpe. Belift Lab aclaró que su participación será flexible y aumentará de forma progresiva según su estado de salud."
 sources:
+  - label: "Oricon News — ILLIT LaLa arena TOKYO-BAY Encore & Moka Full-Group Return (Dec 2026)"
+    url: "https://www.oricon.co.jp/news/2502225/full/"
   - label: "The Korea Times — ILLIT's Moka announces gradual return after 5-month hiatus"
     url: "https://www.koreatimes.co.kr/entertainment/k-pop"
   - label: "Soompi — Belift Lab official statement on ILLIT Moka's gradual resumption of activities"
@@ -94,6 +96,7 @@ Rather than rushing into an intense full-time promotional cycle overnight, Moka 
 | **Summer – Fall 2026** | 4-member promotions | ILLIT promoted as four members, including their milestone *BREAK EVEN* era on Billboard. |
 | **November 27, 2026** | Personal return letter | Moka posted on Weverse thanking GLLIT and announcing her intention to return. |
 | **November 28, 2026** | Belift Lab confirmation | Agency confirmed a flexible, health-first gradual return to group schedules. |
+| **December 23–27, 2026** | **Live OT5 stage return** | Reunited with all 5 members at **LaLa arena TOKYO-BAY** (`ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN`, 4 shows) and featured in `"Pop (Holiday Ver.)"`. |
 
 During her absence, ILLIT continued strong momentum as a quartet—highlighted in our coverage of [ILLIT's *BREAK EVEN* Billboard World Albums No. 1 milestone](/posts/illit-break-even-billboard-world-albums-no1/).
 
@@ -121,6 +124,7 @@ For 2027, this measured approach sets the stage for a healthy, sustainable **fiv
 | **2026년 하반기** | 4인 체제 활동 | 4인 체제로 활동하며 *BREAK EVEN* 빌보드 성과 등 꾸준한 행보 유지 |
 | **2026년 11월 27일** | 모카 직접 복귀 인사 | 위버스 메시지를 통해 글릿에게 감사와 복귀 의지 전달 |
 | **2026년 11월 28일** | 빌리프랩 공식 발표 | 건강 최우선 원칙 아래 유동적·단계적 스케줄 합류 확정 |
+| **2026년 12월 23~27일** | **5인 완전체 라이브 복귀** | 일본 **LaLa arena TOKYO-BAY** 앙코르 공연(`ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN` 4회) 합류 및 `'Pop (Holiday Ver.)'` 홀리데이 영상 깜짝 등장 |
 
 모카가 휴식기를 갖는 동안 아일릿은 4인 체제로도 [미니 앨범 *BREAK EVEN* 빌보드 월드 앨범 차트 1위](/ko/posts/illit-break-even-billboard-world-albums-no1/)를 기록하며 탄탄한 글로벌 팬덤 화력을 증명했습니다.
 
@@ -148,6 +152,7 @@ For 2027, this measured approach sets the stage for a healthy, sustainable **fiv
 | **2026年夏〜秋** | 4人体制での活動 | 4人体制で活動しつつ、アルバム『BREAK EVEN』でビルボード好成績を記録 |
 | **2026年11月27日** | 本人から復帰報告 | Weverseにてファンへの感謝と復帰の意思を伝えるメッセージを投稿 |
 | **2026年11月28日** | Belift Lab公式発表 | 健康を最優先とし、無理のないスケジュールから順次復帰することを案内 |
+| **2026年12月23〜27日** | **5人完全体ライブ復帰** | 千葉県**LaLa arena TOKYO-BAY**開催『ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN』（全4公演）でステージ復帰、「Pop (Holiday Ver.)」特別映像にもサプライズ登場 |
 
 休養期間中もILLITは4人体制で力強いパフォーマンスを続け、[『BREAK EVEN』ビルボード・ワールド・アルバム1位](/jp/posts/illit-break-even-billboard-world-albums-no1/)という大きな成果を残しました。
 
@@ -175,6 +180,7 @@ En lugar de volver de golpe a una agenda saturada, Moka comenzará participando 
 | **Verano – Otoño 2026** | Promociones como cuarteto | ILLIT continuó activo con cuatro integrantes y destacó con *BREAK EVEN* en Billboard. |
 | **27 de noviembre de 2026** | Carta en Weverse | Moka agradeció personalmente a GLLIT y comunicó su intención de volver. |
 | **28 de noviembre de 2026** | Comunicado de Belift Lab | La agencia confirmó su regreso flexible y gradual priorizando su salud. |
+| **23–27 de diciembre de 2026** | **Regreso en vivo OT5** | Se reunió con las 5 integrantes en **LaLa arena TOKYO-BAY** (`ILLIT LIVE 'PRESS START♥' ENCORE in JAPAN`, 4 conciertos) y participó en `"Pop (Holiday Ver.)"`. |
 
 Durante su ausencia, el grupo mantuvo una sólida presencia global, como repasamos en el logro de [ILLIT con *BREAK EVEN* en el puesto n.º 1 de Billboard World Albums](/es/posts/illit-break-even-billboard-world-albums-no1/).
 
