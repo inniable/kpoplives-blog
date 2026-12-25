@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import remarkCjkFriendly from 'remark-cjk-friendly';
 import { remarkBilingual } from './src/plugins/remark-bilingual.mjs';
 
 const SITE_URL = process.env.SITE_URL || 'https://kpoplives.net';
@@ -21,7 +22,7 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    remarkPlugins: [remarkBilingual],
+    remarkPlugins: [remarkCjkFriendly, remarkBilingual],
     shikiConfig: {
       theme: 'tokyo-night',
     },

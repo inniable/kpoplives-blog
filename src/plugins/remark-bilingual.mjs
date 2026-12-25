@@ -1,8 +1,26 @@
 const MARKER_RE = /^<!--\s*(ko|jp|ja|es)\s*-->$/i;
 const YOUTUBE_RE = /^::youtube\[([A-Za-z0-9_-]{11})(?:\s+([^\]]+))?\]$/;
 
+function unwrapSingleTildeDeletes(node) {
+  if (!node || !Array.isArray(node.children)) return node;
+  const nextChildren = [];
+  for (const child of node.children) {
+    const processed = unwrapSingleTildeDeletes(child);
+    if (processed.type === 'delete') {
+      nextChildren.push({ type: 'text', value: '~' });
+      nextChildren.push(...(processed.children || []));
+      nextChildren.push({ type: 'text', value: '~' });
+    } else {
+      nextChildren.push(processed);
+    }
+  }
+  node.children = nextChildren;
+  return node;
+}
+
 function transformInlineEmbeds(nodes) {
-  return nodes.map((node) => {
+  return nodes.map((rawNode) => {
+    const node = unwrapSingleTildeDeletes(rawNode);
     if (
       node.type === 'paragraph' &&
       node.children?.length === 1 &&
