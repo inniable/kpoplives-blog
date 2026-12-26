@@ -101,6 +101,9 @@ GROUP_META = {
     "lesserafim-group-2026-tacoma-ccby.jpg": ("LE SSERAFIM (르세라핌)", "타코마 2026 투어 · 김채원·허윤진·카즈하 3인 무대", 2026, "https://commons.wikimedia.org/wiki/File:20092026_Le_Sserafim_in_Tacoma_02.jpg", "David Lee (CC BY 4.0)"),
     "riize-group-2024-mma-ccby.jpg": ("RIIZE (라이즈)", "2024 멜론뮤직어워드 레드카펫 · 6인 완전체", 2024, "https://commons.wikimedia.org/wiki/File:Riize_at_the_2024_Melon_Music_Awards-2.png", "TenAsia (CC BY 3.0)"),
     "kiiikiii-group-2026-airport-ccby.jpg": ("KiiiKiii", "2026년 8월 해외 출국 · 5인 완전체 공항샷", 2026, "https://commons.wikimedia.org/wiki/File:KiiiKiii_in_August_2026.png", "K-POPIT 케이팝잇 (CC BY 4.0)"),
+    "enhypen-group-2026-gda-ccby.jpg": ("ENHYPEN (엔하이픈)", "2026 골든디스크 어워즈 레드카펫 · 7인 완전체 턱시도", 2026, "https://commons.wikimedia.org/wiki/File:Enhypen_at_Golden_disc_awards.png", "K-POPIT (@_TV10) (CC BY 3.0)"),
+    "uspeer-group-2026-bitedistrict-a-ccby.jpg": ("USPEER (유스피어)", "A컷 · 6인 완전체 라인업 (2026 BITE DISTRICT 쇼케이스)", 2026, "https://youtu.be/mtZSS4mgV5A", "K-POPIT 케이팝잇 · BITE DISTRICT Showcase (CC BY 3.0)"),
+    "uspeer-group-2026-bitedistrict-b-ccby.jpg": ("USPEER (유스피어)", "B컷 · 6인 완전체 포토월 (2026 BITE DISTRICT 쇼케이스)", 2026, "https://youtu.be/mtZSS4mgV5A", "K-POPIT 케이팝잇 · BITE DISTRICT Showcase (CC BY 3.0)"),
 }
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>
