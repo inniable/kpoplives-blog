@@ -125,11 +125,6 @@ After postponing her album and September Goyang Stadium shows in July 2026 due t
 ### 2) Lee Know's *KNOW*: 2000s Manhwa Visuals & Four-Day YouTube Streak (Jan 12 & 19)
 Trailing just behind IU, **Stray Kids' Lee Know** opens a new chapter as the group's first official soloist ahead of his Q1 2027 enlistment. His December 23 cinematic trailer (featuring actress Han Ga-in) topped YouTube Music Video Trending Worldwide for four consecutive days, followed on December 26–27 by analog youth teasers pairing wired earphones and motorcycle helmets with artwork by *Goong* (*Princess*) creator Park So-hee. Tracklist highlights across the five songs include pre-release **"Phone Me (feat. PENOMECO)"** (Jan 12), title track **"You or Nothing,"** and **"Rolling Paper (Love Letter) (feat. HAN)"** across *YOU*, *NOTHING*, *PLAYBACK* (limited with earphones), *LO-FI*, and *LOVE FIGHT* editions.
 
-<div class="lite-yt" data-yt-id="m9c_FyYgxcQ" data-yt-title="Lee Know 'KNOW' Trailer — JYP Entertainment" role="button" tabindex="0" aria-label="Play Lee Know KNOW Trailer on YouTube">
-  <img src="https://i.ytimg.com/vi/m9c_FyYgxcQ/maxresdefault.jpg" alt="Lee Know KNOW Official Trailer Thumbnail" loading="lazy" />
-  <span class="lite-yt-play" aria-hidden="true">▶</span>
-</div>
-
 ### 3) ZEROBASEONE's Five-Member Sprint & JYP's *oftheblue* Test
 On January 18, **ZEROBASEONE** releases their seventh mini-album, ***Fine Control***, riding fresh U.S. critical momentum after *Complex* named *Ascend-* among its best K-Pop albums of 2026. With their Seoul `[INTO THE V]` world tour opener starting February 5, there is virtually no buffer between comeback week and arena rehearsals (read our [ZB1 *Fine Control* & Tour Ticket Guide](/posts/zerobaseone-2027-into-the-v-world-tour-january-18-comeback-tickets-guide/)). Meanwhile, JYP Entertainment's SQU4D division (home to NMIXX) tests early-year rookie demand on January 11 with four-member boy group **oftheblue**, who just dropped their pre-release *"Don't Forget Sweet"* music video on December 26 ahead of *out of the blue*.
 
