@@ -89,12 +89,18 @@ faqsEs:
 sources:
   - label: "AnyPASS Official — Beginner Setup & App Configuration Guide"
     url: "https://anypass.jp/beginner/config.html"
+  - label: "AnyPASS STORE — Official Face-Value Resale Listings"
+    url: "https://store.anypass.jp/resale-list"
   - label: "ticket board Official — Global English Member Registration Portal"
     url: "https://ticket.tickebo.jp/register/terms.html?locale=en"
   - label: "Lawson Ticket (L-tike) Official — Loppi Kiosk Payment & Ticket Pickup Guide"
     url: "https://l-tike.com/guide/loppi.html"
+  - label: "eplus International Official — Overseas Tickets Portal"
+    url: "https://eplus.tickets/en/"
   - label: "Tixplus Official — E-Ticket App & Official Distribution Guide"
     url: "https://tixplus.jp/feature/eticketapp/guide.html"
+  - label: "Agency for Cultural Affairs (Japan) — Ticket Resale Prohibition Act Official Guide"
+    url: "https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/"
 ---
 
 Buying K-Pop concert tickets in Japan is the single biggest culture shock for overseas fans. There is usually no frantic Ticketmaster queue, no seat map clicking on Interpark/NOL, and no instant confirmation. Instead, Japan runs on **multi-round lotteries (`抽選` / *chusen*)**, **two-stage VIP upgrade lotteries**, **strict SMS-locked smartphone apps**, and **passport ID checks** at the stadium gate.
@@ -143,13 +149,13 @@ Every agency in Japan uses a slightly different ecosystem. Use this matrix to sp
 
 | Platform | Typical K-Pop Use | Foreign Phone Registration | Foreign Credit Cards | Delivery Method | Official Resale |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AnyPASS** | SM, YG, avex Japan arena/dome acts (AESPA, NCT, RIIZE, Treasure, etc.) | **Yes** (supported overseas SMS/voice codes) | Depends on linked ticket seller | Dynamic QR in **AnyPASS** app | **AnyPASS STORE** (face value) |
-| **`ticket board`** (`tickebo`) | Major K-Pop domes & TV festivals (*Show! Music Core in Japan*, etc.) | **Yes** via English portal (`locale=en`) | Often accepted (3D Secure required) | **LIVE QR PLUS** / web QR | Official `ticket board` Trade (when enabled) |
-| **Lawson Ticket (`L-tike`)** | HYBE/Weverse JP lotteries & major arena tours | **No** for domestic app; **Yes** only if event opens an inbound link | Mixed (Konbini cash safest in JP) | **Loppi paper ticket** OR **L-tike e-ticket** (strict 070/080/090 bind) | Check event notice |
-| **Ticket Pia (`ぴあ`)** | JYP, festivals, multi-act shows | **No** for domestic (voice dial-back verify); check inbound page | More forgiving than e+ | **7-Eleven pickup**, Cloak, or MOALA | Official Pia / Cloak Resale (event-dependent) |
-| **eplus (`e+`) Domestic** | Festivals, Zepp & mid-size tours | **No** (strict JP 070/080/090 SMS) | **Frequently blocked** (JP 3D Secure preferred) | **FamilyMart** or **Smart Ticket** app | Rarely open to foreign cards |
-| **eplus International (`eplus.tickets`)** | Selected inbound-friendly K-Pop shows & festivals | **No JP phone needed** | **Yes** (Visa, MC, JCB, Amex) | Designated pickup / QR per event | Non-refundable / final |
-| **Tixplus (`チケプラ`)** | Fanclub-heavy tours, select HYBE/CJ/JYP acts | **No** for full domestic features (Plusmember ID restrictions) | Mixed / domestic-oriented | **Tixplus E-Tickets** app | **Chikepla Trade** (domestic-centric) |
+| [**AnyPASS**](https://anypass.jp/) | SM, YG, avex Japan arena/dome acts (AESPA, NCT, RIIZE, Treasure, etc.) | **Yes** (supported overseas SMS/voice codes) | Depends on linked ticket seller | Dynamic QR in [AnyPASS app](https://anypass.jp/beginner/config.html) | [**AnyPASS STORE**](https://store.anypass.jp/resale-list) (face value) |
+| [**`ticket board`** (`tickebo`)](https://ticket.tickebo.jp/register/terms.html?locale=en) | Major K-Pop domes & TV festivals (*Show! Music Core in Japan*, etc.) | **Yes** via English portal (`locale=en`) | Often accepted (3D Secure required) | **LIVE QR PLUS** / web QR | Official `ticket board` Trade (when enabled) |
+| [**Lawson Ticket (`L-tike`)**](https://l-tike.com/) | HYBE/Weverse JP lotteries & major arena tours | **No** for domestic app; **Yes** only if event opens an inbound link | Mixed (Konbini cash safest in JP) | [**Loppi paper ticket**](https://l-tike.com/guide/loppi.html) OR **L-tike e-ticket** (strict 070/080/090 bind) | Check event notice |
+| [**Ticket Pia (`ぴあ`)**](https://t.pia.jp/) | JYP, festivals, multi-act shows | **No** for domestic (voice dial-back verify); check inbound page | More forgiving than e+ | **7-Eleven pickup**, Cloak, or MOALA | Official Pia / Cloak Resale (event-dependent) |
+| [**eplus (`e+`) Domestic**](https://eplus.jp/) | Festivals, Zepp & mid-size tours | **No** (strict JP 070/080/090 SMS) | **Frequently blocked** (JP 3D Secure preferred) | **FamilyMart** or **Smart Ticket** app | Rarely open to foreign cards |
+| [**eplus International (`eplus.tickets`)**](https://eplus.tickets/en/) | Selected inbound-friendly K-Pop shows & festivals | **No JP phone needed** | **Yes** (Visa, MC, JCB, Amex) | Designated pickup / QR per event | Non-refundable / final |
+| [**Tixplus (`チケプラ`)**](https://tixplus.jp/feature/eticketapp/guide.html) | Fanclub-heavy tours, select HYBE/CJ/JYP acts | **No** for full domestic features (Plusmember ID restrictions) | Mixed / domestic-oriented | **Tixplus E-Tickets** app | [**Chikepla Trade**](https://trade.tixplus.jp/) (domestic-centric) |
 
 **The Golden Rule on `Lawson Ticket`:** Do **not** confuse *Lawson selling the ticket* with *Lawson's e-ticket app*. If a HYBE/Weverse Japan lottery uses Lawson for **Loppi paper tickets** or hands off delivery to **AnyPASS**, overseas fans can often handle it cleanly. If the fine print specifies **ローチケ電子チケット (`L-tike electronic ticket`)**, the ticket locks tightly to a Japanese `070/080/090` SIM inside the physical phone.
 
@@ -161,9 +167,9 @@ Most Reddit horror stories come from two mistakes: buying a **data-only travel e
 
 1. **VoIP / `050` numbers are blocked.** Services like Skype, Google Voice, or cheap `050` internet numbers will fail SMS/voice checks on Lawson, Pia, and eplus. You need a real mobile prefix (`070`, `080`, or `090`).
 2. **Mobal vs. HanaCell (real-world tradeoff):**
-   - **Mobal** (SIM / eSIM): Offers an international roaming add-on that lets you **receive verification SMS/calls outside Japan** before your flight. Higher ongoing monthly/setup cost, far easier if you need to register for domestic lotteries from home.
-   - **HanaCell** (Japan SIM / eSIM): Lower long-term maintenance fee if you visit Japan every year for concerts, **but** generally lacks overseas SMS roaming, meaning you usually must activate it inside Japan first.
-3. **AnyPASS "Exact Match" Golden Rule:**
+   - [**Mobal Japan SIM**](https://www.mobal.com/japan-sim-card/) (SIM / eSIM): Offers an international roaming add-on that lets you **receive verification SMS/calls outside Japan** before your flight. Higher ongoing monthly/setup cost, far easier if you need to register for domestic lotteries from home.
+   - [**HanaCell Japan SIM**](https://www.hanacell.com/japan/) (Japan SIM / eSIM): Lower long-term maintenance fee if you visit Japan every year for concerts, **but** generally lacks overseas SMS roaming, meaning you usually must activate it inside Japan first.
+3. **AnyPASS "Exact Match" Golden Rule** ([Official Setup Guide](https://anypass.jp/beginner/config.html)):
    - The phone number you type during **ticket purchase/lottery entry** MUST match the number verified inside the **AnyPASS app** (watch out for dropped/doubled leading zeros with country codes!).
    - **Do NOT swap SIMs** to change your active phone number between winning and ticket issuance. Once the live QR appears in AnyPASS a few days before the show, you can use **any data eSIM or Wi-Fi** inside Japan to load the screen at the gate.
 
@@ -196,7 +202,7 @@ Winning a lottery is NOT the finish line. If you selected convenience-store paym
 2. **Name format & Katakana:** On Japanese portals, enter your legal name matching your passport **character-for-character** (including middle names if printed on your passport). For the Katakana (`フリガナ`) field, use a consistent katakana conversion of your English name. Remember: on **`ticket board`** and **Weverse**, **name and date of birth cannot be edited later**.
 3. **Mandatory ID check bundle at the gate:**
    - **Original physical passport** (photos, scans, and driver's licenses from abroad are rejected).
-   - **Active digital fanclub card** (for HYBE/Weverse JP FC tickets, staff check your Weverse Membership screen alongside your passport and ticket).
+   - **Active digital fanclub card** (for HYBE/[Weverse](https://weverse.io/) JP FC tickets, staff check your Weverse Membership screen alongside your passport and ticket).
    - **Live app QR code** (screenshots and screen recordings are **invalid** and rotate dynamically every few seconds).
 4. **Companion tickets (`同行者分配`):** If you bought 2 tickets, check whether the tour locks companion names *at lottery entry* or allows post-issuance transfer. With AnyPASS and `ticket board`, each companion normally needs **their own registered app account** to receive the distributed ticket before arriving at the gate.
 
@@ -204,12 +210,12 @@ Winning a lottery is NOT the finish line. If you selected convenience-store paym
 
 ## 7. Official Resale vs. Grey Market Risks (2019 Law)
 
-Under Japan's **Ticket Resale Prohibition Act** (effective June 2019), unauthorized commercial scalping above face value is illegal and punishable by fines up to **¥1,000,000** or up to **1 year in prison**. More importantly for fans: K-Pop tour contracts prohibit *even face-value* private transfers outside authorized systems.
+Under Japan's [**Ticket Resale Prohibition Act** (Agency for Cultural Affairs)](https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/) (effective June 2019), unauthorized commercial scalping above face value is illegal and punishable by fines up to **¥1,000,000** or up to **1 year in prison**. More importantly for fans: K-Pop tour contracts prohibit *even face-value* private transfers outside authorized systems.
 
 - **SAFE (Use These First):**
-  - **AnyPASS STORE**: Official fixed-price resale directly integrated into the AnyPASS app.
+  - [**AnyPASS STORE**](https://store.anypass.jp/resale-list): Official fixed-price resale directly integrated into the AnyPASS app.
   - **ticket board Official Trade**: Activated on select tours; legally reassigns the ticket to the new buyer's account.
-  - **Chikepla Trade (Tixplus)**: Official face-value lottery resale (note: full features remain geared toward domestic accounts).
+  - [**Chikepla Trade (Tixplus)**](https://trade.tixplus.jp/): Official face-value lottery resale (note: full features remain geared toward domestic accounts).
   - **Official last-minute releases (`機材開放席` / restricted-view seats)**: Released 1–3 days before shows once stage rigs are finalized.
 - **HIGH RISK (Avoid Gambling Your Flight):**
   - **Ticket Jam (`チケジャム`) / ticket.co.jp / StubHub Japan listings:** Many require a Japanese phone/app transfer or carry the seller's printed name. If venue staff run an ID check (`本人確認`), **you are denied entry with zero refund**.
@@ -279,13 +285,13 @@ Stop trying to memorize every Japanese ticketing site at once. Pick **one route*
 
 | 플랫폼 | 주요 K-POP 활용처 | 해외 번호 가입 | 해외 카드 결제 | 티켓 수령 방식 | 공식 리세일 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AnyPASS** | SM·YG·에이벡스 계열 (aespa, NCT, RIIZE 등) | **가능** (해외 SMS/음성 지원) | 예매처마다 다름 | **AnyPASS** 앱 동적 QR | **AnyPASS STORE** (정가) |
-| **티켓보드 (`ticket board`)** | 대형 돔·음악중심 일본 특집 등 | **가능** (`locale=en` 영문 포털) | 비교적 원활 (3D Secure 필수) | **LIVE QR PLUS** / 웹 QR | 공식 트레이드 (대상 공연) |
-| **로손티켓 (`L-tike`)** | HYBE·위버스 일본 선행 다수 | 내수 앱 **불가** / 해외 링크 시 가능 | 편차 큼 (편의점 현금 안전) | **Loppi 지류티켓** 또는 **L-tike 전자티켓** | 공연 공지별 상이 |
-| **티켓피아 (`Ticket Pia`)** | JYP·페스티벌·합동공연 | 내수 **불가** (음성 발신 인증) | 이플러스보다 관대 | **세븐일레븐 발권**·Cloak·MOALA | 공식 리세일 (대상 공연) |
-| **이플러스 (`e+`) 내수** | 페스티벌·Zepp·중형 투어 | **불가** (일본 070/080/090 필수) | **차단 빈번** (일본 카드 선호) | 패밀리마트 / 스마트티켓 | 해외 이용 제한적 |
-| **이플러스 해외 (`eplus.tickets`)** | 해외 팬 개방 일부 K-POP/페스티벌 | **일본 번호 불필요** | **가능** (Visa/MC/JCB/Amex) | 지정 발권·QR | 취소·환불 불가 |
-| **티켓플러스 (`Tixplus`)** | 팬클럽 연동 투어·일부 대형 공연 | 내수 기능 제한 (Plusmember ID) | 일본 내수 중심 | **Tixplus E-Tickets** 앱 | **치케플라 트레이드** |
+| [**AnyPASS**](https://anypass.jp/) | SM·YG·에이벡스 계열 (aespa, NCT, RIIZE 등) | **가능** (해외 SMS/음성 지원) | 예매처마다 다름 | [AnyPASS 앱](https://anypass.jp/beginner/config.html) 동적 QR | [**AnyPASS STORE**](https://store.anypass.jp/resale-list) (정가) |
+| [**티켓보드 (`ticket board`)**](https://ticket.tickebo.jp/register/terms.html?locale=en) | 대형 돔·음악중심 일본 특집 등 | **가능** (`locale=en` 영문 포털) | 비교적 원활 (3D Secure 필수) | **LIVE QR PLUS** / 웹 QR | 공식 트레이드 (대상 공연) |
+| [**로손티켓 (`L-tike`)**](https://l-tike.com/) | HYBE·위버스 일본 선행 다수 | 내수 앱 **불가** / 해외 링크 시 가능 | 편차 큼 (편의점 현금 안전) | [**Loppi 지류티켓**](https://l-tike.com/guide/loppi.html) 또는 **L-tike 전자티켓** | 공연 공지별 상이 |
+| [**티켓피아 (`Ticket Pia`)**](https://t.pia.jp/) | JYP·페스티벌·합동공연 | 내수 **불가** (음성 발신 인증) | 이플러스보다 관대 | **세븐일레븐 발권**·Cloak·MOALA | 공식 리세일 (대상 공연) |
+| [**이플러스 (`e+`) 내수**](https://eplus.jp/) | 페스티벌·Zepp·중형 투어 | **불가** (일본 070/080/090 필수) | **차단 빈번** (일본 카드 선호) | 패밀리마트 / 스마트티켓 | 해외 이용 제한적 |
+| [**이플러스 해외 (`eplus.tickets`)**](https://eplus.tickets/en/) | 해외 팬 개방 일부 K-POP/페스티벌 | **일본 번호 불필요** | **가능** (Visa/MC/JCB/Amex) | 지정 발권·QR | 취소·환불 불가 |
+| [**티켓플러스 (`Tixplus`)**](https://tixplus.jp/feature/eticketapp/guide.html) | 팬클럽 연동 투어·일부 대형 공연 | 내수 기능 제한 (Plusmember ID) | 일본 내수 중심 | **Tixplus E-Tickets** 앱 | [**치케플라 트레이드**](https://trade.tixplus.jp/) |
 
 **로손티켓 함정 구별법:** *판매처가 로손*이라는 말과 *로손 전자티켓 앱(`ローチケ電子チケット`)*을 쓴다는 말은 완전히 다릅니다. **Loppi 지류티켓 발권**이나 **AnyPASS 수령**이라면 해외 팬도 비교적 수월하지만, **로치케 전자티켓 앱 필수**라고 적혀 있다면 일본 `070/080/090` 번호가 꽂힌 단말기가 사실상 강제됩니다.
 
@@ -297,9 +303,9 @@ Stop trying to memorize every Japanese ticketing site at once. Pick **one route*
 
 1. **`050` 인터넷/VoIP 번호 차단:** 구글보이스·스카이프·저가 `050` 번호는 로손·피아·이플러스 인증에서 막힙니다. 반드시 실제 이동통신 번호(`070`/`080`/`090`)가 필요합니다.
 2. **Mobal vs HanaCell 비교:**
-   - **Mobal (모발):** 해외 로밍 옵션 추가 시 **출국 전 한국에서도** 일본 번호로 SMS·통화 인증 수신이 가능합니다. 유지비는 조금 높지만 원정 전 내수 추첨에 넣으려면 가장 현실적입니다.
-   - **HanaCell (하나셀):** 일본에 자주 가는 팬에게 장기 유지비가 저렴하지만, 원칙적으로 해외 문자 로밍이 안 되어 **일본 현지 통신망에 접속해야 개통·수신**이 됩니다.
-3. **AnyPASS '번호 완전 일치' 철칙:**
+   - [**Mobal (모발)**](https://www.mobal.com/japan-sim-card/): 해외 로밍 옵션 추가 시 **출국 전 한국에서도** 일본 번호로 SMS·통화 인증 수신이 가능합니다. 유지비는 조금 높지만 원정 전 내수 추첨에 넣으려면 가장 현실적입니다.
+   - [**HanaCell (하나셀)**](https://www.hanacell.com/japan/): 일본에 자주 가는 팬에게 장기 유지비가 저렴하지만, 원칙적으로 해외 문자 로밍이 안 되어 **일본 현지 통신망에 접속해야 개통·수신**이 됩니다.
+3. **AnyPASS '번호 완전 일치' 철칙** ([공식 설정 가이드](https://anypass.jp/beginner/config.html)):
    - 응모 시 예매처에 입력한 전화번호와 **AnyPASS 앱에서 인증한 번호가 국가코드·앞자리 `0` 유무까지 정확히 같아야** 티켓이 연동됩니다.
    - 당첨 후 티켓이 앱에 뜨기 전까지 **번호 변경·유심 교체·앱 삭제 절대 금지.** 공연 며칠 전 QR이 내려와 있으면 공연 당일엔 일본 여행용 **데이터 eSIM이나 와이파이**만으로 입장할 수 있습니다.
 
@@ -338,12 +344,12 @@ Stop trying to memorize every Japanese ticketing site at once. Pick **one route*
 
 ## 7. 2019 부정전매 금지법 & 공식 리세일 vs 비공식 양도 리스크
 
-일본은 2019년 시행된 **티켓 부정전매 금지법**에 따라 정가를 초과한 영리 목적 전매를 법으로 금지(최대 1년 징역 또는 **100만 엔 이하 벌금**)하고 있습니다. 게다가 K-POP 기획사 약관은 **정가 개인 간 양도나 계정 거래**도 금지합니다.
+일본은 2019년 시행된 [**티켓 부정전매 금지법** (일본 문화청 공식 안내)](https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/)에 따라 정가를 초과한 영리 목적 전매를 법으로 금지(최대 1년 징역 또는 **100만 엔 이하 벌금**)하고 있습니다. 게다가 K-POP 기획사 약관은 **정가 개인 간 양도나 계정 거래**도 금지합니다.
 
 - **안전한 공식 루트:**
-  - **AnyPASS STORE** (앱 내 고정가 공식 리세일)
+  - [**AnyPASS STORE**](https://store.anypass.jp/resale-list) (앱 내 고정가 공식 리세일)
   - **ticket board 공식 트레이드** (대상 공연 한정 명의 정식 이전)
-  - **치케플라 트레이드(Tixplus)** (내수 계정 중심 정가 추첨 리세일)
+  - [**치케플라 트레이드(Tixplus)**](https://trade.tixplus.jp/) (내수 계정 중심 정가 추첨 리세일)
   - **공연 직전 시야제한석·무대 개방석(`機材開放席`)**
 - **고위험 비공식 루트 (항공권까지 날릴 수 있음):**
   - **치케쟈무(`Ticket Jam`)·티켓유통센터 등 중개 사이트:** 판매자 명의·일본 번호 앱 전송 조건이 많아 랜덤/전수 여권 검사에 걸리면 **즉시 입장 거부·환불 불가**입니다.
@@ -413,13 +419,13 @@ K-POPの日本コンサート（イルコン）のチケット取得は、韓国
 
 | プラットフォーム | 主なK-POP採用 | 海外番号登録 | 海外クレカ | 受取方法 | 公式リセール |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AnyPASS** | SM・YG・avex系多数 | **可**（対象海外番号のSMS認証） | 販売元次第 | **AnyPASS** 動的QR | **AnyPASS STORE** |
-| **ticket board** | 大型ドーム・合同特番 | **可**（`locale=en` 英語窓口） | 比較的可（3Dセキュア） | **LIVE QR PLUS** 等 | 公式トレード（対象公演） |
-| **ローチケ（L-tike）** | HYBE・Weverse JP多数 | 国内アプリは**不可** | 差あり（コンビニ安全） | **Loppi紙発券**／**ローチケ電チケ** | 公演ごとに確認 |
-| **チケットぴあ** | JYP・フェス・合同公演 | 国内版は**不可**（発信認証） | e+より通りやすい | **セブン発券**・Cloak・MOALA | 公演別公式リセール |
-| **e+（イープラス）国内** | フェス・Zepp・中規模 | **不可**（070/080/090必須） | **弾かれやすい** | ファミマ・スマチケ | 海外利用は制限あり |
-| **eplus.tickets（海外）** | インバウンド対象公演 | **日本番号不要** | **可**（主要国際ブランド） | 指定発券・QR | キャンセル不可 |
-| **Tixplus（チケプラ）** | FC連動ツアー等 | 国内会員前提の制限あり | 国内中心 | **Tixplus電子チケット** | **チケプラトレード** |
+| [**AnyPASS**](https://anypass.jp/) | SM・YG・avex系多数 | **可**（対象海外番号のSMS認証） | 販売元次第 | [AnyPASS](https://anypass.jp/beginner/config.html) 動的QR | [**AnyPASS STORE**](https://store.anypass.jp/resale-list) |
+| [**ticket board**](https://ticket.tickebo.jp/register/terms.html?locale=en) | 大型ドーム・合同特番 | **可**（`locale=en` 英語窓口） | 比較的可（3Dセキュア） | **LIVE QR PLUS** 等 | 公式トレード（対象公演） |
+| [**ローチケ（L-tike）**](https://l-tike.com/) | HYBE・Weverse JP多数 | 国内アプリは**不可** | 差あり（コンビニ安全） | [**Loppi紙発券**](https://l-tike.com/guide/loppi.html)／**ローチケ電チケ** | 公演ごとに確認 |
+| [**チケットぴあ**](https://t.pia.jp/) | JYP・フェス・合同公演 | 国内版は**不可**（発信認証） | e+より通りやすい | **セブン発券**・Cloak・MOALA | 公演別公式リセール |
+| [**e+（イープラス）国内**](https://eplus.jp/) | フェス・Zepp・中規模 | **不可**（070/080/090必須） | **弾かれやすい** | ファミマ・スマチケ | 海外利用は制限あり |
+| [**eplus.tickets（海外）**](https://eplus.tickets/en/) | インバウンド対象公演 | **日本番号不要** | **可**（主要国際ブランド） | 指定発券・QR | キャンセル不可 |
+| [**Tixplus（チケプラ）**](https://tixplus.jp/feature/eticketapp/guide.html) | FC連動ツアー等 | 国内会員前提の制限あり | 国内中心 | **Tixplus電子チケット** | [**チケプラトレード**](https://trade.tixplus.jp/) |
 
 **ローチケの最重要注意点：** 「ローチケ販売」でも**Loppi紙発券**や**AnyPASS受取**なら海外勢が対応しやすい一方、**「ローチケ電子チケット」指定**の場合は日本の070/080/090番号に端末が強く紐づきます。
 
@@ -429,9 +435,9 @@ K-POPの日本コンサート（イルコン）のチケット取得は、韓国
 
 1. **050（IP電話）は認証不可：** 必ず携帯電話番号（070/080/090）が必要です。
 2. **Mobal と HanaCell の違い：**
-   - **Mobal：** 海外ローミングオプションで**来日前の海外からでも**認証SMSを受信可能。事前抽選に参加する海外在住者向け。
-   - **HanaCell：** 年間維持費は安いが、原則として日本国内の電波で開通・受信する必要があり、海外での事前SMS認証には不向きです。
-3. **AnyPASS「番号完全一致」ルール：** 申込時に入力した電話番号と**AnyPASSアプリ認証の番号**（国番号・先頭の0の有無を含む）が完全一致していないとチケットが表示されません。発券前にSIM・番号を変更しないでください。
+   - [**Mobal**](https://www.mobal.com/japan-sim-card/)：海外ローミングオプションで**来日前の海外からでも**認証SMSを受信可能。事前抽選に参加する海外在住者向け。
+   - [**HanaCell**](https://www.hanacell.com/japan/)：年間維持費は安いが、原則として日本国内の電波で開通・受信する必要があり、海外での事前SMS認証には不向きです。
+3. **AnyPASS「番号完全一致」ルール**（[公式設定ガイド](https://anypass.jp/beginner/config.html)）： 申込時に入力した電話番号と**AnyPASSアプリ認証の番号**（国番号・先頭の0の有無を含む）が完全一致していないとチケットが表示されません。発券前にSIM・番号を変更しないでください。
 
 ---
 
@@ -457,7 +463,7 @@ K-POPの日本コンサート（イルコン）のチケット取得は、韓国
 
 - **3Dセキュア必須：** e+国内版は海外発行カードを弾きやすいため注意。自動決済抽選の前はカード会社の不正利用ロックに備えておきましょう。
 - **本人確認の3点セット：** 海外ファンは**パスポート原本**＋**デジタルFC会員証（Weverse等）**＋**アプリ内ライブQR（スクショ・録画は完全無効）**を必ず持参してください。`ticket board` やWeverseは登録後の氏名・生年月日変更ができません。
-- **チケット不正転売禁止法（2019年）とリスク：** 定価超過の営利転売は1年以下の懲役または**100万円以下の罰金**対象。SNSのアカウント譲渡やチケットジャム等での非公式購入は、本人確認で弾かれれば**入場不可・返金なし**です。**AnyPASS STORE**、**ticket board公式トレード**、**チケプラトレード**、**機材開放席**のみを利用しましょう。
+- [**チケット不正転売禁止法（文化庁公式案内）**](https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/)（2019年）とリスク：定価超過の営利転売は1年以下の懲役または**100万円以下の罰金**対象。SNSのアカウント譲渡やチケットジャム等での非公式購入は、本人確認で弾かれれば**入場不可・返金なし**です。[**AnyPASS STORE**](https://store.anypass.jp/resale-list)、**ticket board公式トレード**、[**チケプラトレード**](https://trade.tixplus.jp/)、**機材開放席**のみを利用しましょう。
 
 ---
 
@@ -520,13 +526,13 @@ Como mostramos en nuestro [informe de precios de domos y estadios en Japón 2026
 
 | Plataforma | Uso frecuente en K-Pop | Teléfono extranjero | Tarjeta extranjera | Entrega | Reventa oficial |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AnyPASS** | SM, YG, avex (aespa, NCT, RIIZE, etc.) | **Sí** (SMS/voz compatible) | Según vendedor | QR dinámico en app | **AnyPASS STORE** |
-| **`ticket board`** | Domos y especiales TV | **Sí** vía `locale=en` | Bastante compatible | **LIVE QR PLUS** | Trade oficial (si aplica) |
-| **Lawson (`L-tike`)** | HYBE / Weverse JP | App doméstica: **No** | Irregular | **Loppi papel** o **app L-tike** | Según anuncio |
-| **Ticket Pia (`ぴあ`)** | JYP, festivales | Doméstica: **No** | Más flexible que e+ | **7-Eleven**, Cloak, MOALA | Resale oficial (si aplica) |
-| **eplus (`e+`) doméstico** | Festivales y Zepp | **No** (070/080/090) | **Bloqueos frecuentes** | FamilyMart / Smart Ticket | Limitado |
-| **`eplus.tickets`** | Shows con cupo extranjero | **No exige JP** | **Sí** | Según evento | Sin reembolso |
-| **Tixplus (`チケプラ`)** | Giras de FC | Restringido sin residencia JP | Doméstico | App **Tixplus** | **Chikepla Trade** |
+| [**AnyPASS**](https://anypass.jp/) | SM, YG, avex (aespa, NCT, RIIZE, etc.) | **Sí** (SMS/voz compatible) | Según vendedor | QR dinámico en [app](https://anypass.jp/beginner/config.html) | [**AnyPASS STORE**](https://store.anypass.jp/resale-list) |
+| [**`ticket board`**](https://ticket.tickebo.jp/register/terms.html?locale=en) | Domos y especiales TV | **Sí** vía `locale=en` | Bastante compatible | **LIVE QR PLUS** | Trade oficial (si aplica) |
+| [**Lawson (`L-tike`)**](https://l-tike.com/) | HYBE / Weverse JP | App doméstica: **No** | Irregular | [**Loppi papel**](https://l-tike.com/guide/loppi.html) o **app L-tike** | Según anuncio |
+| [**Ticket Pia (`ぴあ`)**](https://t.pia.jp/) | JYP, festivales | Doméstica: **No** | Más flexible que e+ | **7-Eleven**, Cloak, MOALA | Resale oficial (si aplica) |
+| [**eplus (`e+`) doméstico**](https://eplus.jp/) | Festivales y Zepp | **No** (070/080/090) | **Bloqueos frecuentes** | FamilyMart / Smart Ticket | Limitado |
+| [**`eplus.tickets`**](https://eplus.tickets/en/) | Shows con cupo extranjero | **No exige JP** | **Sí** | Según evento | Sin reembolso |
+| [**Tixplus (`チケプラ`)**](https://tixplus.jp/feature/eticketapp/guide.html) | Giras de FC | Restringido sin residencia JP | Doméstico | App **Tixplus** | [**Chikepla Trade**](https://trade.tixplus.jp/) |
 
 *Clave de Lawson:* No confundas comprar en Lawson con usar la app **L-tike electrónica**. Si tu entrada se retira en papel en **Loppi** o se entrega mediante **AnyPASS**, el proceso es mucho más viable desde el extranjero.
 
@@ -535,8 +541,8 @@ Como mostramos en nuestro [informe de precios de domos y estadios en Japón 2026
 ## 4. Número japonés (`070/080/090`), Mobal vs. HanaCell y regla de AnyPASS
 
 - **Los números VoIP `050` no funcionan:** Lawson, Pia y e+ requieren un móvil real `070/080/090`.
-- **Mobal vs. HanaCell:** **Mobal** permite añadir roaming internacional para recibir SMS de verificación *antes* de volar a Japón. **HanaCell** resulta más barato a largo plazo, pero normalmente exige activación dentro de la red japonesa.
-- **Regla de oro de AnyPASS:** el número que introduces al comprar debe coincidir **exactamente** (código de país incluido) con el verificado dentro de la app AnyPASS. No cambies de SIM antes de que se emita tu entrada. Una vez descargado el QR días antes del show, en el estadio solo necesitas datos móviles (eSIM de datos o Wi-Fi).
+- **Mobal vs. HanaCell:** [**Mobal**](https://www.mobal.com/japan-sim-card/) permite añadir roaming internacional para recibir SMS de verificación *antes* de volar a Japón. [**HanaCell**](https://www.hanacell.com/japan/) resulta más barato a largo plazo, pero normalmente exige activación dentro de la red japonesa.
+- **Regla de oro de AnyPASS:** el número que introduces al comprar debe coincidir **exactamente** (código de país incluido) con el verificado dentro de la [app AnyPASS](https://anypass.jp/beginner/config.html). No cambies de SIM antes de que se emita tu entrada. Una vez descargado el QR días antes del show, en el estadio solo necesitas datos móviles (eSIM de datos o Wi-Fi).
 
 ---
 
@@ -557,7 +563,7 @@ Si ganas un sorteo con pago en tienda (`コンビニ決済`), tienes normalmente
 ## 6. Pasaporte, ley antirreventa (2019) y checklist del día del show
 
 1. **Verificación de identidad (`本人確認`):** lleva siempre tu **pasaporte físico original** (no fotos), tu **tarjeta digital de fanclub** (obligatoria en giras HYBE/Weverse) y el **QR dinámico en vivo dentro de la app** (capturas de pantalla no sirven). En `ticket board` y Weverse **no puedes cambiar nombre ni fecha de nacimiento** después del registro.
-2. **Reventa oficial vs. riesgo:** la Ley Japonesa contra la Reventa Ilegal (2019) sanciona la reventa comercial con sobreprecio (hasta ¥1.000.000 de multa o 1 año de prisión). Comprar cuentas ajenas en X o entradas en **Ticket Jam** conlleva riesgo alto de **rechazo en la puerta sin reembolso**. Prioriza **AnyPASS STORE**, **ticket board Official Trade**, **Chikepla Trade** y los asientos de visibilidad reducida liberados días antes.
+2. **Reventa oficial vs. riesgo:** la [Ley Japonesa contra la Reventa Ilegal (2019, Agencia de Asuntos Culturales)](https://www.bunka.go.jp/seisaku/bunka_gyosei/ticket_resale_ban/) sanciona la reventa comercial con sobreprecio (hasta ¥1.000.000 de multa o 1 año de prisión). Comprar cuentas ajenas en X o entradas en **Ticket Jam** conlleva riesgo alto de **rechazo en la puerta sin reembolso**. Prioriza [**AnyPASS STORE**](https://store.anypass.jp/resale-list), **ticket board Official Trade**, [**Chikepla Trade**](https://trade.tixplus.jp/) y los asientos de visibilidad reducida liberados días antes.
 3. **Checklist rápido:** pasaporte físico, app actualizada y entrada descargada en el hotel, eSIM de datos activa, batería externa (10.000 mAh+), plan de taquilla para maletas grandes y margen de **30–60 minutos** para la salida escalonada (`規制退場`) del estadio.
 
 ---

@@ -852,6 +852,17 @@ const encodedTitle = encodeURIComponent(loc.title);
 </style>
 
 <script>
+  // Open external links inside article content in a new tab so readers keep the guide open
+  document.querySelectorAll<HTMLAnchorElement>('.article-content a[href^="http"]').forEach((a) => {
+    try {
+      const url = new URL(a.href);
+      if (url.hostname !== window.location.hostname) {
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
+    } catch {}
+  });
+
   document.querySelectorAll<HTMLButtonElement>('[data-open-search]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const q = btn.dataset.openSearch || '';
