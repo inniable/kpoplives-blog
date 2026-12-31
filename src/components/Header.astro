@@ -376,12 +376,18 @@ const sui = searchUi[lang];
         .join('');
     }
 
-    function openModal() {
+    function openModal(initialQuery?: string) {
       modal.hidden = false;
       document.body.style.overflow = 'hidden';
+      if (typeof initialQuery === 'string') {
+        input.value = initialQuery;
+      }
       loadIndex();
+      render(input.value);
       setTimeout(() => input.focus(), 20);
     }
+
+    (window as unknown as { kpoplivesOpenSearch?: (q?: string) => void }).kpoplivesOpenSearch = openModal;
 
     function closeModal() {
       modal.hidden = true;

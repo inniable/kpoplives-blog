@@ -1,0 +1,627 @@
+---
+import type { Lang } from '../utils/i18n';
+import type { ArticleTimeChip, CalendarEventItem } from '../utils/scheduleTools';
+
+interface Props {
+  lang: Lang;
+  slug: string;
+  articleTitle: string;
+  articleUrl: string;
+  times: ArticleTimeChip[];
+  events: CalendarEventItem[];
+}
+
+const { lang, slug, articleTitle, articleUrl, times, events } = Astro.props;
+const hasTimes = times.length > 0;
+const hasEvents = events.length > 0;
+const refDate = events[0]?.date || '2027-01-15';
+
+const copy: Record<
+  Lang,
+  {
+    tzTitle: string;
+    tzSubtitle: string;
+    customLabel: string;
+    seoulNow: string;
+    yourNow: string;
+    icsTitle: string;
+    icsBtn: string;
+    icsDone: string;
+    icsPreview: string;
+    allDay: string;
+    eventUnit: string;
+  }
+> = {
+  en: {
+    tzTitle: 'KST / JST → Your Local Time',
+    tzSubtitle: 'Auto-detected from your browser',
+    customLabel: 'Convert any KST time',
+    seoulNow: 'Seoul / Tokyo',
+    yourNow: 'Your Time',
+    icsTitle: 'Schedule & Calendar',
+    icsBtn: 'Add to Calendar (.ics)',
+    icsDone: 'Saved .ics ✓',
+    icsPreview: 'Preview included dates',
+    allDay: 'All day',
+    eventUnit: 'event(s)',
+  },
+  ko: {
+    tzTitle: 'KST / JST → 내 현지시간 변환기',
+    tzSubtitle: '브라우저 시간대 자동 감지',
+    customLabel: '원하는 KST 시간 직접 변환',
+    seoulNow: '서울 / 도쿄',
+    yourNow: '내 시간',
+    icsTitle: '일정 캘린더 저장',
+    icsBtn: '캘린더에 추가 (.ics)',
+    icsDone: '다운로드 완료 ✓',
+    icsPreview: '포함된 일정 미리보기',
+    allDay: '종일',
+    eventUnit: '건',
+  },
+  jp: {
+    tzTitle: 'KST / JST → 現地時間 自動変換',
+    tzSubtitle: 'ブラウザのタイムゾーンを自動判定',
+    customLabel: '任意のKST/JST時刻を変換',
+    seoulNow: 'ソウル・東京',
+    yourNow: 'あなたの時刻',
+    icsTitle: 'スケジュールをカレンダーに保存',
+    icsBtn: 'カレンダーに追加 (.ics)',
+    icsDone: '保存しました ✓',
+    icsPreview: '収録日程を確認',
+    allDay: '終日',
+    eventUnit: '件',
+  },
+  es: {
+    tzTitle: 'KST / JST → Tu hora local',
+    tzSubtitle: 'Detectada automáticamente',
+    customLabel: 'Convertir cualquier hora KST',
+    seoulNow: 'Seúl / Tokio',
+    yourNow: 'Tu hora',
+    icsTitle: 'Guardar en tu calendario',
+    icsBtn: 'Añadir al calendario (.ics)',
+    icsDone: 'Guardado (.ics) ✓',
+    icsPreview: 'Ver fechas incluidas',
+    allDay: 'Todo el día',
+    eventUnit: 'evento(s)',
+  },
+};
+const c = copy[lang];
+const payload = JSON.stringify({
+  slug,
+  articleTitle,
+  articleUrl,
+  refDate,
+  times,
+  events,
+});
+---
+
+{(hasTimes || hasEvents) && (
+  <aside
+    class="sched-tools"
+    aria-label={hasTimes ? c.tzTitle : c.icsTitle}
+    data-schedule-payload={payload}
+    data-all-day={c.allDay}
+    data-ics-done={c.icsDone}
+  >
+    {hasTimes && (
+      <div class="st-block">
+        <div class="st-head">
+          <div>
+            <div class="st-title">{c.tzTitle}</div>
+            <div class="st-sub">
+              <span>{c.tzSubtitle}</span>
+              <span class="st-tz-badge" data-local-tz>Local</span>
+            </div>
+          </div>
+          <div class="st-live-pair">
+            <span class="st-live-pill">
+              <small>{c.seoulNow}</small>
+              <strong data-seoul-now>--:--</strong>
+            </span>
+            <span class="st-live-pill st-live-pill--local">
+              <small>{c.yourNow}</small>
+              <strong data-local-now>--:--</strong>
+            </span>
+          </div>
+        </div>
+
+        <div class="st-chips">
+          {times.map((t) => (
+            <div class="st-chip" data-time-hhmm={t.hhmm} data-time-tz={t.tz}>
+              <span class="st-chip-src">{t.label}</span>
+              <span class="st-chip-arrow">→</span>
+              <strong class="st-chip-local">--:--</strong>
+            </div>
+          ))}
+        </div>
+
+        <div class="st-custom-row">
+          <label class="st-custom-label" for={`kst-custom-${slug}`}>
+            {c.customLabel}
+          </label>
+          <div class="st-custom-inputs">
+            <input
+              type="time"
+              id={`kst-custom-${slug}`}
+              class="st-time-input"
+              value={times[0]?.hhmm || '18:00'}
+              data-custom-time
+            />
+            <span class="st-chip-arrow">→</span>
+            <strong class="st-custom-out" data-custom-out>--:--</strong>
+          </div>
+        </div>
+      </div>
+    )}
+
+    {hasEvents && (
+      <div class:list={['st-block', { 'st-block--ics-only': !hasTimes }]}>
+        <div class="st-ics-row">
+          <div>
+            <div class="st-title">{c.icsTitle}</div>
+            <div class="st-sub">
+              {events.length} {c.eventUnit} • Apple / Google / Outlook
+            </div>
+          </div>
+          <button type="button" class="st-ics-btn" data-download-ics>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M12 14v4m-2-2h4"/></svg>
+            <span>{c.icsBtn}</span>
+          </button>
+        </div>
+
+        <details class="st-preview">
+          <summary>{c.icsPreview} ({events.length})</summary>
+          <ul class="st-event-list">
+            {events.map((ev) => (
+              <li>
+                <span class="st-ev-date">
+                  {ev.date}{ev.endDate ? `–${ev.endDate.slice(5)}` : ''}
+                  {ev.time ? ` · ${ev.time} ${ev.tz || 'KST'}` : ` · ${c.allDay}`}
+                </span>
+                <span class="st-ev-title">{ev.title}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </div>
+    )}
+  </aside>
+)}
+
+<script>
+  function kstToDate(ymd: string, hhmm: string): Date {
+    // Asia/Seoul & Asia/Tokyo are UTC+9 year-round (no DST)
+    return new Date(`${ymd}T${hhmm}:00+09:00`);
+  }
+
+  function fmtInTz(date: Date, timeZone: string, showDay = false): string {
+    try {
+      const opts: Intl.DateTimeFormatOptions = {
+        timeZone,
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false,
+      };
+      if (showDay) {
+        opts.month = 'short';
+        opts.day = 'numeric';
+      }
+      const part = new Intl.DateTimeFormat(undefined, opts).format(date);
+      const tzAbbr =
+        new Intl.DateTimeFormat('en-US', { timeZone, timeZoneName: 'short' })
+          .formatToParts(date)
+          .find((p) => p.type === 'timeZoneName')?.value || '';
+      return `${part} ${tzAbbr}`.trim();
+    } catch {
+      return date.toTimeString().slice(0, 5);
+    }
+  }
+
+  function icsEscape(str: string): string {
+    return str
+      .replace(/\\/g, '\\\\')
+      .replace(/\n/g, '\\n')
+      .replace(/,/g, '\\,')
+      .replace(/;/g, '\\;');
+  }
+
+  function toIcsUtc(date: Date): string {
+    return date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+  }
+
+  function nextYmd(ymd: string): string {
+    const dt = new Date(`${ymd}T00:00:00Z`);
+    dt.setUTCDate(dt.getUTCDate() + 1);
+    return dt.toISOString().slice(0, 10);
+  }
+
+  function ymdCompact(ymd: string): string {
+    return ymd.replace(/-/g, '');
+  }
+
+  document.querySelectorAll<HTMLElement>('.sched-tools').forEach((root) => {
+    const raw = root.dataset.schedulePayload;
+    if (!raw) return;
+    let payload: {
+      slug: string;
+      articleTitle: string;
+      articleUrl: string;
+      refDate: string;
+      times: Array<{ hhmm: string; label: string; tz: string }>;
+      events: Array<{ title: string; date: string; endDate?: string; time?: string; tz?: string; allDay: boolean }>;
+    };
+    try {
+      payload = JSON.parse(raw);
+    } catch {
+      return;
+    }
+
+    const userTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+    const tzBadge = root.querySelector<HTMLElement>('[data-local-tz]');
+    if (tzBadge) {
+      const short =
+        new Intl.DateTimeFormat('en-US', { timeZone: userTz, timeZoneName: 'short' })
+          .formatToParts(kstToDate(payload.refDate, '18:00'))
+          .find((p) => p.type === 'timeZoneName')?.value || userTz;
+      tzBadge.textContent = `${userTz} (${short})`;
+    }
+
+    // Live clocks
+    const seoulNowEl = root.querySelector<HTMLElement>('[data-seoul-now]');
+    const localNowEl = root.querySelector<HTMLElement>('[data-local-now]');
+    const updateClocks = () => {
+      const now = new Date();
+      if (seoulNowEl) seoulNowEl.textContent = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hour12: false }).format(now);
+      if (localNowEl) localNowEl.textContent = new Intl.DateTimeFormat('en-GB', { timeZone: userTz, hour: '2-digit', minute: '2-digit', hour12: false }).format(now);
+    };
+    if (seoulNowEl || localNowEl) {
+      updateClocks();
+      setInterval(updateClocks, 30_000);
+    }
+
+    // Convert extracted time chips
+    root.querySelectorAll<HTMLElement>('[data-time-hhmm]').forEach((chip) => {
+      const hhmm = chip.dataset.timeHhmm || '18:00';
+      const srcDate = kstToDate(payload.refDate, hhmm);
+      const srcDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(srcDate);
+      const locDay = new Intl.DateTimeFormat('en-CA', { timeZone: userTz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(srcDate);
+      const out = chip.querySelector<HTMLElement>('.st-chip-local');
+      if (out) {
+        out.textContent = fmtInTz(srcDate, userTz, srcDay !== locDay);
+      }
+    });
+
+    // Interactive custom KST time converter
+    const customInput = root.querySelector<HTMLInputElement>('[data-custom-time]');
+    const customOut = root.querySelector<HTMLElement>('[data-custom-out]');
+    if (customInput && customOut) {
+      const renderCustom = () => {
+        const val = customInput.value || '18:00';
+        const d = kstToDate(payload.refDate, val);
+        const srcDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+        const locDay = new Intl.DateTimeFormat('en-CA', { timeZone: userTz, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+        customOut.textContent = fmtInTz(d, userTz, srcDay !== locDay);
+      };
+      renderCustom();
+      customInput.addEventListener('input', renderCustom);
+      customInput.addEventListener('change', renderCustom);
+    }
+
+    // 1-Click .ics Calendar Download
+    const icsBtn = root.querySelector<HTMLButtonElement>('[data-download-ics]');
+    if (icsBtn && payload.events.length > 0) {
+      const defaultLabel = icsBtn.querySelector('span')?.textContent || 'Add to Calendar (.ics)';
+      const doneLabel = root.dataset.icsDone || 'Saved .ics ✓';
+      icsBtn.addEventListener('click', () => {
+        const stamp = toIcsUtc(new Date());
+        const lines = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//KPOP LIVES//Global K-Pop Calendar//EN',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
+          `X-WR-CALNAME:${icsEscape(`KPOP LIVES — ${payload.articleTitle.slice(0, 48)}`)}`,
+        ];
+
+        payload.events.forEach((ev, idx) => {
+          lines.push('BEGIN:VEVENT');
+          lines.push(`UID:${payload.slug}-${ev.date}-${idx}@kpoplives.net`);
+          lines.push(`DTSTAMP:${stamp}`);
+          if (ev.time) {
+            const start = kstToDate(ev.date, ev.time);
+            const end = new Date(start.getTime() + 60 * 60_000);
+            lines.push(`DTSTART:${toIcsUtc(start)}`);
+            lines.push(`DTEND:${toIcsUtc(end)}`);
+          } else {
+            lines.push(`DTSTART;VALUE=DATE:${ymdCompact(ev.date)}`);
+            const endInclusive = ev.endDate || ev.date;
+            lines.push(`DTEND;VALUE=DATE:${ymdCompact(nextYmd(endInclusive))}`);
+          }
+          lines.push(`SUMMARY:${icsEscape(ev.title)}`);
+          lines.push(
+            `DESCRIPTION:${icsEscape(`${payload.articleTitle}\n\nFull guide & updates: ${payload.articleUrl}\nSource: KPOP LIVES (https://kpoplives.net/)`)}`
+          );
+          lines.push(`URL:${payload.articleUrl}`);
+          if (ev.time) {
+            lines.push('BEGIN:VALARM');
+            lines.push('ACTION:DISPLAY');
+            lines.push(`DESCRIPTION:${icsEscape(ev.title)}`);
+            lines.push('TRIGGER:-PT30M');
+            lines.push('END:VALARM');
+          }
+          lines.push('END:VEVENT');
+        });
+
+        lines.push('END:VCALENDAR');
+        const blob = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `${payload.slug}.ics`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+        const span = icsBtn.querySelector('span');
+        if (span) {
+          span.textContent = doneLabel;
+          icsBtn.classList.add('is-done');
+          setTimeout(() => {
+            span.textContent = defaultLabel;
+            icsBtn.classList.remove('is-done');
+          }, 2200);
+        }
+      });
+    }
+  });
+</script>
+
+<style>
+  .sched-tools {
+    margin: 24px 0 32px;
+    border: 1px solid rgba(0, 229, 255, 0.24);
+    background: linear-gradient(145deg, rgba(0, 229, 255, 0.05), rgba(255, 46, 147, 0.04));
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+
+  .st-block {
+    padding: 18px 20px;
+  }
+
+  .st-block + .st-block {
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .st-head,
+  .st-ics-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .st-title {
+    font-family: var(--font-display);
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .st-sub {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+
+  .st-tz-badge {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--accent-cyan);
+    padding: 1px 7px;
+    border-radius: var(--radius-pill);
+    border: 1px solid rgba(0, 229, 255, 0.35);
+  }
+
+  .st-live-pair {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .st-live-pill {
+    display: inline-flex;
+    flex-direction: column;
+    padding: 4px 10px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-subtle);
+    font-family: var(--font-mono);
+    line-height: 1.2;
+  }
+
+  .st-live-pill small {
+    font-size: 0.62rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+  }
+
+  .st-live-pill strong {
+    font-size: 0.84rem;
+    color: var(--text-primary);
+  }
+
+  .st-live-pill--local strong {
+    color: var(--accent-cyan);
+  }
+
+  .st-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .st-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+  }
+
+  .st-chip-src {
+    color: var(--text-secondary);
+  }
+
+  .st-chip-arrow {
+    color: var(--text-muted);
+  }
+
+  .st-chip-local {
+    color: var(--accent-cyan);
+    font-weight: 600;
+  }
+
+  .st-custom-row {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .st-custom-label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+
+  .st-custom-inputs {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+  }
+
+  .st-time-input {
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    padding: 5px 8px;
+    border-radius: 8px;
+  }
+
+  .st-custom-out {
+    color: var(--accent-pink);
+    font-weight: 600;
+  }
+
+  .st-ics-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: linear-gradient(135deg, var(--accent-pink), #c91878);
+    color: #fff;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+  }
+
+  .st-ics-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px var(--accent-pink-glow);
+  }
+
+  .st-ics-btn.is-done {
+    background: linear-gradient(135deg, #059669, #047857);
+  }
+
+  .st-preview {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+
+  .st-preview summary {
+    cursor: pointer;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    user-select: none;
+  }
+
+  .st-event-list {
+    list-style: none;
+    padding: 8px 0 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .st-event-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .st-ev-date {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--accent-cyan);
+  }
+
+  .st-ev-title {
+    color: var(--text-primary);
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
+  :global(html[data-theme='light']) .sched-tools {
+    border-color: rgba(0, 140, 180, 0.25);
+    background: linear-gradient(145deg, rgba(0, 180, 220, 0.06), rgba(220, 38, 127, 0.04));
+  }
+
+  :global(html[data-theme='light']) .st-chip-local,
+  :global(html[data-theme='light']) .st-live-pill--local strong,
+  :global(html[data-theme='light']) .st-ev-date,
+  :global(html[data-theme='light']) .st-tz-badge {
+    color: #0284c7;
+  }
+
+  :global(html[data-theme='light']) .st-tz-badge {
+    border-color: rgba(2, 132, 199, 0.35);
+  }
+
+  :global(html[data-theme='light']) .st-live-pill,
+  :global(html[data-theme='light']) .st-event-list li {
+    background: rgba(17, 17, 28, 0.03);
+  }
+</style>

@@ -5,6 +5,8 @@ import PostCard from '../../../components/PostCard.astro';
 import LiteYouTube from '../../../components/LiteYouTube.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import NewsletterBox from '../../../components/NewsletterBox.astro';
+import ScheduleToolbar from '../../../components/ScheduleToolbar.astro';
+import { extractScheduleData } from '../../../utils/scheduleTools';
 import {
   type Lang,
   HTML_LANG,
@@ -39,6 +41,15 @@ const { data } = post;
 const loc = getPostLocalized(post, lang);
 const t = UI[lang];
 const { html: articleHtml, isFallbackEn } = extractLangHtml(post.rendered?.html, lang);
+const enRawBody = (post.body || '').split(/<!--\s*(?:ko|jp|es)\s*-->/i)[0] || '';
+const scheduleData = extractScheduleData({
+  id: post.id,
+  title: data.title,
+  tags: data.tags,
+  pubDate: data.pubDate,
+  enBody: enRawBody,
+  summaryEn: data.summaryEn,
+});
 
 const currentTags = new Set(data.tags.map((tag) => tag.toLowerCase()));
 const relatedPosts = (await getCollection('posts'))
@@ -194,7 +205,7 @@ const encodedTitle = encodeURIComponent(loc.title);
           {data.category === 'news' ? t.badges.news : data.category === 'culture' ? t.badges.culture : t.badges.columnFull}
         </span>
         {data.tags.map((tag) => (
-          <span class="tag-chip">#{tag}</span>
+          <button type="button" class="tag-chip tag-chip--btn" data-open-search={tag}>#{tag}</button>
         ))}
       </div>
 
@@ -272,6 +283,16 @@ const encodedTitle = encodeURIComponent(loc.title);
           )}
         </aside>
       )}
+
+      {/* KST/JST Local Time Converter & 1-Click .ics Calendar Download */}
+      <ScheduleToolbar
+        lang={lang}
+        slug={post.id}
+        articleTitle={loc.title}
+        articleUrl={articleUrl}
+        times={scheduleData.times}
+        events={scheduleData.events}
+      />
 
       <!-- Official YouTube Lite Embed (if set in frontmatter) -->
       {data.youtubeId && (
@@ -786,6 +807,18 @@ const encodedTitle = encodeURIComponent(loc.title);
     color: #06c755;
   }
 
+  .tag-chip--btn {
+    cursor: pointer;
+    font-family: inherit;
+    transition: var(--transition);
+  }
+
+  .tag-chip--btn:hover {
+    border-color: var(--accent-pink);
+    color: var(--accent-pink);
+    transform: translateY(-1px);
+  }
+
   .react-btn.is-active {
     background: rgba(255, 46, 147, 0.16);
     border-color: var(--accent-pink);
@@ -800,6 +833,14 @@ const encodedTitle = encodeURIComponent(loc.title);
 </style>
 
 <script>
+  document.querySelectorAll<HTMLButtonElement>('[data-open-search]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const q = btn.dataset.openSearch || '';
+      const opener = (window as unknown as { kpoplivesOpenSearch?: (query?: string) => void }).kpoplivesOpenSearch;
+      if (typeof opener === 'function') opener(q);
+    });
+  });
+
   const copyBtn = document.getElementById('copy-link-btn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
