@@ -19,6 +19,8 @@ tags: ["Korea Concert Tickets", "NOL World", "Interpark Global", "Melon Ticket G
 coverImage: "/images/venues/venue-kspo-dome-ccby.jpg"
 coverAlt: "Packed interior of KSPO Dome in Olympic Park, Seoul lit with glowing blue stage lights during a live K-Pop concert"
 coverCredit: "Photo: Moonhayun / Wikimedia Commons (CC BY-SA 4.0)"
+youtubeId: "_a_Jejdu-ow"
+youtubeTitle: "【2027完全保存版】韓国K-POPコンサート（渡韓コン）チケットの買い方 (2:23 JP Walkthrough — KPOPLIVESDESK)"
 featured: true
 summaryEn: "Buying K-Pop concert tickets in South Korea is the opposite of Japan's lottery system: it is a fast, first-come, first-served race on dedicated global portals (NOT domestic Korean sites), led by NOL World (which replaced Interpark Global in late 2025), Melon Ticket Global, YES24 Global, and Ticketlink Global. This 2026–2027 master guide includes direct official links, Weverse FC pre-verification rules, Eximbay/3D Secure tips, midnight cancellation-ticket drop windows (chwisopyo), passport/eKYC pickup rules, and exact subway/shuttle access for KSPO Dome, Ticketlink Live Arena, Gocheok Sky Dome, INSPIRE Arena, and KINTEX."
 summaryKo: "한국 K-POP 콘서트 티켓팅은 추첨제 중심의 일본과 정반대입니다. 한국어 내수 사이트가 아닌 외국인 전용 글로벌 사이트(2025년 말 인터파크 글로벌에서 리브랜딩된 NOL World, 멜론티켓 글로벌, YES24 글로벌, 티켓링크 글로벌)에서 펼쳐지는 선착순 속도전입니다. 이 가이드는 공식 바로가기 링크, 위버스 팬클럽 사전인증, 해외카드·3DS 팝업 설정, 자정~새벽 취소표(취켓팅) 타이밍, 여권 현장수령·본인확인, 주요 5대 공연장 교통까지 한 번에 정리했습니다."
