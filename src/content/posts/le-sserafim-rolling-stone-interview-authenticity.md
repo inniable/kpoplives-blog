@@ -21,6 +21,7 @@ coverCredit: "Photo by TV10 / Wikimedia Commons (CC BY 4.0)"
 youtubeId: "sLMXW_Dij50"
 youtubeTitle: "LE SSERAFIM (르세라핌) 'HOT (English ver.)' Official Performance Film — HYBE LABELS"
 featured: false
+noindex: true
 summaryEn: "In a candid interview with Rolling Stone published in late November 2026, LE SSERAFIM reflected on navigating intense online scrutiny, explaining that the group has moved past letting malicious internet commentary dictate their mindset—choosing instead to anchor their career in artistic fulfillment and honest self-expression."
 summaryKo: "2026년 11월 하순 공개된 미국 유력 음악지 롤링스톤(Rolling Stone)과의 인터뷰에서 르세라핌(LE SSERAFIM)이 극심했던 온라인 악플과 비난을 지나온 속내를 털어놓았습니다. 멤버들은 더 이상 악의적 댓글에 휘둘리지 않고 아티스트로서의 성취와 진정성에 집중하겠다는 단단한 태도를 밝혔습니다."
 summaryJp: "2026年11月下旬の米ローリングストーン誌インタビューで、LE SSERAFIMは激しいネット上の批判を経験した末、悪意あるコメントに心を奪われるのではなく音楽的充実と誠実な表現へ軸足を移したと語りました。"

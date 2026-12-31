@@ -21,6 +21,7 @@ coverCredit: "Photo by Bgag / Wikimedia Commons (CC0)"
 youtubeId: "azgd-ci9N8E"
 youtubeTitle: "WELLNESS KOREA: Official Promotion Video — VISITKOREA"
 featured: false
+noindex: true
 summaryEn: "From November 23 to 27, 2026, the Korea Tourism Organization (KTO) partnered with Olive Young to stage 'K-Beauty & Wellness Week' at Olive Young N Seongsu—connecting personalized skincare consultations with curated Korean wellness routes and traditional crafts to turn beauty shoppers into high-value cultural travelers."
 summaryKo: "2026년 11월 23일부터 27일까지 한국관광공사(KTO)와 올리브영이 '올리브영N 성수'에서 'K-Beauty & Wellness Week'를 공동 개최했습니다. 맞춤형 피부 상담을 넘어 한국 전통 공예 체험과 큐레이션 웰니스 여행 루트를 직접 연결하며, 외국인 뷰티 쇼퍼를 체류형 고부가가치 관광객으로 전환하는 민관 협력 모델을 선보였습니다."
 summaryJp: "2026年11月23〜27日、韓国観光公社（KTO）とオリーブヤングが『オリーブヤングN聖水』で『K-Beauty & Wellness Week』を開催。パーソナル肌診断に伝統工芸やウェルネス周遊ルートを組み合わせ、買い物客を滞在型旅行者へと導く新たな官民連携モデルを示しました。"

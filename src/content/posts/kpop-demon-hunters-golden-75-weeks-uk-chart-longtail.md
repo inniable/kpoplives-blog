@@ -21,6 +21,7 @@ coverCredit: "Photo by Ilya Grigorik / Wikimedia Commons (CC BY-SA 3.0)"
 youtubeId: "yebNIHKAC4A"
 youtubeTitle: "'Golden' Official Lyric Video | KPop Demon Hunters — Sony Pictures Animation"
 featured: false
+noindex: true
 summaryEn: "In late November 2026, 'Golden' from Netflix's animated blockbuster 'KPop Demon Hunters' logged an extraordinary 75th consecutive week on the UK Official Singles Chart while its soundtrack album held steady at No. 44 on the US Billboard 200—demonstrating how narrative animation IP turns K-Pop tracks into multi-year mainstream evergreens."
 summaryKo: "2026년 11월 말, 넷플릭스 글로벌 흥행 애니메이션 'KPop Demon Hunters'의 대표곡 'Golden'이 영국 오피셜 싱글 차트 75주 연속 진입이라는 대기록을 세웠고, OST 앨범 역시 미국 빌보드 200 44위권을 굳건히 지키고 있습니다. 발매 첫 주 반짝 순위를 넘어 1년 반 가까이 영·미 대중 차트에 머무는 '스토리텔링 K-POP 롱테일 IP'의 힘을 분석합니다."
 summaryJp: "2026年11月末、Netflixアニメ映画『KPop Demon Hunters』の主題歌「Golden」が全英オフィシャルシングルチャートで75週連続ランクインを達成し、アルバムも米ビルボード200で44位を堅持。物語IPとK-POPの融合が生む驚異のロングテール現象を紐解きます。"

@@ -21,6 +21,7 @@ coverCredit: "Photo by Bahnfrend / Wikimedia Commons (CC BY-SA 4.0)"
 youtubeId: "FPDYeRk2PO8"
 youtubeTitle: "ENHYPEN (엔하이픈) 'XO (Only If You Say Yes)' Official MV — HYBE LABELS"
 featured: false
+noindex: true
 summaryEn: "In late November 2026, Manila turned into a showcase of Korean soft-power retail as ENHYPEN members Jake, Sunghoon, and Jungwon—alongside actors Han So-hee and Lee Do-hyun—drew massive crowds to global fashion and beauty brand activations, illustrating why luxury houses treat Southeast Asia's K-Pop hubs as prime growth engines."
 summaryKo: "2026년 11월 하순 필리핀 마닐라가 한국 소프트파워 리테일의 무대로 달아올랐습니다. ENHYPEN 멤버 제이크·성훈·정원을 비롯해 배우 한소희·이도현이 글로벌 패션·뷰티 브랜드 오프라인 행사에 잇따라 등장해 현지 인파와 미디어 화제성을 독점하며, 글로벌 럭셔리 하우스가 동남아 공략의 최전선에 K-스타를 세우는 이유를 증명했습니다."
 summaryJp: "2026年11月下旬、フィリピン・マニラがKスターによるラグジュアリー・リテールの中心地となりました。ENHYPENのジェイク・ソンフン・ジョンウォンやハン・ソヒ、イ・ドヒョンが現地ブランドイベントに大観衆を集め、東南アジア市場における韓流の購買牽引力を示しました。"

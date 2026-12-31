@@ -21,6 +21,7 @@ coverCredit: "Photo by Morio / Wikimedia Commons (CC BY-SA 3.0)"
 youtubeId: "sAIPc_6xyAw"
 youtubeTitle: "PLAVE - 'Virtual Idol' (Official Audio) — PLAVE"
 featured: false
+noindex: true
 summaryEn: "On November 27, 2026, CJ ENM's Mnet and Japanese entertainment giant Bandai Namco Entertainment launched global auditions for a virtual boy group survival show targeting a 2028 debut. Following PLAVE's Billboard 200 breakthrough, the Korea–Japan alliance underscores how entertainment conglomerates are racing to own permanent, scalable artist IP in the AI era."
 summaryKo: "2026년 11월 27일, CJ ENM(Mnet)과 일본 게임·애니메이션 IP 거인 반다이남코 엔터테인먼트가 2028년 데뷔를 목표로 한 글로벌 버추얼 보이그룹 서바이벌 오디션을 전격 출범시켰습니다. 플레이브(PLAVE)의 빌보드 200 진입 이후, K-POP 서바이벌 제작력과 일본 캐릭터 IP 자본이 결합해 '영구 소유형 디지털 아티스트 IP' 패권 경쟁에 나선 산업적 의미를 분석합니다."
 summaryJp: "2026年11月27日、Mnetとバンダイナムコエンターテインメントが2028年デビューを目指すバーチャルボーイズグループのグローバルオーディションを始動。日韓エンタメ大手がAI時代の永続IP獲得へ動く背景を分析します。"

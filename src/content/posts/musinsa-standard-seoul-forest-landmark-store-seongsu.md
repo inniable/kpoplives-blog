@@ -22,6 +22,7 @@ coverCredit: "Photo by 최광모 / Wikimedia Commons (CC BY-SA 4.0)"
 youtubeId: "nufBjP90iJk"
 youtubeTitle: "Musinsa Megastore Seongsu Grand Open — MUSINSA Official"
 featured: false
+noindex: true
 summaryEn: "Capitalizing on South Korea's historic 20-million-tourist milestone, Korean fashion powerhouse Musinsa opened its largest private-label flagship—the Musinsa Standard Seoul Forest Landmark Store—at the edge of Seongsu-dong, complete with custom printing, pop-up zones, and tailored services for international K-Fashion travelers."
 summaryKo: "연간 방한 외국인 관광객 2,000만 명 시대에 발맞춰 한국 대표 패션 플랫폼 무신사(Musinsa)가 성수동·서울숲 경계에 역대 최대 규모 자체 브랜드 플래그십 '무신사 스탠다드 서울숲 랜드마크 스토어'를 개관했습니다. 커스텀 프린팅, 팝업 공간, 외국인 쇼핑 맞춤 서비스를 집약하며 K-뷰티와 나란히 K-패션을 핵심 관광 수출 산업으로 끌어올리고 있습니다."
 summaryJp: "訪韓外国人2,000万人時代を追い風に、韓国ファッション大手ムシンサが聖水洞・ソウルの森に過去最大規模の『ムシンサスタンダード・ソウルの森ランドマークストア』をオープン。カスタム体験や訪韓客向けサービスでKファッション観光を牽引します。"

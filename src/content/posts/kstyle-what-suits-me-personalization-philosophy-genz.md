@@ -21,6 +21,7 @@ coverCredit: "Photo via Wikimedia Commons (CC BY-SA 3.0)"
 youtubeId: "uXkh4JDpsgA"
 youtubeTitle: "Personal Beauty Ep.10 | Warm vs Cool Tone? Personal Color Analysis — Korea.net"
 featured: false
+noindex: true
 summaryEn: "As Korean beauty and fashion exports surge across North America and Europe in late 2026, cultural analysts point to a deeper driver than viral products: K-Style's 'What Suits Me' philosophy—centering on personal color analysis, tailored skincare regimens, and individualized self-care rather than one-size-fits-all Western trends."
 summaryKo: "2026년 북미와 글로벌 시장에서 K-뷰티·K-패션 수출이 사상 최대 행진을 이어가는 배경에는 단순한 인기 제품 이상의 철학적 힘이 자리하고 있습니다. 서구식 획일적 메이크업 공식 대신 퍼스널 컬러 진단과 맞춤형 스킨케어로 '나에게 가장 잘 어울리는 매력(What Suits Me)'을 찾아가는 K-스타일의 문화적 승리를 조명합니다."
 summaryJp: "2026年、北米や欧州でKビューティー＆ファッション輸出が急伸する背景には、単なるヒット商品を超えた哲学的魅力があります。画一的な流行ではなく、パーソナルカラーや個別ケアで『自分に最も似合う美』を探求するKスタイルの本質を読み解きます。"

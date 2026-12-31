@@ -21,6 +21,7 @@ coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
 youtubeId: "vNpbvIU1kWg"
 youtubeTitle: "Stray Kids 'SUIATSU' Official Music Video — Stray Kids Japan Official"
 featured: true
+noindex: true
 summaryEn: "Fourth-generation boy groups tightened their grip on Japan's music market on November 25, 2026: Stray Kids released their new Japanese mini-album 'SUIATSU' alongside its official music video, while TOMORROW X TOGETHER (TXT) claimed a historic 15th consecutive No. 1 on the Oricon weekly album chart with 'PERFECT STORM' (1.72 million first-week Korean sales)."
 summaryKo: "2026년 11월 25일, 4세대 대표 보이그룹들이 일본 음악 시장을 나란히 강타했습니다. 스트레이 키즈(Stray Kids)가 일본 새 미니앨범 'SUIATSU'와 뮤직비디오를 정식 공개했고, 투모로우바이투게더(TXT)는 미니 9집 'PERFECT STORM'으로 국내 초동 172만 장 돌파와 함께 일본 오리콘 주간 앨범 차트 15연속 1위라는 역대급 기록을 세웠습니다."
 summaryJp: "2026年11月25日、第4世代ボーイズグループが日本市場で圧倒的な存在感を示しました。Stray Kidsが日本ミニアルバム『SUIATSU』をリリースしたほか、TXTは『PERFECT STORM』でオリコン週間アルバム15作連続1位（韓国初動172万枚）を達成しました。"

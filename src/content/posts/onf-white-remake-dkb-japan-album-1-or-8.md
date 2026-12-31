@@ -21,6 +21,7 @@ coverCredit: "Photo by 뉴스인스타 (NEWSINSTAR) / Wikimedia Commons (CC BY 3
 youtubeId: "pOR8CUeTJpc"
 youtubeTitle: "ONF (온앤오프) 'Bye My Monster' Official MV — ONF OFFICIAL"
 featured: false
+noindex: true
 summaryEn: "Rather than clashing head-on with Big 4 year-end blockbusters, mid-size boy groups are executing smart seasonal and regional plays: WM Entertainment's ONF teased a cozy Christmas home-party remake of Fin.K.L's winter classic 'White' (out Dec. 2), while Brave Entertainment's DKB dropped their first full-length Japanese album '1 or 8' on November 25."
 summaryKo: "대형 기획사의 연말 컴백 러시 속에서 중소·중견 보이그룹들이 영리한 시즌·해외 맞춤 전략으로 존재감을 키우고 있습니다. WM엔터 소속 온앤오프(ONF)는 1세대 레전드 핑클의 겨울 명곡 'White'를 리메이크한 스페셜 앨범(12월 2일 발매)의 따뜻한 크리스마스 홈파티 티저를 공개했고, 브레이브엔터 소속 다크비(DKB)는 11월 25일 일본 첫 정규 앨범 '1 or 8'을 발매했습니다."
 summaryJp: "大手の年末大型カムバックが相次ぐ中、中堅ボーイズグループが巧みな季節・地域戦略を展開しています。ONFはFin.K.Lの名曲『White』をリメイクした冬スペシャル盤（12月2日発売）を予告し、DKBは11月25日に日本1stアルバム『1 or 8』をリリースしました。"

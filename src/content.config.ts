@@ -36,6 +36,7 @@ const posts = defineCollection({
     coverAlt: z.string().optional(),
     coverCredit: z.string().optional(),
     featured: z.boolean().default(false),
+    noindex: z.boolean().default(false),
     summaryEn: z.string().optional(),
     summaryKo: z.string(),
     summaryJp: z.string().optional(),

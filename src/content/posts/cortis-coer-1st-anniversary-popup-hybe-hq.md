@@ -21,6 +21,7 @@ coverCredit: "Photo by eugene_o / Wikimedia Commons (CC BY 2.0)"
 youtubeId: "vSdeG-eVg1E"
 youtubeTitle: "CORTIS (코르티스) 'REDRED' Official Clip — CORTIS"
 featured: false
+noindex: true
 summaryEn: "Riding massive momentum from winning Song of the Year ('RedRed') at the 2026 MAMA Awards, BigHit Music's breakout boy group CORTIS announced the 'COER 1st Anniversary POP-UP' running December 1–6 on the first floor of HYBE headquarters in Seoul, featuring member-designed merchandise and a special collaboration character."
 summaryKo: "2026 MAMA Awards에서 'RedRed'로 올해의 노래 대상을 수상하며 최대 파란을 일으킨 빅히트 뮤직 신예 CORTIS(코르티스)가 공식 팬덤 1주년을 기념해 12월 1일부터 6일까지 서울 용산 하이브 사옥 1층에서 'COER 1st Anniversary POP-UP'을 개최합니다. 멤버들이 직접 디자인한 굿즈와 스페셜 협업 캐릭터가 공개됩니다."
 summaryJp: "2026 MAMA Awardsで「RedRed」が今年の歌を受賞したBigHit MusicのCORTISが、公式ファンダム1周年を祝う『COER 1st Anniversary POP-UP』を12月1〜6日にソウルHYBE本社1階で開催します。"

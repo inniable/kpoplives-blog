@@ -22,6 +22,7 @@ coverCredit: "Photo by 李 季霖 / Wikimedia Commons (Public Domain)"
 youtubeId: "pC6tPEaAiYU"
 youtubeTitle: "HYUKOH (혁오) - 'TOMBOY' Official MV — HYUKOH"
 featured: false
+noindex: true
 summaryEn: "Acclaimed South Korean indie rock quartet HYUKOH officially returned on November 26, 2026, with '33'—their first full-length studio album in six years—injecting veteran artistic weight into South Korea's thriving 2026 band renaissance."
 summaryKo: "대한민국을 대표하는 글로벌 인디 록 밴드 혁오(HYUKOH)가 2026년 11월 26일, 무려 6년 만의 새 정규 스튜디오 앨범 '33'을 발표하며 전격 귀환했습니다. 신예 밴드들이 약진 중인 2026년 한국 밴드 르네상스 한복판에 원조 아이콘이 돌아오며 국내외 얼터너티브 리스너들의 기대감이 폭발하고 있습니다."
 summaryJp: "韓国インディーズロックの象徴HYUKOHが2026年11月26日、6年ぶりとなるフルアルバム『33』でカムバック。2026年の韓国バンドブームのど真ん中に巨星が帰還し、国内外の音楽ファンを沸かせています。"

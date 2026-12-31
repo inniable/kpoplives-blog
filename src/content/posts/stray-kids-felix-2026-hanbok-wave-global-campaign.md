@@ -21,6 +21,7 @@ coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
 youtubeId: "sd8U4Hfmkfg"
 youtubeTitle: "Stray Kids - 'Walkin On Water' (Official Audio) — Stray Kids"
 featured: false
+noindex: true
 summaryEn: "On November 23, 2026, South Korea's Ministry of Culture, Sports and Tourism unveiled the '2026 Hanbok Wave' pictorial featuring Stray Kids' Felix in custom designs by five modern Korean hanbok houses—expanding the campaign's global digital billboard rollout into major K-Pop growth markets including Indonesia and Brazil."
 summaryKo: "2026년 11월 23일 문화체육관광부가 스트레이 키즈(Stray Kids) 필릭스와 현대 한복 디자이너 5팀이 협업한 '2026 한복웨이브(Hanbok Wave)' 화보를 공식 공개했습니다. 올해 캠페인은 글로벌 주요 도시 전광판 송출 범위를 인도네시아와 브라질 등 신흥 한류 거점까지 대폭 확장했습니다."
 summaryJp: "2026年11月23日、韓国文化体育観光部はStray Kidsのフィリックスと現代韓服デザイナー5組による『2026韓服ウェーブ』ビジュアルを公開。今年はインドネシアやブラジルなど新興拠点のデジタルサイネージへと発信を拡大します。"

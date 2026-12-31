@@ -21,6 +21,7 @@ coverCredit: "Photo: K-POPIT (YouTube CC BY 3.0) — QWER"
 youtubeId: "ImuWa3SJulY"
 youtubeTitle: "QWER '고민중독 (T.B.H)' Official MV — QWER"
 featured: false
+noindex: true
 summaryEn: "Backed by creator-led Tamago Production and 3Y Corporation, hybrid girl band QWER has turned J-rock-infused melodies and transparent YouTube storytelling into sustained Melon chart power and major 2026 K-Pop award show appearances."
 summaryKo: "크리에이터 기반 레이블 타마고 프로덕션(3Y코퍼레이션)에서 탄생한 걸밴드 QWER이 J-록 감성과 K-POP 멜로디, 유튜브 기반 성장 서사를 결합해 멜론 차트 장기 흥행과 2026년 주요 연말 시상식 무대를 석권하며 K-POP의 장르적 경계를 넓히고 있습니다."
 summaryJp: "クリエイター主導のタマゴプロダクションから誕生したガールズバンドQWERは、Jロック調の爽快なサウンドとYouTube発の成長ストーリーでMelonチャート常連となり、2026年の主要音楽賞でアイドル勢と肩を並べています。"

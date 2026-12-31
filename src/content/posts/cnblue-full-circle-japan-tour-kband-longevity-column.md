@@ -21,6 +21,7 @@ coverCredit: "Photo by K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 4.0)"
 youtubeId: "ai2Afs604_w"
 youtubeTitle: "CNBLUE (씨엔블루) '그리운건 그대일까 그때일까 (A Sleepless Night)' Official MV — CNBLUE"
 featured: false
+noindex: true
 summaryEn: "As FNC Entertainment's veteran rock trio CNBLUE wraps 'CNBLUE AUTUMN TOUR 2026 -FULL CIRCLE-' across Tokyo, Aichi, and Osaka—building momentum toward upcoming Japanese collaborative stages and dome dates—their 16-year touring resilience offers a masterclass for Korea's surging 2026 band renaissance."
 summaryKo: "도쿄·아이치·오사카를 순회한 'CNBLUE AUTUMN TOUR 2026 -FULL CIRCLE-'을 성황리에 마무리하고 일본 협업 공연 및 대형 돔 콘서트를 향해 나아가는 FNC엔터 소속 씨엔블루(CNBLUE). QWER과 신예 인디 밴드들이 주목받는 2026년, 16년 차 K-밴드 베테랑이 일본 라이브 시장에서 장기 집권하는 비결을 짚어봅니다."
 summaryJp: "東京・愛知・大阪を巡る『CNBLUE AUTUMN TOUR 2026 -FULL CIRCLE-』を盛況裏に完走し、今後のドーム公演へと勢いをつけるCNBLUE。2026年のKバンドブームの原点ともいえる彼らの揺るがぬライブ哲学を分析します。"

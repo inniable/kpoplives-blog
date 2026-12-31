@@ -21,6 +21,7 @@ coverCredit: "Photo by SBS Radio 에라오 / Wikimedia Commons (CC BY 3.0)"
 youtubeId: "pdqij5LE7Hc"
 youtubeTitle: "P1Harmony (피원하모니) 'BLOW UP' Official MV"
 featured: false
+noindex: true
 summaryEn: "Outside K-Pop's Big 4, FNC's P1Harmony and Mystic Story's Billlie prove that long-term international longevity comes from two distinct pillars—relentless overseas live touring and uncompromising conceptual artistry—while 2026 rookies like ALPHA DRIVE ONE climb brand reputation charts."
 summaryKo: "Big 4 대형 기획사 밖에서 장기적인 글로벌 팬덤을 유지하는 두 가지 대표 모델이 있습니다. 북미 투어를 중심으로 라이브 신뢰를 쌓은 P1Harmony(FNC)와 독보적 서사 미학을 지켜온 Billlie(미스틱스토리), 그리고 11월 신인 브랜드 평판에 이름을 올린 ALPHA DRIVE ONE 등 2026년 신예 흐름을 짚어봅니다."
 summaryJp: "Big 4の枠外で息の長い海外人気を維持する2つの王道——北米ツアーで実績を重ねるP1Harmonyと、緻密な世界観で魅了するBilllie、さらに11月の新人ブランド評判で注目されるALPHA DRIVE ONEらの動向を分析します。"

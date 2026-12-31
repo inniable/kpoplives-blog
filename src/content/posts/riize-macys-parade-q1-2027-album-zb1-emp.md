@@ -22,6 +22,7 @@ coverCredit: "Photo by Quangnlnhe182394 / Wikimedia Commons (CC0)"
 youtubeId: "3lG7eKNfGxE"
 youtubeTitle: "RIIZE 'Love 119' Live Stage @ Music Bank — KBS WORLD TV"
 featured: false
+noindex: true
 summaryEn: "Fifth-generation boy groups are closing out November 2026 with bold global diversification: SM's RIIZE stood out as the sole K-Pop group performing at New York's Macy's Thanksgiving Day Parade while preparing their second full-length album for Q1 2027, and ZEROBASEONE expanded their discography with first sub-unit EMP."
 summaryKo: "5세대 대표 보이그룹들이 2026년 11월 말을 과감한 글로벌 확장과 유닛 전략으로 장식하고 있습니다. SM엔터 소속 라이즈(RIIZE)는 뉴욕 '메이시스 추수감사절 퍼레이드'에 유일한 K-POP 그룹으로 출격한 데 이어 2027년 1분기 정규 2집 발매를 예고했고, 제로베이스원(ZEROBASEONE)은 첫 유닛 'EMP'로 연말 활동 스펙트럼을 넓혔습니다."
 summaryJp: "第5世代ボーイズグループが11月末に多彩な展開を見せています。RIIZEはNYメイシーズ感謝祭パレードにK-POPグループとして唯一参加し2027年第1四半期の2ndフルアルバムを予告。ZEROBASEONEは初ユニットEMPで新たな魅力を放っています。"

@@ -21,6 +21,7 @@ coverCredit: "Photo by SteveHopson / Wikimedia Commons (CC BY 3.0)"
 youtubeId: "FxB6_qaqHlY"
 youtubeTitle: "Virtual K-Pop Benchmark: PLAVE (플레이브) 'WAY 4 LUV' Official MV — PLAVE"
 featured: false
+noindex: true
 summaryEn: "Global K-Pop venture Titan Content officially introduced its new virtual boy band WINKX at a debut showcase in western Seoul, unveiling their debut single 'Halo' and emphasizing the distinct emotional healing and accessibility that virtual idol music can offer fans worldwide."
 summaryKo: "글로벌 K-POP 베테랑 제작진이 설립한 타이탄콘텐츠(Titan Content)가 서울 서부에서 신예 버추얼 보이밴드 WINKX(윙크스)의 공식 데뷔 쇼케이스를 개최했습니다. 멤버들은 데뷔 싱글 'Halo'를 공개하며 버추얼 아이돌 음악만이 전할 수 있는 고유한 위로와 힐링의 가치를 강조했습니다."
 summaryJp: "K-POPのベテラン制作陣が立ち上げたTitan Contentが、ソウルで新バーチャルボーイズバンドWINKXのデビューショーケースを開催。デビューシングル「Halo」を通じ、バーチャル音楽ならではの癒やしと共感を届けるビジョンを示しました。"
