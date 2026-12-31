@@ -30,16 +30,18 @@ const year = new Date().getFullYear();
         <a href={localizePath(lang, '/contact')}>{t.footer.contact}</a>
       </div>
       <div class="footer-col">
-        <a href="/rss.xml">RSS</a>
-        <a href="/sitemap-index.xml">Sitemap</a>
-        <a href="/llms.txt">llms.txt</a>
+        <a href="https://x.com/kpoplives_net" target="_blank" rel="noopener noreferrer">X (@kpoplives_net) ↗</a>
+        <a href="https://www.threads.net/@kpoplivesdesk" target="_blank" rel="noopener noreferrer">Threads ↗</a>
+        <a href="https://www.instagram.com/kpoplivesdesk/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
       </div>
     </div>
   </div>
 
   <div class="container footer-bottom">
     <span>© {year} KPOP LIVES. All rights reserved.</span>
-    <span class="footer-tech">Global K-Pop Editorial Desk • EN / KR / JP / ES</span>
+    <span class="footer-tech">
+      <a href="/rss.xml">RSS</a> · <a href="/sitemap-index.xml">Sitemap</a> · EN / KR / JP / ES
+    </span>
   </div>
 </footer>
 
@@ -108,5 +110,9 @@ const year = new Date().getFullYear();
     font-family: var(--font-mono);
     font-size: 0.78rem;
     color: var(--text-muted);
+  }
+
+  .footer-tech a:hover {
+    color: var(--accent-cyan);
   }
 </style>

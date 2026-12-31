@@ -349,6 +349,16 @@ const encodedTitle = encodeURIComponent(loc.title);
             >
               Threads
             </a>
+            {lang === 'jp' && (
+              <a
+                class="share-btn share-btn--line"
+                href={`https://social-plugins.line.me/lineit/share?url=${encodedUrl}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LINEで送る
+              </a>
+            )}
             <button
               type="button"
               class="share-btn share-btn--copy"
@@ -769,6 +779,11 @@ const encodedTitle = encodeURIComponent(loc.title);
   .share-btn:hover {
     border-color: var(--accent-cyan);
     transform: translateY(-2px);
+  }
+
+  .share-btn--line:hover {
+    border-color: #06c755;
+    color: #06c755;
   }
 
   .react-btn.is-active {
