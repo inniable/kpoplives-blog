@@ -115,12 +115,12 @@ Before buying a SIM card or joining a membership, always open the **artist's off
 
 | Route | Best For | JP Phone (`070/080/090`) Needed? | Foreign Card Friendly? | Difficulty |
 | :--- | :--- | :--- | :--- | :--- |
-| **Overseas Dedicated Portal** (`eplus.tickets`, official inbound links) | Travelers wanting zero domestic hurdles | **No** | **Yes** (Visa/MC/JCB/Amex) | Easy |
+| **Overseas Dedicated Portal** ([`eplus.tickets`](https://eplus.tickets/en/), official inbound links) | Travelers wanting zero domestic hurdles | **No** | **Yes** (Visa/MC/JCB/Amex) | Easy |
 | **Official Tour Package** (e.g. SM Global Package, approved hotel bundles) | Guaranteed seats + hotel, no lottery stress | **No** | **Yes** | Easy (Pricier) |
-| **`ticket board` Global Portal** (`locale=en`) | SM/HYBE/MBC Japan events using `tickebo` | **No** (supports foreign OTP on English portal) | **Often Yes** (3D Secure needed) | Medium |
-| **`AnyPASS` (paired with official FC/overseas sale)** | SM, YG, avex Japan arena & dome tours | **Often No** (supports verified overseas numbers) | Depends on seller site | Medium |
-| **Weverse Japan FC / Domestic Lotteries** (Lawson, Pia, domestic e+) | Highest odds & best stadium seats | **Yes** (real SMS/voice SIM; VoIP `050` blocked) | Mixed (e+ blocks most; Pia lenient) | Hard |
-| **Official Face-Value Resale** (`AnyPASS STORE`, `Chikepla Trade`, `tickebo Trade`) | Missed initial lotteries, safe backup | Depends on platform | Depends on platform | Medium–Hard |
+| [**`ticket board` Global Portal** (`locale=en`)](https://ticket.tickebo.jp/register/terms.html?locale=en) | SM/HYBE/MBC Japan events using `tickebo` | **No** (supports foreign OTP on English portal) | **Often Yes** (3D Secure needed) | Medium |
+| [**`AnyPASS`** (paired with official FC/overseas sale)](https://anypass.jp/) | SM, YG, avex Japan arena & dome tours | **Often No** (supports verified overseas numbers) | Depends on seller site | Medium |
+| **Weverse Japan FC / Domestic Lotteries** ([Lawson](https://l-tike.com/), [Pia](https://t.pia.jp/), [domestic e+](https://eplus.jp/)) | Highest odds & best stadium seats | **Yes** (real SMS/voice SIM; VoIP `050` blocked) | Mixed (e+ blocks most; Pia lenient) | Hard |
+| **Official Face-Value Resale** ([`AnyPASS STORE`](https://store.anypass.jp/resale-list), [`Chikepla Trade`](https://trade.tixplus.jp/), `tickebo Trade`) | Missed initial lotteries, safe backup | Depends on platform | Depends on platform | Medium–Hard |
 
 *Tip:* Looking at upcoming 2027 stadium shows? Compare real schedules and lottery windows in our verified guides for [BTS 2027 Japan National Stadium & Sapporo](/posts/bts-2027-arirang-japan-tour-sapporo-tokyo-national-stadium-tickets-guide/), [IU Tokyo Dome 2027](/posts/iu-tokyo-dome-2027-dates-tickets-fan-guide/), [TXT & ENHYPEN 2027 Japan Dome Tours](/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/), [ATEEZ 2027 Tokyo Dome](/posts/ateez-2027-zero-to-all-tokyo-dome-dates-tickets-guide/), and [2027 Show! Music Core in Japan (Belluna Dome)](/posts/2027-show-music-core-in-japan-belluna-dome-ticket-guide/).
 
@@ -253,12 +253,12 @@ Stop trying to memorize every Japanese ticketing site at once. Pick **one route*
 
 | 예매 루트 | 추천 대상 | 일본 번호(`070/080/090`) 필수 여부 | 해외 신용카드 | 난이도 |
 | :--- | :--- | :--- | :--- | :--- |
-| **해외 거주자 전용 페이지** (`eplus.tickets`, 공식 인바운드 링크) | 단기 원정객·입문자 | **불필요** | **가능** (Visa/MC/JCB/Amex) | 쉬움 |
+| **해외 거주자 전용 페이지** ([`eplus.tickets`](https://eplus.tickets/en/), 공식 인바운드 링크) | 단기 원정객·입문자 | **불필요** | **가능** (Visa/MC/JCB/Amex) | 쉬움 |
 | **공식 글로벌 패키지** (SM Global Package, 공식 호텔 번들) | 추첨 스트레스 없이 좌석+숙소 한 번에 확보 | **불필요** | **가능** | 쉬움 (고가) |
-| **티켓보드(`ticket board`) 글로벌 포털** (`locale=en`) | SM·일부 대형 K-POP·MBC 음악중심 일본 공연 | **불필요** (영문 포털 해외 OTP 지원) | **대부분 가능** (3D Secure 필수) | 보통 |
-| **AnyPASS 연동 예매** (공식 FC·해외 선행 링크) | SM·YG·에이벡스 계열 아레나/돔 투어 | **조건부 불필요** (해외 번호 SMS 인증 지원) | 예매처마다 상이 | 보통 |
-| **일본 공식 팬클럽(FC)·내수 추첨** (로손·피아·이플러스 내수) | 최고 확률 + 최상위 좌석 노리는 팬 | **필수** (`050` 인터넷 번호 차단) | 편차 큼 (이플러스 차단 심함) | 어려움 |
-| **공식 정가 리세일** (`AnyPASS STORE`, 티켓보드 트레이드 등) | 선행 추첨 낙선자 안전 백업 | 플랫폼별 상이 | 플랫폼별 상이 | 보통~어려움 |
+| [**티켓보드(`ticket board`) 글로벌 포털** (`locale=en`)](https://ticket.tickebo.jp/register/terms.html?locale=en) | SM·일부 대형 K-POP·MBC 음악중심 일본 공연 | **불필요** (영문 포털 해외 OTP 지원) | **대부분 가능** (3D Secure 필수) | 보통 |
+| [**AnyPASS 연동 예매**](https://anypass.jp/) (공식 FC·해외 선행 링크) | SM·YG·에이벡스 계열 아레나/돔 투어 | **조건부 불필요** (해외 번호 SMS 인증 지원) | 예매처마다 상이 | 보통 |
+| **일본 공식 팬클럽(FC)·내수 추첨** ([로손](https://l-tike.com/)·[피아](https://t.pia.jp/)·[이플러스 내수](https://eplus.jp/)) | 최고 확률 + 최상위 좌석 노리는 팬 | **필수** (`050` 인터넷 번호 차단) | 편차 큼 (이플러스 차단 심함) | 어려움 |
+| **공식 정가 리세일** ([`AnyPASS STORE`](https://store.anypass.jp/resale-list), [`치케플라`](https://trade.tixplus.jp/), 티켓보드 트레이드) | 선행 추첨 낙선자 안전 백업 | 플랫폼별 상이 | 플랫폼별 상이 | 보통~어려움 |
 
 *실전 적용:* 다가오는 2027년 주요 일본 공연의 실제 추첨 일정과 가격표는 [BTS 2027 일본 국립경기장·삿포로 티켓 가이드](/ko/posts/bts-2027-arirang-japan-tour-sapporo-tokyo-national-stadium-tickets-guide/), [아이유 2027 도쿄돔 일정·티켓 가이드](/ko/posts/iu-tokyo-dome-2027-dates-tickets-fan-guide/), [TXT·ENHYPEN 2027 일본 돔투어 가이드](/ko/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/), [ATEEZ 2027 도쿄돔 가이드](/ko/posts/ateez-2027-zero-to-all-tokyo-dome-dates-tickets-guide/), [2027 쇼! 음악중심 in JAPAN 베루나돔 가이드](/ko/posts/2027-show-music-core-in-japan-belluna-dome-ticket-guide/)에서 바로 비교할 수 있습니다.
 
@@ -387,12 +387,12 @@ K-POPの日本コンサート（イルコン）のチケット取得は、韓国
 
 | 購入ルート | おすすめ対象 | 日本の電話番号（070/080/090） | 海外クレカ | 難易度 |
 | :--- | :--- | :--- | :--- | :--- |
-| **海外居住者向け専用窓口**（`eplus.tickets` 等） | 短期遠征・初心者 | **不要** | **対応**（Visa/MC/JCB/Amex） | 易 |
+| **海外居住者向け専用窓口**（[`eplus.tickets`](https://eplus.tickets/en/) 等） | 短期遠征・初心者 | **不要** | **対応**（Visa/MC/JCB/Amex） | 易 |
 | **公式ツアーパッケージ**（SM Global Package 等） | 抽選リスクなしで宿＋チケ確保 | **不要** | **対応** | 易（割高） |
-| **ticket board 英語窓口**（`locale=en`） | チケボ採用の大型公演・音楽特番 | **不要**（英語ポータル海外OTP対応） | 多くが対応（3Dセキュア必須） | 中 |
-| **AnyPASS 連動販売**（FC・海外窓口） | SM・YG・avex系ドーム・アリーナ | **条件付き不要**（海外SMS対応） | 販売元により異なる | 中 |
-| **日本公式FC・国内抽選**（ローチケ・ぴあ・e+国内） | 当選率・良席を最優先 | **必須**（050等のIP電話不可） | 窓口差あり（e+は厳しめ） | 難 |
-| **公式リセール**（AnyPASS STORE・チケプラ等） | 落選後の安全リカバリー | プラットフォーム依存 | プラットフォーム依存 | 中〜難 |
+| [**ticket board 英語窓口**（`locale=en`）](https://ticket.tickebo.jp/register/terms.html?locale=en) | チケボ採用の大型公演・音楽特番 | **不要**（英語ポータル海外OTP対応） | 多くが対応（3Dセキュア必須） | 中 |
+| [**AnyPASS 連動販売**](https://anypass.jp/)（FC・海外窓口） | SM・YG・avex系ドーム・アリーナ | **条件付き不要**（海外SMS対応） | 販売元により異なる | 中 |
+| **日本公式FC・国内抽選**（[ローチケ](https://l-tike.com/)・[ぴあ](https://t.pia.jp/)・[e+国内](https://eplus.jp/)） | 当選率・良席を最優先 | **必須**（050等のIP電話不可） | 窓口差あり（e+は厳しめ） | 難 |
+| **公式リセール**（[AnyPASS STORE](https://store.anypass.jp/resale-list)・[チケプラ](https://trade.tixplus.jp/)等） | 落選後の安全リカバリー | プラットフォーム依存 | プラットフォーム依存 | 中〜難 |
 
 *あわせて確認：* 2027年主要公演の実スケジュールは [BTS 2027 日本ツアー（国立競技場・札幌）](/jp/posts/bts-2027-arirang-japan-tour-sapporo-tokyo-national-stadium-tickets-guide/)、[IU 2027 東京ドーム](/jp/posts/iu-tokyo-dome-2027-dates-tickets-fan-guide/)、[TXT・ENHYPEN 2027 日本ドームツアー](/jp/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/)、[ATEEZ 2027 東京ドーム](/jp/posts/ateez-2027-zero-to-all-tokyo-dome-dates-tickets-guide/)、[2027 ショー! 音楽中心 in JAPAN（ベルーナドーム）](/jp/posts/2027-show-music-core-in-japan-belluna-dome-ticket-guide/) をご覧ください。
 
@@ -496,12 +496,12 @@ Antes de comprar una SIM japonesa o pagar un club de fans, revisa primero el apa
 
 | Ruta | Ideal para | ¿Necesitas número japonés (`070/080/090`)? | Tarjeta extranjera | Dificultad |
 | :--- | :--- | :--- | :--- | :--- |
-| **Portal internacional** (`eplus.tickets`, enlaces inbound) | Viajeros sin complicaciones | **No** | **Sí** (Visa/MC/JCB/Amex) | Fácil |
+| **Portal internacional** ([`eplus.tickets`](https://eplus.tickets/en/), enlaces inbound) | Viajeros sin complicaciones | **No** | **Sí** (Visa/MC/JCB/Amex) | Fácil |
 | **Paquete oficial** (SM Global Package / hoteles autorizados) | Entrada + hotel sin depender de sorteo | **No** | **Sí** | Fácil (más caro) |
-| **`ticket board` global** (`locale=en`) | Giras y especiales TV con `tickebo` | **No** (OTP extranjero en portal inglés) | Frecuentemente sí (3D Secure) | Media |
-| **`AnyPASS` (con FC o venta oficial compatible)** | Giras SM, YG y avex en Japón | **A veces no** (acepta SMS extranjeros compatibles) | Depende del vendedor | Media |
-| **Fanclub japonés y sorteos domésticos** (Lawson, Pia, e+ JP) | Mayores probabilidades y mejores asientos | **Sí** (números VoIP `050` bloqueados) | Variable (e+ bloquea mucho) | Difícil |
-| **Reventa oficial** (`AnyPASS STORE`, `tickebo Trade`, `Chikepla`) | Si perdiste el sorteo inicial | Depende de la plataforma | Depende de la plataforma | Media–Difícil |
+| [**`ticket board` global** (`locale=en`)](https://ticket.tickebo.jp/register/terms.html?locale=en) | Giras y especiales TV con `tickebo` | **No** (OTP extranjero en portal inglés) | Frecuentemente sí (3D Secure) | Media |
+| [**`AnyPASS`** (con FC o venta oficial compatible)](https://anypass.jp/) | Giras SM, YG y avex en Japón | **A veces no** (acepta SMS extranjeros compatibles) | Depende del vendedor | Media |
+| **Fanclub japonés y sorteos domésticos** ([Lawson](https://l-tike.com/), [Pia](https://t.pia.jp/), [e+ JP](https://eplus.jp/)) | Mayores probabilidades y mejores asientos | **Sí** (números VoIP `050` bloqueados) | Variable (e+ bloquea mucho) | Difícil |
+| **Reventa oficial** ([`AnyPASS STORE`](https://store.anypass.jp/resale-list), `tickebo Trade`, [`Chikepla`](https://trade.tixplus.jp/)) | Si perdiste el sorteo inicial | Depende de la plataforma | Depende de la plataforma | Media–Difícil |
 
 *Enlaces útiles:* Consulta ejemplos reales de fechas y precios en nuestras guías de [BTS en Japón 2027](/es/posts/bts-2027-arirang-japan-tour-sapporo-tokyo-national-stadium-tickets-guide/), [IU Tokyo Dome 2027](/es/posts/iu-tokyo-dome-2027-dates-tickets-fan-guide/), [TXT y ENHYPEN Japón 2027](/es/posts/txt-enhypen-2027-japan-dome-tour-dates-venues-guide/), [ATEEZ Tokyo Dome 2027](/es/posts/ateez-2027-zero-to-all-tokyo-dome-dates-tickets-guide/) y [Show! Music Core in Japan 2027](/es/posts/2027-show-music-core-in-japan-belluna-dome-ticket-guide/).
 
