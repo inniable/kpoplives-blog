@@ -105,8 +105,6 @@ sources:
     url: "https://world.nol.com/en"
   - label: "NOL World (formerly Interpark Global) — Official Japanese Portal"
     url: "https://world.nol.com/ja"
-  - label: "Melon Ticket Global — Official Japanese Portal"
-    url: "https://tkglobal.melon.com/main/index.html?langCd=JP"
   - label: "YES24 Ticket Global — Official English Performance Listings"
     url: "https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx"
   - label: "Ticketlink Global — Official Japanese Ticketing Portal"
@@ -128,7 +126,7 @@ Never try to buy on a **domestic Korean** ticket site as a tourist. Domestic por
 | Platform | Direct Official Link | Typical K-Pop Agencies / Uses | Best For | Difficulty |
 | :--- | :--- | :--- | :--- | :--- |
 | [**NOL World** *(ex-Interpark Global)*](https://world.nol.com/en) | [EN](https://world.nol.com/en) · [JP](https://world.nol.com/ja) | HYBE, major stadiums, award shows, fanmeetings | Largest catalog, EN/JP UI, integrated hotel packages | Medium |
-| [**Melon Ticket Global**](https://tkglobal.melon.com/main/index.html?langCd=EN) | [EN](https://tkglobal.melon.com/main/index.html?langCd=EN) · [JP](https://tkglobal.melon.com/main/index.html?langCd=JP) | SM, Kakao, Starship, IVE, NCT, AESPA, IU | Clean seat map, separate account from domestic Melon | Medium |
+| [**Melon Ticket Global**](https://tkglobal.melon.com/) | [Official](https://tkglobal.melon.com/) *(select EN/JP top-right)* | SM, Kakao, Starship, IVE, NCT, AESPA, IU | Clean seat map, separate account from domestic Melon | Medium |
 | [**YES24 Ticket Global**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | [Global EN](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | JYP, Stray Kids, TWICE, DAY6, mid-size tours | Heavy FC presale volume; strict seat locks | Medium–Hard |
 | [**Ticketlink Global**](https://www.ticketlink.co.kr/global/en/home) | [EN](https://www.ticketlink.co.kr/global/en/home) · [JP](https://www.ticketlink.co.kr/global/ja/home) | Select SM/NCT tours, Olympic Park shows, festivals | Smooth JP/EN interface, passport pre-check | Medium |
 | [**Weverse**](https://weverse.io/) *(Membership Pre-Verification)* | [Official Site](https://weverse.io/) | HYBE & partner artist FC presale eligibility | Mandatory step *before* ticketing day opens | Required First |
@@ -169,7 +167,7 @@ Selling out in 3 minutes does **not** mean the concert is over. Unpaid Korean ba
 | Platform | Typical Bulk Drop Window (KST) | Tips for Catching a Seat |
 | :--- | :--- | :--- |
 | [**YES24 Global**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | **00:00 – 00:05 KST** (midnight) | Check the seat map right at 23:59 KST; refresh cleanly once every few seconds |
-| [**Melon Ticket Global**](https://tkglobal.melon.com/main/index.html?langCd=EN) | **00:10 – 00:20 KST** | Keep your card & 3DS app ready; open seats vanish in under 5 seconds |
+| [**Melon Ticket Global**](https://tkglobal.melon.com/) | **00:10 – 00:20 KST** | Keep your card & 3DS app ready; open seats vanish in under 5 seconds |
 | [**NOL World** *(ex-Interpark)*](https://world.nol.com/en) | **02:10 – 02:20 KST** | Major wave for unpaid domestic virtual-account holds |
 | **All platforms (individual drops)** | Anytime until cancellation deadline | Usually **17:00 KST the day before** (or **11:00 KST Saturday** for Sun/Mon shows) |
 
@@ -225,7 +223,7 @@ If you are traveling from Japan or overseas for a Korean concert in 2027, **prep
 | 플랫폼 | 공식 바로가기 | 주요 기획사·공연 | 특징 | 난이도 |
 | :--- | :--- | :--- | :--- | :--- |
 | [**NOL World** *(구 인터파크 글로벌)*](https://world.nol.com/en) | [EN](https://world.nol.com/en) · [JP](https://world.nol.com/ja) | HYBE·대형 스타디움·시상식·팬미팅 | 최대 물량, 영/일 UI, 숙소 결합 패키지 | 보통 |
-| [**멜론티켓 글로벌**](https://tkglobal.melon.com/main/index.html?langCd=EN) | [EN](https://tkglobal.melon.com/main/index.html?langCd=EN) · [JP](https://tkglobal.melon.com/main/index.html?langCd=JP) | SM·카카오·스타쉽(IVE, NCT, aespa, IU) | 좌석도 쾌적, 내수 멜론 계정과 별도 | 보통 |
+| [**멜론티켓 글로벌**](https://tkglobal.melon.com/) | [공식](https://tkglobal.melon.com/) *(우측 상단 언어 선택)* | SM·카카오·스타쉽(IVE, NCT, aespa, IU) | 좌석도 쾌적, 내수 멜론 계정과 별도 | 보통 |
 | [**YES24 티켓 글로벌**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | [Global EN](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | JYP(Stray Kids, TWICE, DAY6)·중형 투어 | FC 선예매 비중 높음 | 보통~어려움 |
 | [**티켓링크 글로벌**](https://www.ticketlink.co.kr/global/en/home) | [EN](https://www.ticketlink.co.kr/global/en/home) · [JP](https://www.ticketlink.co.kr/global/ja/home) | 일부 SM/NCT·올림픽공원·페스티벌 | 일/영 깔끔, 여권 인증 연동 | 보통 |
 | [**Weverse**](https://weverse.io/) *(멤버십 사전인증)* | [공식 사이트](https://weverse.io/) | HYBE·입점 아티스트 선예매 자격 | 티켓팅 며칠 전 **필수 선행 단계** | 선행 필수 |
@@ -262,7 +260,7 @@ If you are traveling from Japan or overseas for a Korean concert in 2027, **prep
 | 플랫폼 | 미입금 취소표 집중 시간 (KST) | 공략 팁 |
 | :--- | :--- | :--- |
 | [**YES24 글로벌**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | **00:00 ~ 00:05** | 23:59부터 좌석 화면 대기 후 차분히 갱신 |
-| [**멜론티켓 글로벌**](https://tkglobal.melon.com/main/index.html?langCd=EN) | **00:10 ~ 00:20** | 빈자리 발견 시 5초 내 사라지므로 카드 미리 준비 |
+| [**멜론티켓 글로벌**](https://tkglobal.melon.com/) | **00:10 ~ 00:20** | 빈자리 발견 시 5초 내 사라지므로 카드 미리 준비 |
 | [**NOL World** *(구 인터파크)*](https://world.nol.com/en) | **02:10 ~ 02:20** | 무통장 미입금 물량이 가장 많이 풀리는 구간 |
 | **전 플랫폼 (개별 취소표)** | 취소 마감 시한까지 수시 | 통상 공연 전일 17:00 KST (일·월 공연은 토 11:00 KST) |
 
@@ -310,7 +308,7 @@ If you are traveling from Japan or overseas for a Korean concert in 2027, **prep
 | プラットフォーム | 公式リンク（すぐ開く） | 主な事務所・公演傾向 | 特徴・おすすめ度 | 難易度 |
 | :--- | :--- | :--- | :--- | :--- |
 | [**NOL World**（旧インターパーク）](https://world.nol.com/ja) | [**日本語**](https://world.nol.com/ja) · [英語](https://world.nol.com/en) | HYBE・大型スタジアム・授賞式・ファンミ | 最大手。日本語対応＆ホテル付きパッケージあり | 中 |
-| [**メロンチケット グローバル**](https://tkglobal.melon.com/main/index.html?langCd=JP) | [**日本語**](https://tkglobal.melon.com/main/index.html?langCd=JP) · [英語](https://tkglobal.melon.com/main/index.html?langCd=EN) | SM・Kakao・STARSHIP（IVE, NCT, aespa, IU） | 座席図が見やすい。国内版とは別アカウント | 中 |
+| [**メロンチケット グローバル**](https://tkglobal.melon.com/) | [**公式窓口**](https://tkglobal.melon.com/)（右上で日本語切替） | SM・Kakao・STARSHIP（IVE, NCT, aespa, IU） | 座席図が見やすい。国内版とは別アカウント | 中 |
 | [**YES24 チケット グローバル**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | [**英語窓口**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | JYP（Stray Kids, TWICE, DAY6）・中規模ツアー | FC先行で採用多め。英語のみだが操作は単純 | 中〜難 |
 | [**チケットリンク グローバル**](https://www.ticketlink.co.kr/global/ja/home) | [**日本語**](https://www.ticketlink.co.kr/global/ja/home) · [英語](https://www.ticketlink.co.kr/global/en/home) | 一部SM/NCT・オリンピック公園・フェス | 日本語画面あり。パスポート事前確認対応 | 中 |
 | [**Weverse**（FC先行必須）](https://weverse.io/) | [**公式サイト**](https://weverse.io/) | HYBE・提携アーティストのFC先行資格 | チケッティング数日前の**事前認証が必須** | 先行必須 |
@@ -350,7 +348,7 @@ If you are traveling from Japan or overseas for a Korean concert in 2027, **prep
 | サイト | 戻りピークの目安（KST＝JST） | コツ |
 | :--- | :--- | :--- |
 | [**YES24 グローバル**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | **00:00 〜 00:05** | 23:59から座席表を開き、落ち着いて更新 |
-| [**メロンチケット グローバル**](https://tkglobal.melon.com/main/index.html?langCd=JP) | **00:10 〜 00:20** | 良席は5秒以内に消えるため決済情報を準備 |
+| [**メロンチケット グローバル**](https://tkglobal.melon.com/) | **00:10 〜 00:20** | 良席は5秒以内に消えるため決済情報を準備 |
 | [**NOL World**（旧インターパーク）](https://world.nol.com/ja) | **02:10 〜 02:20** | 大量戻りが出やすい一番の勝負時間 |
 | **全サイト（自己都合キャンセル）** | キャンセル締切まで不定期 | 多くは公演前日17:00 KST（日・月公演は土曜11:00 KST） |
 
@@ -403,7 +401,7 @@ Los portales coreanos domésticos exigen verificación telefónica local (`PASS`
 | Plataforma | Enlace oficial | Uso habitual en K-Pop | Ventaja clave | Dificultad |
 | :--- | :--- | :--- | :--- | :--- |
 | [**NOL World** *(ex-Interpark)*](https://world.nol.com/en) | [EN](https://world.nol.com/en) · [JP](https://world.nol.com/ja) | HYBE, estadios grandes, premiaciones | Mayor catálogo y paquetes con hotel | Media |
-| [**Melon Ticket Global**](https://tkglobal.melon.com/main/index.html?langCd=EN) | [EN](https://tkglobal.melon.com/main/index.html?langCd=EN) · [JP](https://tkglobal.melon.com/main/index.html?langCd=JP) | SM, Kakao, Starship (IVE, NCT, aespa, IU) | Mapa de asientos claro | Media |
+| [**Melon Ticket Global**](https://tkglobal.melon.com/) | [Oficial](https://tkglobal.melon.com/) *(elige EN/JP arriba)* | SM, Kakao, Starship (IVE, NCT, aespa, IU) | Mapa de asientos claro | Media |
 | [**YES24 Ticket Global**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | [Global EN](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx) | JYP (Stray Kids, TWICE, DAY6) | Muchas preventas de FC | Media–Difícil |
 | [**Ticketlink Global**](https://www.ticketlink.co.kr/global/en/home) | [EN](https://www.ticketlink.co.kr/global/en/home) · [JP](https://www.ticketlink.co.kr/global/ja/home) | Algunos tours SM/NCT y festivales | Interfaz EN/JP y control de pasaporte | Media |
 | [**Weverse**](https://weverse.io/) | [Web oficial](https://weverse.io/) | Verificación previa de membresía FC | Paso obligatorio antes de la preventa | Previo obligatorio |
@@ -418,7 +416,7 @@ Los portales coreanos domésticos exigen verificación telefónica local (`PASS`
 2. **Día de venta (`20:00 KST` habitualmente):** abre el reloj exacto ([time.is/Seoul](https://time.is/Seoul)), **permite ventanas emergentes (pop-ups)** para `Eximbay / 3D Secure`, ten activa tu tarjeta extranjera (y una de respaldo) y **no recargues la cola virtual**. El carrito caduca en **5 a 10 minutos**.
 3. **Horarios de entradas canceladas (`취소표`, hora KST):**
    - [**YES24 Global**](https://ticket.yes24.com/Pages/English/Perf/FnPerfList.aspx): **00:00 – 00:05 KST**
-   - [**Melon Ticket Global**](https://tkglobal.melon.com/main/index.html?langCd=EN): **00:10 – 00:20 KST**
+   - [**Melon Ticket Global**](https://tkglobal.melon.com/): **00:10 – 00:20 KST**
    - [**NOL World**](https://world.nol.com/en): **02:10 – 02:20 KST**
    - Cancelaciones individuales: aleatorias hasta el cierre (normalmente 17:00 KST el día anterior).
 
