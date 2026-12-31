@@ -115,9 +115,112 @@ function formatTimeLabel(hhmm: string, tz: 'KST' | 'JST'): string {
   return `${hhmm} ${tz}`;
 }
 
+function extractTimeFromText(
+  text: string,
+  fallbackTz?: 'KST' | 'JST',
+  allowBareAmPm = false
+): { time: string; tz: 'KST' | 'JST' } | null {
+  if (!text) return null;
+
+  // 1) Time range with shared AM/PM + explicit KST/JST: e.g. "5:25–9:00 AM JST"
+  const rangeExplicit = text.match(
+    /\b(\d{1,2})(?::(\d{2}))?\s*[–~-]\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*(?:\/\s*(?:KST|JST)\s*)?(KST|JST)\b/i
+  );
+  if (rangeExplicit) {
+    const sh = parseInt(rangeExplicit[1], 10);
+    const sm = rangeExplicit[2];
+    const eh = parseInt(rangeExplicit[3], 10);
+    const ap = rangeExplicit[5].toUpperCase();
+    // Inherit AM/PM if start <= end (e.g. 5:25–9:00 AM); otherwise flip (e.g. 11:00–2:00 PM -> 11:00 AM)
+    const startAp = sh <= eh ? ap : ap === 'PM' ? 'AM' : 'PM';
+    const hhmm = to24h(rangeExplicit[1], sm, startAp);
+    if (hhmm) {
+      return { time: hhmm, tz: rangeExplicit[6].toUpperCase() === 'JST' ? 'JST' : 'KST' };
+    }
+  }
+
+  // 2) Standard explicit KST/JST time: e.g. "8:50 PM KST", "20:50 JST/KST", "2:00 PM KST"
+  // Also handle paired show times like "Feb 20 (Sat) 6:00 PM & Feb 21 (Sun) 5:00 PM KST" -> take first show (18:00 KST).
+  const explicit = text.match(/\b(\d{1,2})(?::(\d{2}))?(?::\d{2})?\s*(AM|PM)?\s*(KST|JST)\b/i);
+  if (explicit && (explicit[2] || explicit[3])) {
+    const expTz: 'KST' | 'JST' = explicit[4].toUpperCase() === 'JST' ? 'JST' : 'KST';
+    const before = text.slice(0, explicit.index ?? 0);
+    const earlierShow = before.match(/\b(\d{1,2}):(\d{2})\s*(AM|PM)\b/i);
+    if (earlierShow && /[&/,]/.test(before.slice((earlierShow.index ?? 0) + earlierShow[0].length))) {
+      const eh = to24h(earlierShow[1], earlierShow[2], earlierShow[3]);
+      if (eh) return { time: eh, tz: expTz };
+    }
+    const hhmm = to24h(explicit[1], explicit[2], explicit[3]);
+    if (hhmm) {
+      return { time: hhmm, tz: expTz };
+    }
+  }
+
+  // 3) If column header explicitly declares KST/JST (and column is NOT EST/PST/etc.), allow AM/PM or 24h HH:MM
+  if (fallbackTz && allowBareAmPm) {
+    // Strip parenthetical side notes like "(Evening ceremony; booths open ~1–2 PM)" so side booth hours don't become main showtime
+    const cleaned = text.replace(/\([^)]*(?:booth|approx|tentative)[^)]*\)/gi, ' ');
+    const rangeBare = cleaned.match(/\b(\d{1,2})(?::(\d{2}))?\s*[–~-]\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b/i);
+    if (rangeBare && (rangeBare[2] || rangeBare[4])) {
+      const sh = parseInt(rangeBare[1], 10);
+      const eh = parseInt(rangeBare[3], 10);
+      const ap = rangeBare[5].toUpperCase();
+      const startAp = sh <= eh ? ap : ap === 'PM' ? 'AM' : 'PM';
+      const hhmm = to24h(rangeBare[1], rangeBare[2], startAp);
+      if (hhmm) return { time: hhmm, tz: fallbackTz };
+    }
+
+    const ampmBare = cleaned.match(/(?<![–~-])\b(\d{1,2})(?::(\d{2}))?(?::\d{2})?\s*(AM|PM)\b/i);
+    if (ampmBare) {
+      const hhmm = to24h(ampmBare[1], ampmBare[2], ampmBare[3]);
+      if (hhmm) return { time: hhmm, tz: fallbackTz };
+    }
+
+    const hhmm24 = cleaned.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
+    if (hhmm24) {
+      const hhmm = to24h(hhmm24[1], hhmm24[2], undefined);
+      if (hhmm) return { time: hhmm, tz: fallbackTz };
+    }
+  }
+
+  return null;
+}
+
+function getHeaderTz(headerCell: string): { tz?: 'KST' | 'JST'; isForeignTzCol: boolean } {
+  const h = headerCell || '';
+  const hasKst = /\bKST\b/i.test(h);
+  const hasJst = /\bJST\b/i.test(h);
+  const hasForeign = /\b(EST|EDT|PST|PDT|CST|CDT|MST|MDT|CET|CEST|UTC|GMT|LOCAL)\b/i.test(h);
+  if (hasJst && !hasKst) return { tz: 'JST', isForeignTzCol: false };
+  if (hasKst && !hasJst) return { tz: 'KST', isForeignTzCol: false };
+  if (hasJst && hasKst) {
+    return { tz: h.search(/\bJST\b/i) <= h.search(/\bKST\b/i) ? 'JST' : 'KST', isForeignTzCol: false };
+  }
+  return { tz: undefined, isForeignTzCol: hasForeign };
+}
+
 export function extractKstTimes(enBody: string): ArticleTimeChip[] {
   const seen = new Set<string>();
   const out: ArticleTimeChip[] = [];
+
+  // Capture start times from ranges like "5:25–9:00 AM JST"
+  const rangeRe = /\b(\d{1,2})(?::(\d{2}))?\s*[–~-]\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*(?:\([^)]{0,18}\)\s*)?(KST|JST)\b/gi;
+  let rm: RegExpExecArray | null;
+  while ((rm = rangeRe.exec(enBody)) !== null) {
+    const sh = parseInt(rm[1], 10);
+    const eh = parseInt(rm[3], 10);
+    const ap = rm[5].toUpperCase();
+    const startAp = sh <= eh ? ap : ap === 'PM' ? 'AM' : 'PM';
+    const hhmm = to24h(rm[1], rm[2], startAp);
+    if (!hhmm) continue;
+    const tz = rm[6].toUpperCase() === 'JST' ? 'JST' : 'KST';
+    const key = `${hhmm}-${tz}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      out.push({ hhmm, label: formatTimeLabel(hhmm, tz), tz });
+    }
+  }
+
   const re = /\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)?\s*(?:\([^)]{0,18}\)\s*)?(KST|JST)\b/gi;
   let m: RegExpExecArray | null;
   while ((m = re.exec(enBody)) !== null) {
@@ -152,15 +255,17 @@ function stripMd(s: string): string {
 }
 
 function guessYear(postTitle: string, pubDate: Date, month: number): number {
-  const titleYearMatch = postTitle.match(/\b(202[6-9])\b/);
   const pubYear = pubDate.getUTCFullYear();
   const pubMonth = pubDate.getUTCMonth() + 1;
+  // Year-rollover safety: in Nov/Dec, unqualified Jan–Mar dates point to the upcoming year
+  // even when the title also mentions the current year (e.g. "Winter Cup 2026 ... & 2027 Schedule").
+  if (pubMonth >= 11 && month <= 3) return pubYear + 1;
+  const titleYearMatch = postTitle.match(/\b(202[6-9])\b/);
   if (titleYearMatch) {
     const ty = parseInt(titleYearMatch[1], 10);
     if (ty === pubYear + 1 && month >= 11 && pubMonth >= 11) return pubYear;
     return ty;
   }
-  if (pubMonth >= 11 && month <= 3) return pubYear + 1;
   return pubYear;
 }
 
@@ -191,8 +296,23 @@ function parseEnTableDate(cell: string, title: string, pubDate: Date): { date: s
   if (!dm) return null;
   const month = MONTHS[dm[1].toLowerCase()];
   const day = parseInt(dm[2], 10);
-  const endDay = dm[3] ? parseInt(dm[3], 10) : undefined;
-  const year = dm[4] ? parseInt(dm[4], 10) : guessYear(title, pubDate, month);
+  let endDay = dm[3] ? parseInt(dm[3], 10) : undefined;
+  // Also catch explicit same-month range after inline time, e.g. "Jan 5 (3:00 PM KST) – Jan 11 (11:59 PM KST)"
+  if (!endDay) {
+    const afterRe = new RegExp(
+      `\\([^)]{0,24}\\)\\s*[–-]\\s*${dm[1].slice(0, 3)}[a-z]*\\.?\\s+(\\d{1,2})\\b`,
+      'i'
+    );
+    const afterMatch = cell.match(afterRe);
+    if (afterMatch) endDay = parseInt(afterMatch[1], 10);
+  }
+  // Prefer any explicit 4-digit year in the cell (handles "Jan 5, 15, 22, 26, 2027")
+  const cellYearMatch = cell.match(/\b(202[6-9])\b/);
+  const year = dm[4]
+    ? parseInt(dm[4], 10)
+    : cellYearMatch
+      ? parseInt(cellYearMatch[1], 10)
+      : guessYear(title, pubDate, month);
   const date = validYmd(year, month, day);
   if (!date) return null;
   const endDate = endDay && endDay > day ? validYmd(year, month, endDay) ?? undefined : undefined;
@@ -295,24 +415,31 @@ function parseLocalizedTableMap(body: string, lang: Lang, title: string, pubDate
 function parseTableEvents(enBody: string, title: string, pubDate: Date): CalendarEventItem[] {
   const lines = enBody.split('\n');
   const events: CalendarEventItem[] = [];
+  let activeHeaders: string[] = [];
 
   for (let li = 0; li < lines.length; li++) {
     const line = lines[li];
-    if (!line.trim().startsWith('|')) continue;
+    if (!line.trim().startsWith('|')) {
+      activeHeaders = [];
+      continue;
+    }
     const cols = line.split('|').slice(1, -1).map((c) => stripMd(c));
     if (cols.length < 3) continue;
     if (isSepRow(cols)) continue;
-    // Skip table header row
+    // Capture & skip table header row
     if (li + 1 < lines.length && lines[li + 1].trim().startsWith('|')) {
       const nextCols = lines[li + 1].split('|').slice(1, -1).map((c) => stripMd(c));
-      if (isSepRow(nextCols)) continue;
+      if (isSepRow(nextCols)) {
+        activeHeaders = cols;
+        continue;
+      }
     }
 
     // Detect date column across cols 0, 1, or 2 — require the cell to be concise date-like text (not a long bio paragraph!)
     let dateIdx = -1;
     let parsedDate: { date: string; endDate?: string } | null = null;
     for (let i = 0; i < Math.min(cols.length, 3); i++) {
-      if (cols[i].length > 48) continue;
+      if (cols[i].length > 56) continue;
       const p = parseEnTableDate(cols[i], title, pubDate);
       if (p) {
         dateIdx = i;
@@ -322,19 +449,28 @@ function parseTableEvents(enBody: string, title: string, pubDate: Date): Calenda
     }
     if (dateIdx === -1 || !parsedDate) continue;
 
-    // Extract time (first explicit KST/JST time, or start time from "15:00 / 17:00" column with JST/KST)
-    const rowJoined = cols.filter((_, i) => i !== dateIdx).join(' ');
+    // Extract time from the date cell FIRST (fixes "(20:50 KST)" / "(8:50 PM KST)" / "5:25–9:00 AM JST"),
+    // then fall back to other non-EST/PST columns, using column header timezone when needed.
+    const colOrder = [dateIdx, ...cols.map((_, i) => i).filter((i) => i !== dateIdx)];
     let time: string | undefined;
     let tz: 'KST' | 'JST' | undefined;
-    const rowTimeMatch = rowJoined.match(/\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)?\s*(KST|JST)\b/i);
-    if (rowTimeMatch && (rowTimeMatch[2] || rowTimeMatch[3])) {
-      const hhmm = to24h(rowTimeMatch[1], rowTimeMatch[2], rowTimeMatch[3]);
-      if (hhmm) {
-        time = hhmm;
-        tz = rowTimeMatch[4].toUpperCase() === 'JST' ? 'JST' : 'KST';
+
+    for (const idx of colOrder) {
+      const headerInfo = getHeaderTz(activeHeaders[idx] || '');
+      if (headerInfo.isForeignTzCol) continue;
+      const found = extractTimeFromText(cols[idx], headerInfo.tz, Boolean(headerInfo.tz));
+      if (found) {
+        time = found.time;
+        tz = found.tz;
+        break;
       }
-    } else {
+    }
+
+    if (!time) {
       // Check "Doors / Start (JST)" style cell: e.g. "15:00 / 17:00"
+      const rowJoined = cols
+        .filter((_, i) => !getHeaderTz(activeHeaders[i] || '').isForeignTzCol)
+        .join(' ');
       const pairMatch = rowJoined.match(/\b\d{1,2}:\d{2}\s*\/\s*(\d{1,2}):(\d{2})\b/);
       if (pairMatch) {
         const hhmm = to24h(pairMatch[1], pairMatch[2], undefined);
