@@ -50,7 +50,11 @@ keyTakeawaysEs:
   - "Revisa la ubicación antes de reservar hotel: KSPO Dome y Gocheok están en metro de Seúl, mientras que INSPIRE Arena queda junto al aeropuerto de Incheon (60–90 min desde el centro)."
 faqs:
   - q: "What happened to Interpark Global?"
-    a: "Interpark Global was officially rebranded to NOL World (world.nol.com) following the integration of Yanolja and Interpark Triple into Nol Universe. Old globalinterpark.com links redirect straight to NOL World, which supports English/Japanese interfaces, foreign cards, and passport verification."
+    a: "Interpark Global was officially rebranded to NOL World (world.nol.com) on December 1, 2025, following the integration of Yanolja and Interpark Triple into Nol Universe. Old globalinterpark.com links redirect straight to NOL World, which supports English/Japanese interfaces, foreign cards, and passport verification."
+  - q: "Can Japanese and foreign fans pick up NOL World tickets at the venue?"
+    a: "Yes. Foreign-bought NOL World tickets are normally picked up at the venue's Global Ticket Booth (Will Call) by presenting your physical passport matching the account name, booking confirmation, and digital fanclub card (if presale). Some select concerts also enable facial-recognition entry (FacePass) after pre-verification."
+  - q: "How much do K-Pop concert tickets in Korea typically cost in 2026–2027?"
+    a: "Standard arena and dome seats in Seoul generally range from KRW 150,000 to KRW 165,000, while VIP/Sound Check tiers commonly reach KRW 220,000 (for example, Taeyong's 2027 Seoul concert is priced at KRW 165,000 general and KRW 220,000 VIP)."
   - q: "Can foreigners buy K-Pop tickets on domestic Korean sites?"
     a: "No, unless you hold a Korean mobile number registered under your real name for local identity verification (PASS/i-PIN). Short-term international visitors must use the global portal versions: NOL World, Melon Ticket Global, YES24 Global, or Ticketlink Global."
   - q: "What time do canceled K-Pop tickets (chwisopyo) usually drop in Korea?"
@@ -61,7 +65,11 @@ faqs:
     a: "Most overseas tickets are Will Call (현장수령 / venue pickup) rather than mailed internationally. Go to the venue's Global / International Ticket Booth carrying your physical passport, booking confirmation printout/email, and active digital fanclub membership card (if purchased via presale)."
 faqsKo:
   - q: "인터파크 글로벌 사이트는 어디로 갔나요?"
-    a: "인터파크 글로벌은 'NOL World(world.nol.com)'로 공식 리브랜딩되었습니다. 기존 globalinterpark.com 주소로 접속해도 NOL World로 자동 연결되며, 해외 카드 결제·다국어·여권 본인인증 기능을 그대로 제공합니다."
+    a: "인터파크 글로벌은 2025년 12월 1일 'NOL World(world.nol.com)'로 공식 리브랜딩되었습니다. 기존 globalinterpark.com 주소로 접속해도 NOL World로 자동 연결되며, 해외 카드 결제·다국어·여권 본인인증 기능을 그대로 제공합니다."
+  - q: "일본인·해외 팬도 NOL World 티켓을 당일 현장에서 받을 수 있나요?"
+    a: "네. 해외 구매분은 보통 공연장 글로벌 티켓 부스(현장수령)에서 예매자 본인 실물 여권·예약 확인서·팬클럽 디지털 카드(선예매 시)를 대조한 뒤 수령합니다. 일부 공연은 사전 얼굴등록(FacePass·얼굴입장)도 병행합니다."
+  - q: "2026–2027 한국 K-POP 콘서트 티켓 평균 가격은 얼마인가요?"
+    a: "서울 아레나·돔 기준 일반 지정석은 보통 150,000~165,000원, 사운드체크 포함 VIP석은 약 220,000원 수준입니다(예: 태용 2027 서울 공연 일반 165,000원 / VIP 220,000원)."
   - q: "외국인 관광객이 한국 내수 예매 사이트에서 바로 표를 살 수 있나요?"
     a: "불가능합니다. 내수 사이트는 한국인/거주 외국인 명의 휴대폰 본인인증(PASS·i-PIN 등)이 필수입니다. 단기 방문객은 반드시 NOL World, 멜론티켓 글로벌, YES24 글로벌, 티켓링크 글로벌 등 외국인 전용 글로벌 포털을 이용해야 합니다."
   - q: "취소표(취켓팅)는 보통 몇 시에 풀리나요?"
@@ -70,7 +78,11 @@ faqsKo:
     a: "가장 흔한 원인은 브라우저 팝업 차단이 Eximbay/3D Secure 인증 창을 막거나 카드사가 갑작스러운 KRW 해외 결제를 차단하는 경우입니다. 티켓팅 전 팝업 차단을 해제하고 3DS 활성화·예비 카드를 준비해 두세요."
 faqsJp:
   - q: "インターパークグローバルはなくなりましたか？"
-    a: "いいえ。2025年末に「NOL World（world.nol.com）」へ名称変更・統合されました。旧globalinterpark.comからも自動転送され、日本語表示・海外クレカ・パスポート認証に引き続き対応しています。"
+    a: "いいえ。2025年12月1日に「NOL World（world.nol.com）」へ正式名称変更・移行されました。旧globalinterpark.comからも自動転送され、日本語表示・海外クレカ・パスポート認証に引き続き対応しています。"
+  - q: "NOLチケットは日本人でも受け取れますか？"
+    a: "はい、NOL World（グローバル版）で購入した分であれば、公演当日に会場のグローバル受取ブースでパスポート原本・予約控え・FC会員証（先行購入時）を提示して問題なく受け取れます。公演によっては事前の顔認証（FacePass／顔パス入場）が導入される場合もあります。"
+  - q: "2026–2027年の韓国K-POPコンサートチケット価格相場は？"
+    a: "ソウル主要アリーナ・ドームの一般席は平均15万〜16.5万ウォン前後、サウンドチェック付きVIP席は22万ウォン前後が目安です（例：テヨン2027ソウル公演は一般165,000ウォン／VIP 220,000ウォン）。"
   - q: "韓国コンサートのキャンセル拾い（戻り）は何時ごろ狙い目ですか？"
     a: "無通帳入金の期限切れによる自動戻りが集中しやすいのは深夜0〜2時台（KST＝日本時間と同じ）です。目安はYES24が00:00〜00:05、メロンチケットが00:10〜00:20、NOL Worldが02:10〜02:20前後です。自己都合キャンセルは不定期に復活します。"
   - q: "海外クレジットカードで決済エラーになる原因は？"
@@ -79,7 +91,11 @@ faqsJp:
     a: "海外購入分は原則「当日会場受取（Will Call）」です。会場のグローバル／海外受取ブースに、パスポート原本・予約確認画面（印刷推奨）・FC会員証（先行購入時）を持参してください。"
 faqsEs:
   - q: "¿Qué pasó con Interpark Global?"
-    a: "Interpark Global cambió oficialmente de nombre a NOL World (world.nol.com). Los enlaces antiguos de globalinterpark.com redirigen automáticamente allí, manteniendo pagos internacionales, idioma inglés/japonés y verificación de pasaporte."
+    a: "Interpark Global cambió oficialmente de nombre a NOL World (world.nol.com) el 1 de diciembre de 2025. Los enlaces antiguos de globalinterpark.com redirigen automáticamente allí, manteniendo pagos internacionales, idioma inglés/japonés y verificación de pasaporte."
+  - q: "¿Los fans extranjeros pueden recoger entradas de NOL World en persona?"
+    a: "Sí. Las compras realizadas en NOL World se recogen normalmente en el Global Ticket Booth del estadio presentando pasaporte físico original, comprobante de reserva y tarjeta digital de fanclub (en preventas). Algunos conciertos añaden verificación facial previa (FacePass)."
+  - q: "¿Cuánto cuesta una entrada de concierto K-Pop en Corea en 2026–2027?"
+    a: "En arenas y domos de Seúl, un asiento estándar ronda KRW 150.000–165.000 y las zonas VIP con Sound Check alcanzan unos KRW 220.000 (por ejemplo, Taeyong Seúl 2027 cuesta KRW 165.000 general y KRW 220.000 VIP)."
   - q: "¿A qué hora suelen salir las entradas canceladas en Corea?"
     a: "Las reservas no pagadas suelen liberarse de madrugada en hora coreana (KST): aproximadamente 00:00–00:05 KST en YES24, 00:10–00:20 KST en Melon Ticket y 02:10–02:20 KST en NOL World."
   - q: "¿Cómo recojo mi entrada si viajo desde el extranjero?"
@@ -177,7 +193,7 @@ Always check **where the venue actually is** before locking a non-refundable hot
 
 ## 6. Same-Day Global Booth Pickup & Anti-Scalping Warning
 
-Foreign orders are almost always **venue pickup (Will Call / `현장수령`)** rather than shipped abroad. Arrive **60 to 90 minutes before doors** with:
+Foreign orders are almost always **venue pickup (Will Call / `현장수령`)** rather than shipped abroad. Note that major Korean tours are also rolling out optional/mandatory **facial-recognition entry (`FacePass` / `얼굴입장`)** on select shows alongside standard passport checks, so always read the ticket notice 1–2 weeks before departure. Typical 2026–2027 Seoul concert prices average **KRW 150,000–165,000** for standard seats and **~KRW 220,000** for VIP/Sound Check tiers. Arrive **60 to 90 minutes before doors** with:
 1. **Original physical passport** (no photos, scans, or foreign driver's licenses)
 2. **Booking confirmation email/number** (screenshot or printed copy recommended in case stadium cell signal drops)
 3. **Active digital fanclub card** (for presale tickets)
@@ -270,7 +286,7 @@ If you are traveling from Japan or overseas for a Korean concert in 2027, **prep
 
 ## 6. 당일 현장수령(글로벌 부스) 체크 & 부정양도 주의
 
-해외 구매 티켓은 대부분 **당일 현장수령(`Global Ticket Booth`)**입니다. 입장 60~90분 전까지 ① **실물 여권 원본**, ② **예약 확인서(인쇄 또는 캡처)**, ③ **디지털 팬클럽 카드**를 챙겨 방문하세요.
+해외 구매 티켓은 대부분 **당일 현장수령(`Global Ticket Booth`)**입니다. 최근 대형 공연은 여권 확인 외에 **얼굴인증 입장(`FacePass` / 얼굴입장)**을 도입하는 사례도 늘고 있어 출발 1~2주 전 공지 확인이 필수입니다. 2026–2027 서울 공연 평균 가격은 **일반석 150,000~165,000원, VIP·사운드체크 약 220,000원** 수준입니다. 입장 60~90분 전까지 ① **실물 여권 원본**, ② **예약 확인서(인쇄 또는 캡처)**, ③ **디지털 팬클럽 카드**를 챙겨 방문하세요.
 
 타인 명의 계정 양도·SNS 대리 티켓팅은 **현장 여권 불일치 시 즉시 입장 거부·환불 불가**입니다. 반드시 공식 글로벌 사이트와 자정 취소표만 이용하세요.
 
@@ -358,7 +374,7 @@ If you are traveling from Japan or overseas for a Korean concert in 2027, **prep
 
 ## 6. 当日受取（グローバルブース）＆現地フレーズ
 
-海外購入分は原則**会場のグローバルブースで当日受取（Will Call）**です。開場の60〜90分前に、① **パスポート原本**、② **予約確認画面（電波対策でスクショor印刷）**、③ **FCデジタル会員証**の3点を持って並んでください。
+海外購入分は原則**会場のグローバルブースで当日受取（Will Call）**です。最近は通常のパスポート照合に加えて**顔認証入場（FacePass／顔パス）**を採用する公演も増えているため、渡韓1〜2週間前に必ず公式案内を確認しましょう。2026–2027年のソウル公演相場は**一般席15万〜16.5万ウォン、VIP・サウンドチェック22万ウォン前後**です。開場の60〜90分前に、① **パスポート原本**、② **予約確認画面（電波対策でスクショor印刷）**、③ **FCデジタル会員証**の3点を持って並んでください。
 
 **ブースでそのまま見せられる韓国語：**
 - `글로벌 티켓 수령하러 왔습니다.`（グローバルチケットを受け取りに来ました）
@@ -418,7 +434,7 @@ Los portales coreanos domésticos exigen verificación telefónica local (`PASS`
 | [**INSPIRE Arena**](https://www.inspireresorts.com/en/entertainment/inspire-arena) | Shuttle gratuito desde ICN T1/T2 o AREX + taxi | **60–90 min** | **Ojo con el hotel:** mejor alojarse cerca de Incheon/Songdo |
 | **KINTEX Center 1** | GTX-A KINTEX o Daehwa (Línea 3, salida 2) | 40–60 min | GTX-A reduce mucho el tiempo desde Seoul Station |
 
-**El día del concierto:** llega 60–90 minutos antes al **Global Ticket Booth** con **pasaporte físico original**, **confirmación de reserva impresa/captura** y **tarjeta digital de fanclub**. Evita la reventa no oficial y las compras de cuentas en redes sociales: los controles de pasaporte en puerta son estrictos y un desajuste implica rechazo sin reembolso.
+**El día del concierto:** llega 60–90 minutos antes al **Global Ticket Booth** con **pasaporte físico original**, **confirmación de reserva impresa/captura** y **tarjeta digital de fanclub**. Revisa 1–2 semanas antes si tu concierto habilita entrada por reconocimiento facial (**FacePass**). El rango medio de precios en Seúl ronda **KRW 150.000–165.000** (estándar) y **KRW 220.000** (VIP). Evita la reventa no oficial y las compras de cuentas en redes sociales: los controles de pasaporte en puerta son estrictos y un desajuste implica rechazo sin reembolso.
 
 ---
 

@@ -57,6 +57,8 @@ faqs:
     a: "Mobal offers a Japanese 070/080/090 voice/SMS SIM or eSIM with an optional international roaming add-on so you can receive verification texts before flying to Japan. HanaCell is cheaper to keep long term, but its SIM typically requires activating on a Japanese domestic network first (no overseas SMS roaming)."
   - q: "How do Japanese concert upgrade lotteries work?"
     a: "For major stadium and dome tours, you first apply for and pay for a standard reserved seat. Only paid winners are invited to enter a separate upgrade lottery weeks later for VIP, Arena, or SS seating, paying the price difference if selected. If you lose the upgrade lottery, you still keep your standard seat."
+  - q: "Do I need an eplus account to buy on eplus.tickets?"
+    a: "No. According to eplus International's official help center, you do not need to register as a standard domestic eplus member to purchase tickets on eplus.tickets. You can pay with overseas Visa, Mastercard, JCB, American Express, Alipay, or WeChat Pay on eligible events, and look up orders with your 4-digit reception number and phone number."
   - q: "Is buying from Ticket Jam or Twitter/X safe for K-Pop concerts in Japan?"
     a: "No. While Japan's 2019 Ticket Resale Prohibition Act targets commercial scalping above face value, K-Pop promoters strictly prohibit unauthorized transfers and conduct random or mandatory passport ID checks matching the ticket name and fanclub card. Unofficial account handovers and third-party resales carry a high risk of entry denial with zero refund."
 faqsKo:
@@ -68,6 +70,8 @@ faqsKo:
     a: "Mobal은 해외 로밍 옵션을 통해 출국 전 한국에서도 일본 번호(070/080/090)로 인증 문자를 받을 수 있습니다. HanaCell은 장기 유지비가 저렴하지만 원칙적으로 일본 현지 통신망에 접속해야 개통·수신이 가능해 사전 원격 인증에는 제약이 있습니다."
   - q: "패밀리마트 FamiPort가 없어졌다는데 어디서 티켓을 뽑나요?"
     a: "패밀리마트의 FamiPort 단말기는 종료되었고, 매장 내 대형 멀티복합기(マルチコピー機)로 통합되었습니다. 예약 번호를 복합기에 입력해 전표를 출력하거나, 바코드가 발급된 경우 스마트폰 화면 바코드를 바로 계산대 직원에게 보여주면 됩니다."
+  - q: "eplus.tickets 이용 시 일본 이플러스 일반 회원가입이 필요한가요?"
+    a: "아니요. 이플러스 해외 공식 안내에 따르면 eplus.tickets 구매 시 일본 내수용 e+ 일반 회원가입이 필요하지 않습니다. 대상 공연에서는 해외 발급 Visa·Mastercard·JCB·Amex, Alipay, WeChat Pay 결제를 지원하며, 4자리 접수번호와 입력한 전화번호로 예매 내역을 조회할 수 있습니다."
   - q: "치케쟈무(Ticket Jam)나 X(트위터) 양도 티켓으로 들어가도 되나요?"
     a: "매우 위험합니다. 일본은 2019년 티켓 부정전매 금지법 시행 이후 랜덤 또는 전수 본인확인(여권+디지털 팬클럽 카드+티켓 명의 대조)을 강화하고 있습니다. 타인 명의 티켓이나 계정 거래는 입장이 거부되어도 환불되지 않으므로 AnyPASS STORE·티켓보드 공식 트레이드·치케플라 트레이드 등 공식 정가 리세일만 이용하세요."
 faqsJp:
@@ -77,6 +81,8 @@ faqsJp:
     a: "まず通常指定席に当選・入金した方だけが、後日VIP席やアリーナ席などの昇格枠に再度抽選応募できる仕組みです。アップグレードに落選しても、確保済みの通常指定席でそのまま観覧できます。"
   - q: "ファミマでFamiPortが見つかりません。どこで発券しますか？"
     a: "ファミリーマートのFamiPortは終了し、店内の大型「マルチコピー機」に統合されています。マルチコピー機に引換番号を入力するか、スマホのバーコード画面をレジで提示して発券してください。"
+  - q: "eplus.ticketsを使うとき、国内のe+会員登録は必要ですか？"
+    a: "不要です。eplus海外向け公式ヘルプによると、eplus.ticketsでの購入に通常のe+会員登録は不要です。対象公演では海外発行Visa・Mastercard・JCB・Amexに加え、Alipay・WeChat Payにも対応し、4桁の受付番号と申込時の電話番号で照会できます。"
   - q: "チケットジャムやSNSの「譲ります」で購入するのは安全ですか？"
     a: "推奨されません。2019年のチケット不正転売禁止法に加え、K-POP公演はランダムまたは全員対象の本人確認が厳格です。名義不一致は入場拒否・返金不可となるため、AnyPASS STOREやチケプラトレード等の公式リセールを利用してください。"
 faqsEs:
@@ -84,6 +90,8 @@ faqsEs:
     a: "Sí, siempre que el concierto use eplus International (eplus.tickets), el registro en inglés de ticket board (locale=en), AnyPASS (que admite números extranjeros) o paquetes oficiales como SM Global Package. Las apps domésticas de Lawson, eplus.jp y Tixplus sí suelen exigir un número japonés 070/080/090."
   - q: "¿Cómo funcionan los sorteos de mejora (upgrade VIP) en Japón?"
     a: "Primero debes ganar y pagar una entrada estándar. Semanas después se abre un sorteo separado exclusivo para compradores pagados que desean subir a zona VIP o arena abonando la diferencia. Si no ganas el upgrade, conservas tu asiento original."
+  - q: "¿Necesito crear una cuenta en eplus doméstico para comprar en eplus.tickets?"
+    a: "No. Según el centro de ayuda oficial internacional de eplus, no hace falta registrarse como miembro doméstico para comprar en eplus.tickets. Se aceptan tarjetas internacionales (Visa, Mastercard, JCB, Amex), Alipay y WeChat Pay en eventos compatibles."
   - q: "¿Es seguro comprar en Ticket Jam o redes sociales?"
     a: "No. Las promotoras K-Pop en Japón realizan controles de pasaporte aleatorios u obligatorios y prohíben traspasos no oficiales. Para evitar perder el dinero en la puerta, utiliza únicamente reventa oficial a precio nominal como AnyPASS STORE, ticket board Official Trade o Chikepla Trade."
 sources:
@@ -154,7 +162,7 @@ Every agency in Japan uses a slightly different ecosystem. Use this matrix to sp
 | [**Lawson Ticket (`L-tike`)**](https://l-tike.com/) | HYBE/Weverse JP lotteries & major arena tours | **No** for domestic app; **Yes** only if event opens an inbound link | Mixed (Konbini cash safest in JP) | [**Loppi paper ticket**](https://l-tike.com/guide/loppi.html) OR **L-tike e-ticket** (strict 070/080/090 bind) | Check event notice |
 | [**Ticket Pia (`ぴあ`)**](https://t.pia.jp/) | JYP, festivals, multi-act shows | **No** for domestic (voice dial-back verify); check inbound page | More forgiving than e+ | **7-Eleven pickup**, Cloak, or MOALA | Official Pia / Cloak Resale (event-dependent) |
 | [**eplus (`e+`) Domestic**](https://eplus.jp/) | Festivals, Zepp & mid-size tours | **No** (strict JP 070/080/090 SMS) | **Frequently blocked** (JP 3D Secure preferred) | **FamilyMart** or **Smart Ticket** app | Rarely open to foreign cards |
-| [**eplus International (`eplus.tickets`)**](https://eplus.tickets/en/) | Selected inbound-friendly K-Pop shows & festivals | **No JP phone needed** | **Yes** (Visa, MC, JCB, Amex) | Designated pickup / QR per event | Non-refundable / final |
+| [**eplus International (`eplus.tickets`)**](https://eplus.tickets/en/) | Selected inbound-friendly K-Pop shows & festivals | **No JP phone & no e+ member registration needed** | **Yes** (Visa, MC, JCB, Amex, Alipay, WeChat Pay) | Designated pickup / QR per event (check with 4-digit code + phone) | Non-refundable / final |
 | [**Tixplus (`チケプラ`)**](https://tixplus.jp/feature/eticketapp/guide.html) | Fanclub-heavy tours, select HYBE/CJ/JYP acts | **No** for full domestic features (Plusmember ID restrictions) | Mixed / domestic-oriented | **Tixplus E-Tickets** app | [**Chikepla Trade**](https://trade.tixplus.jp/) (domestic-centric) |
 
 **The Golden Rule on `Lawson Ticket`:** Do **not** confuse *Lawson selling the ticket* with *Lawson's e-ticket app*. If a HYBE/Weverse Japan lottery uses Lawson for **Loppi paper tickets** or hands off delivery to **AnyPASS**, overseas fans can often handle it cleanly. If the fine print specifies **ローチケ電子チケット (`L-tike electronic ticket`)**, the ticket locks tightly to a Japanese `070/080/090` SIM inside the physical phone.
@@ -290,7 +298,7 @@ Stop trying to memorize every Japanese ticketing site at once. Pick **one route*
 | [**로손티켓 (`L-tike`)**](https://l-tike.com/) | HYBE·위버스 일본 선행 다수 | 내수 앱 **불가** / 해외 링크 시 가능 | 편차 큼 (편의점 현금 안전) | [**Loppi 지류티켓**](https://l-tike.com/guide/loppi.html) 또는 **L-tike 전자티켓** | 공연 공지별 상이 |
 | [**티켓피아 (`Ticket Pia`)**](https://t.pia.jp/) | JYP·페스티벌·합동공연 | 내수 **불가** (음성 발신 인증) | 이플러스보다 관대 | **세븐일레븐 발권**·Cloak·MOALA | 공식 리세일 (대상 공연) |
 | [**이플러스 (`e+`) 내수**](https://eplus.jp/) | 페스티벌·Zepp·중형 투어 | **불가** (일본 070/080/090 필수) | **차단 빈번** (일본 카드 선호) | 패밀리마트 / 스마트티켓 | 해외 이용 제한적 |
-| [**이플러스 해외 (`eplus.tickets`)**](https://eplus.tickets/en/) | 해외 팬 개방 일부 K-POP/페스티벌 | **일본 번호 불필요** | **가능** (Visa/MC/JCB/Amex) | 지정 발권·QR | 취소·환불 불가 |
+| [**이플러스 해외 (`eplus.tickets`)**](https://eplus.tickets/en/) | 해외 팬 개방 일부 K-POP/페스티벌 | **일본 번호·일반 e+ 회원가입 불필요** | **가능** (Visa/MC/JCB/Amex/Alipay/WeChat Pay) | 지정 발권·QR (4자리 접수번호+전화번호 조회) | 취소·환불 불가 |
 | [**티켓플러스 (`Tixplus`)**](https://tixplus.jp/feature/eticketapp/guide.html) | 팬클럽 연동 투어·일부 대형 공연 | 내수 기능 제한 (Plusmember ID) | 일본 내수 중심 | **Tixplus E-Tickets** 앱 | [**치케플라 트레이드**](https://trade.tixplus.jp/) |
 
 **로손티켓 함정 구별법:** *판매처가 로손*이라는 말과 *로손 전자티켓 앱(`ローチケ電子チケット`)*을 쓴다는 말은 완전히 다릅니다. **Loppi 지류티켓 발권**이나 **AnyPASS 수령**이라면 해외 팬도 비교적 수월하지만, **로치케 전자티켓 앱 필수**라고 적혀 있다면 일본 `070/080/090` 번호가 꽂힌 단말기가 사실상 강제됩니다.
@@ -424,7 +432,7 @@ K-POPの日本コンサート（イルコン）のチケット取得は、韓国
 | [**ローチケ（L-tike）**](https://l-tike.com/) | HYBE・Weverse JP多数 | 国内アプリは**不可** | 差あり（コンビニ安全） | [**Loppi紙発券**](https://l-tike.com/guide/loppi.html)／**ローチケ電チケ** | 公演ごとに確認 |
 | [**チケットぴあ**](https://t.pia.jp/) | JYP・フェス・合同公演 | 国内版は**不可**（発信認証） | e+より通りやすい | **セブン発券**・Cloak・MOALA | 公演別公式リセール |
 | [**e+（イープラス）国内**](https://eplus.jp/) | フェス・Zepp・中規模 | **不可**（070/080/090必須） | **弾かれやすい** | ファミマ・スマチケ | 海外利用は制限あり |
-| [**eplus.tickets（海外）**](https://eplus.tickets/en/) | インバウンド対象公演 | **日本番号不要** | **可**（主要国際ブランド） | 指定発券・QR | キャンセル不可 |
+| [**eplus.tickets（海外）**](https://eplus.tickets/en/) | インバウンド対象公演 | **日本番号・e+会員登録不要** | **可**（国際カード・Alipay・WeChat Pay） | 指定発券・QR（4桁受付番号＋電話番号照会） | キャンセル不可 |
 | [**Tixplus（チケプラ）**](https://tixplus.jp/feature/eticketapp/guide.html) | FC連動ツアー等 | 国内会員前提の制限あり | 国内中心 | **Tixplus電子チケット** | [**チケプラトレード**](https://trade.tixplus.jp/) |
 
 **ローチケの最重要注意点：** 「ローチケ販売」でも**Loppi紙発券**や**AnyPASS受取**なら海外勢が対応しやすい一方、**「ローチケ電子チケット」指定**の場合は日本の070/080/090番号に端末が強く紐づきます。
@@ -531,7 +539,7 @@ Como mostramos en nuestro [informe de precios de domos y estadios en Japón 2026
 | [**Lawson (`L-tike`)**](https://l-tike.com/) | HYBE / Weverse JP | App doméstica: **No** | Irregular | [**Loppi papel**](https://l-tike.com/guide/loppi.html) o **app L-tike** | Según anuncio |
 | [**Ticket Pia (`ぴあ`)**](https://t.pia.jp/) | JYP, festivales | Doméstica: **No** | Más flexible que e+ | **7-Eleven**, Cloak, MOALA | Resale oficial (si aplica) |
 | [**eplus (`e+`) doméstico**](https://eplus.jp/) | Festivales y Zepp | **No** (070/080/090) | **Bloqueos frecuentes** | FamilyMart / Smart Ticket | Limitado |
-| [**`eplus.tickets`**](https://eplus.tickets/en/) | Shows con cupo extranjero | **No exige JP** | **Sí** | Según evento | Sin reembolso |
+| [**`eplus.tickets`**](https://eplus.tickets/en/) | Shows con cupo extranjero | **No exige JP ni registro e+** | **Sí** (Visa/MC/JCB/Amex, Alipay, WeChat Pay) | Según evento (código de 4 dígitos + teléfono) | Sin reembolso |
 | [**Tixplus (`チケプラ`)**](https://tixplus.jp/feature/eticketapp/guide.html) | Giras de FC | Restringido sin residencia JP | Doméstico | App **Tixplus** | [**Chikepla Trade**](https://trade.tixplus.jp/) |
 
 *Clave de Lawson:* No confundas comprar en Lawson con usar la app **L-tike electrónica**. Si tu entrada se retira en papel en **Loppi** o se entrega mediante **AnyPASS**, el proceso es mucho más viable desde el extranjero.
