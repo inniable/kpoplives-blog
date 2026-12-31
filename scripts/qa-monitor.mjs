@@ -19,6 +19,36 @@ const PUBLIC_DIR = path.join(ROOT, 'public');
 const DIST_DIR = path.join(ROOT, 'dist');
 const SITE_URL = 'https://kpoplives.net';
 const EXPECTED_ADSENSE_PUB = 'pub-2099069564833513';
+const TIER2_SINCE = '2026-12-31';
+const GROUP_A_ENRICHED = new Set([
+  'iu-tokyo-dome-2027-dates-tickets-fan-guide',
+  'txt-enhypen-2027-japan-dome-tour-dates-venues-guide',
+  '2027-golden-disc-awards-hanoi-watch-schedule-guide',
+  '2027-golden-disc-awards-hanoi-lineup-cortis-zb1-yeonjun',
+  'riize-2027-live-festivals-album-schedule-guide',
+  'riize-mexico-tecate-pal-norte-2027-festival',
+  'asea-2027-how-to-vote-idol-champ-mubeat-guide',
+  'asea-2027-global-fan-voting-bts-blackpink-ive-aespa',
+  'twice-jihyo-emithaus-first-kpop-soloist-vina-del-mar-2027',
+  'oftheblue-jyp-new-boy-group-members-out-of-the-blue-2027',
+  'virtual-ai-kpop-groups-2026-2027-winkx-h3arus-plave-guide',
+  'exo-kase-waking-up-the-city-nmixx-japan-best-december-2026',
+]);
+
+function countWords(mdText) {
+  return mdText
+    .replace(/::youtube\[[^\]]+\]/g, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[#*_`|>-]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+}
+
+function countNonWsChars(mdText) {
+  return mdText.replace(/::youtube\[[^\]]+\]/g, '').replace(/\s+/g, '').trim().length;
+}
 
 let fails = [];
 let warns = [];
@@ -94,6 +124,7 @@ function parsePost(fileName) {
 
   const title = getField('title');
   const pubDate = getField('pubDate');
+  const noindex = /^noindex:\s*true\s*$/m.test(fm);
   const coverImage = getField('coverImage');
   const coverCredit = getField('coverCredit');
   const sourceUrls = [...fm.matchAll(/url:\s*"?(https?:\/\/[^"\s\r\n]+)"?/g)].map((m) => m[1]);
@@ -119,12 +150,15 @@ function parsePost(fileName) {
     slug: fileName.replace(/\.md$/i, ''),
     title,
     pubDate,
+    noindex,
     mtimeMs: stat.mtimeMs,
     coverImage,
     coverCredit,
     sourceUrls,
     enEmDashes,
     lens: { en: en.length, ko: ko.length, jp: jp.length, es: es.length },
+    words: { en: countWords(en), es: countWords(es) },
+    nonWsChars: { ko: countNonWsChars(ko), jp: countNonWsChars(jp) },
   };
 }
 
@@ -140,12 +174,42 @@ async function run() {
     return b.mtimeMs - a.mtimeMs;
   });
 
-  // 1. 4-language AdSense content length check
+  // 1. 4-language AdSense content length check + 2-tier indexed thin-content gate
   const thinPosts = posts.filter((p) => Math.min(p.lens.en, p.lens.ko, p.lens.jp, p.lens.es) < 550);
   if (thinPosts.length > 0) {
     fail(`Thin content (<550 chars in any language): ${thinPosts.map((p) => p.fileName).join(', ')}`);
   } else {
     pass(`All ${posts.length} posts meet >= 550 chars across EN/KO/JP/ES`);
+  }
+
+  const indexedPosts = posts.filter((p) => !p.noindex);
+  const tier1Fails = indexedPosts.filter(
+    (p) => p.words.en < 220 || p.lens.ko < 550 || p.lens.jp < 550
+  );
+  if (tier1Fails.length > 0) {
+    fail(
+      `[Tier 1 Gate] Indexed post(s) below EN 220w / KO·JP 550 chars: ${tier1Fails
+        .map((p) => `${p.slug}(EN:${p.words.en}w,KO:${p.lens.ko}c,JP:${p.lens.jp}c)`)
+        .join(', ')}`
+    );
+  } else {
+    pass(`[Tier 1 Gate] All ${indexedPosts.length} indexed posts meet EN >= 220w & KO/JP >= 550 chars (${posts.length - indexedPosts.length} noindex excluded)`);
+  }
+
+  const tier2Targets = indexedPosts.filter(
+    (p) => p.pubDate >= TIER2_SINCE || GROUP_A_ENRICHED.has(p.slug)
+  );
+  const tier2Fails = tier2Targets.filter(
+    (p) => p.words.en < 350 || p.words.es < 350 || p.nonWsChars.ko < 900 || p.nonWsChars.jp < 900
+  );
+  if (tier2Fails.length > 0) {
+    fail(
+      `[Tier 2 Gate] Post(s) below EN·ES 350w / KO·JP 900 non-ws chars: ${tier2Fails
+        .map((p) => `${p.slug}(EN:${p.words.en}w,ES:${p.words.es}w,KO:${p.nonWsChars.ko}c,JP:${p.nonWsChars.jp}c)`)
+        .join(', ')}`
+    );
+  } else {
+    pass(`[Tier 2 Gate] All ${tier2Targets.length} Group A / >= ${TIER2_SINCE} posts meet EN·ES >= 350w & KO·JP >= 900 non-ws chars`);
   }
 
   // Check newest 3 posts against stricter 900-char rule
