@@ -32,6 +32,67 @@ const langLabels: Record<Lang, string> = {
   jp: 'JP',
   es: 'ES',
 };
+
+const searchUi: Record<
+  Lang,
+  {
+    openLabel: string;
+    placeholder: string;
+    hint: string;
+    empty: string;
+    countLabel: string;
+    closeLabel: string;
+    quickTitle: string;
+    quickTags: string[];
+    badges: { news: string; column: string; culture: string };
+  }
+> = {
+  en: {
+    openLabel: 'Search articles',
+    placeholder: 'Search artists, tours, awards, albums...',
+    hint: 'Try: BTS, Stray Kids, ILLIT, RESCENE, Tokyo Dome, or Japanese nicknames',
+    empty: 'No matching articles found. Try another keyword or artist name.',
+    countLabel: 'results',
+    closeLabel: 'Close search',
+    quickTitle: 'Popular searches',
+    quickTags: ['BTS', 'Stray Kids', 'ILLIT', 'RESCENE', 'ATEEZ', 'BIGBANG', 'BLACKPINK', 'TWICE'],
+    badges: { news: 'News', column: 'Column', culture: 'Culture' },
+  },
+  ko: {
+    openLabel: '기사 검색',
+    placeholder: '아티스트, 투어, 시상식, 앨범 검색...',
+    hint: '예: 방탄소년단, 스키즈, 아일릿, 리센느, 도쿄돔, 홍백',
+    empty: '일치하는 기사가 없습니다. 다른 키워드로 검색해 보세요.',
+    countLabel: '건',
+    closeLabel: '검색 닫기',
+    quickTitle: '인기 검색어',
+    quickTags: ['BTS', 'Stray Kids', '아일릿', '리센느', 'ATEEZ', 'BIGBANG', 'BLACKPINK', '아이유'],
+    badges: { news: '뉴스', column: '칼럼', culture: '문화·산업' },
+  },
+  jp: {
+    openLabel: '記事を検索',
+    placeholder: 'アーティスト・愛称・ツアー・授賞式で検索...',
+    hint: '例: スキズ、バンタン、セブチ、リセヌ、アチズ、紅白、レコ大',
+    empty: '該当する記事が見つかりませんでした。別のキーワードをお試しください。',
+    countLabel: '件',
+    closeLabel: '検索を閉じる',
+    quickTitle: 'よく検索されるワード',
+    quickTags: ['バンタン', 'スキズ', 'ILLIT', 'リセヌ', 'アチズ', 'セブチ', '紅白', 'BIGBANG'],
+    badges: { news: 'ニュース', column: 'コラム', culture: 'カルチャー' },
+  },
+  es: {
+    openLabel: 'Buscar artículos',
+    placeholder: 'Buscar artistas, giras, premios, álbumes...',
+    hint: 'Prueba: BTS, Stray Kids, ILLIT, RESCENE, ATEEZ, BIGBANG',
+    empty: 'No se encontraron artículos. Prueba con otro artista o palabra clave.',
+    countLabel: 'resultados',
+    closeLabel: 'Cerrar búsqueda',
+    quickTitle: 'Búsquedas populares',
+    quickTags: ['BTS', 'Stray Kids', 'ILLIT', 'RESCENE', 'ATEEZ', 'BIGBANG', 'BLACKPINK', 'TWICE'],
+    badges: { news: 'Noticias', column: 'Columna', culture: 'Cultura' },
+  },
+};
+const sui = searchUi[lang];
 ---
 
 <header class="site-header">
@@ -53,6 +114,15 @@ const langLabels: Record<Lang, string> = {
     </nav>
 
     <div class="header-actions">
+      <button
+        type="button"
+        id="search-open-btn"
+        class="search-trigger-btn"
+        aria-label={sui.openLabel}
+        title={`${sui.openLabel} (Ctrl+K)`}
+      >
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
       <button
         type="button"
         id="theme-toggle"
@@ -77,6 +147,285 @@ const langLabels: Record<Lang, string> = {
     </div>
   </div>
 </header>
+
+<div
+  id="global-search-modal"
+  class="gs-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-label={sui.openLabel}
+  hidden
+  data-lang={lang}
+  data-empty={sui.empty}
+  data-count-label={sui.countLabel}
+  data-badge-news={sui.badges.news}
+  data-badge-column={sui.badges.column}
+  data-badge-culture={sui.badges.culture}
+>
+  <div class="gs-backdrop" data-gs-close></div>
+  <div class="gs-panel">
+    <div class="gs-input-row">
+      <svg class="gs-input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input
+        type="search"
+        id="gs-input"
+        class="gs-input"
+        placeholder={sui.placeholder}
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button type="button" class="gs-close-btn" data-gs-close aria-label={sui.closeLabel}>
+        ESC
+      </button>
+    </div>
+
+    <div class="gs-quick" id="gs-quick">
+      <span class="gs-quick-title">{sui.quickTitle}</span>
+      <div class="gs-quick-list">
+        {sui.quickTags.map((tag) => (
+          <button type="button" class="gs-chip" data-gs-chip={tag}>
+            {tag}
+          </button>
+        ))}
+      </div>
+      <p class="gs-hint">{sui.hint}</p>
+    </div>
+
+    <div class="gs-meta" id="gs-meta" hidden></div>
+    <ul class="gs-results" id="gs-results"></ul>
+  </div>
+</div>
+
+<script>
+  const ALIAS_GROUPS: string[][] = [
+    ['bts', '방탄', '방탄소년단', 'バンタン', 'ビーティーエス', '防弾少年団', 'arirang'],
+    ['stray kids', 'skz', '스트레이키즈', '스트레이 키즈', '스키즈', 'スキズ', 'ストレイキッズ'],
+    ['rescene', '리센느', 'リセンヌ', 'リセヌ'],
+    ['illit', '아일릿', 'アイリット'],
+    ['seventeen', 'svt', '세븐틴', 'セブチ', 'セブンティーン'],
+    ['blackpink', '블랙핑크', '블핑', 'ブルピン', 'ブラックピンク'],
+    ['txt', 'tomorrow x together', '투바투', '투모로우바이투게더', 'トゥバ', 'トゥバトゥ'],
+    ['enhypen', '엔하이픈', 'エナプ', 'エンハイプン'],
+    ['ateez', '에이티즈', 'アチズ', 'エイティーズ'],
+    ['le sserafim', 'lesserafim', '르세라핌', '르세라', 'ルセラ', 'ルセラフィム'],
+    ['babymonster', '베이비몬스터', '베몬', 'ベビモン', 'ベビーモンスター'],
+    ['zerobaseone', 'zb1', '제로베이스원', '제베원', 'ゼベワン'],
+    ['aespa', '에스파', 'エスパ'],
+    ['ive', '아이브', 'アイヴ', 'アイブ'],
+    ['nmixx', '엔믹스', 'エンミ', 'エンミックス'],
+    ['newjeans', '뉴진스', 'ニュジ', 'ニュージーンズ'],
+    ['bigbang', '빅뱅', 'ビッベン', 'ビッグバン'],
+    ['twice', '트와이스', 'トワイス'],
+    ['iu', '아이유', 'アイユー'],
+    ['riize', '라이즈', 'ライズ'],
+    ['&team', 'andteam', '앤팀', 'エンティーム'],
+    ['boynextdoor', 'bnd', '보넥도', '보이넥스트도어', 'ボネクド', 'ボイネク'],
+    ['izna', '이즈나', 'イズナ'],
+    ['triples', '트리플에스', 'トリプルエス'],
+    ['jisoo', '지수', 'ジス'],
+    ['lee know', 'leeknow', '리노', 'リノ'],
+    ['moka', '모카', 'モカ'],
+    ['hoshi', '호시', 'ホシ'],
+    ['taeyong', '태용', 'テヨン'],
+    ['wonwoo', '원우', 'ウォヌ'],
+    ['jimin', '지민', 'ジミン'],
+    ['kohaku', '홍백', '홍백가합전', '紅白', '紅白歌合戦'],
+    ['japan record awards', '레코드대상', '레코대', 'レコ大', '日本レコード大賞'],
+    ['golden disc', '골든디스크', 'ゴールデンディスク', 'gda'],
+    ['hanteo', '한터', '한터뮤직어워즈', 'ハント', 'hma'],
+    ['tokyo dome', '도쿄돔', '東京ドーム'],
+    ['kyocera dome', '교세라돔', '京セラドーム'],
+    ['mama', '마마', 'ママ'],
+    ['gidle', '(g)i-dle', 'i-dle', '아이들', 'アイドゥル'],
+    ['itzy', '있지', 'イッチ'],
+    ['nct', '엔시티', 'エヌシーティー'],
+  ];
+
+  interface SearchItem {
+    id: string;
+    cat: 'news' | 'column' | 'culture';
+    d: string;
+    t: Record<string, string>;
+    s: Record<string, string>;
+    tags: string[];
+    hay?: string;
+  }
+
+  const openBtn = document.getElementById('search-open-btn');
+  const modal = document.getElementById('global-search-modal') as HTMLElement | null;
+  const input = document.getElementById('gs-input') as HTMLInputElement | null;
+  const quick = document.getElementById('gs-quick');
+  const meta = document.getElementById('gs-meta');
+  const resultsEl = document.getElementById('gs-results');
+
+  if (modal && input && quick && meta && resultsEl) {
+    const lang = modal.dataset.lang || 'en';
+    const prefix = lang === 'en' ? '' : `/${lang}`;
+    const emptyMsg = modal.dataset.empty || 'No matching articles found.';
+    const countLabel = modal.dataset.countLabel || 'results';
+    const badgeLabels: Record<string, string> = {
+      news: modal.dataset.badgeNews || 'News',
+      column: modal.dataset.badgeColumn || 'Column',
+      culture: modal.dataset.badgeCulture || 'Culture',
+    };
+
+    let cache: SearchItem[] | null = null;
+    let loading = false;
+
+    const norm = (s: string) => s.toLowerCase().trim();
+
+    function expandTerms(raw: string): string[] {
+      const q = norm(raw);
+      if (!q) return [];
+      const set = new Set<string>([q]);
+      for (const group of ALIAS_GROUPS) {
+        if (group.some((alias) => alias === q || alias.includes(q) || (q.length >= 2 && q.includes(alias)))) {
+          for (const alias of group) set.add(alias);
+        }
+      }
+      return Array.from(set);
+    }
+
+    function escapeHtml(str: string): string {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadIndex() {
+      if (cache || loading) return;
+      loading = true;
+      try {
+        const res = await fetch('/search-index.json');
+        const data: SearchItem[] = await res.json();
+        cache = data.map((item) => ({
+          ...item,
+          hay: norm(
+            [
+              item.id.replace(/-/g, ' '),
+              item.t.en,
+              item.t.ko,
+              item.t.jp,
+              item.t.es,
+              item.s.en,
+              item.s.ko,
+              item.s.jp,
+              item.s.es,
+              ...(item.tags || []),
+            ].join(' ')
+          ),
+        }));
+      } catch {
+        cache = [];
+      } finally {
+        loading = false;
+      }
+      render(input.value);
+    }
+
+    function render(query: string) {
+      const q = norm(query);
+      if (!q) {
+        quick.hidden = false;
+        meta.hidden = true;
+        resultsEl.innerHTML = '';
+        return;
+      }
+
+      quick.hidden = true;
+      if (!cache) {
+        meta.hidden = false;
+        meta.textContent = '...';
+        return;
+      }
+
+      const terms = expandTerms(q);
+      const matches = cache.filter((item) => {
+        const hay = item.hay || '';
+        return terms.some((term) => hay.includes(term));
+      });
+
+      meta.hidden = false;
+      meta.textContent = `${matches.length} ${countLabel}`;
+
+      if (matches.length === 0) {
+        resultsEl.innerHTML = `<li class="gs-empty">${escapeHtml(emptyMsg)}</li>`;
+        return;
+      }
+
+      resultsEl.innerHTML = matches
+        .slice(0, 24)
+        .map((item) => {
+          const title = item.t[lang] || item.t.en;
+          const desc = item.s[lang] || item.s.en;
+          const badge = badgeLabels[item.cat] || item.cat;
+          const href = `${prefix}/posts/${item.id}/`;
+          return `<li>
+            <a class="gs-result-link" href="${href}">
+              <div class="gs-result-top">
+                <span class="gs-badge gs-badge--${item.cat}">${escapeHtml(badge)}</span>
+                <span class="gs-date">${escapeHtml(item.d)}</span>
+              </div>
+              <div class="gs-result-title">${escapeHtml(title)}</div>
+              ${desc ? `<div class="gs-result-desc">${escapeHtml(desc)}</div>` : ''}
+            </a>
+          </li>`;
+        })
+        .join('');
+    }
+
+    function openModal() {
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      loadIndex();
+      setTimeout(() => input.focus(), 20);
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    openBtn?.addEventListener('click', openModal);
+    modal.querySelectorAll('[data-gs-close]').forEach((el) => {
+      el.addEventListener('click', closeModal);
+    });
+    modal.querySelectorAll<HTMLButtonElement>('[data-gs-chip]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        input.value = chip.dataset.gsChip || '';
+        input.focus();
+        loadIndex();
+        render(input.value);
+      });
+    });
+    input.addEventListener('input', () => {
+      loadIndex();
+      render(input.value);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.hidden) {
+        closeModal();
+        return;
+      }
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (modal.hidden) openModal();
+        else closeModal();
+        return;
+      }
+      if (
+        e.key === '/' &&
+        modal.hidden &&
+        !['INPUT', 'TEXTAREA', 'SELECT'].includes((document.activeElement?.tagName || '').toUpperCase())
+      ) {
+        e.preventDefault();
+        openModal();
+      }
+    });
+  }
+</script>
 
 <style>
   .site-header {
@@ -151,6 +500,7 @@ const langLabels: Record<Lang, string> = {
     gap: 10px;
   }
 
+  .search-trigger-btn,
   .theme-btn {
     width: 34px;
     height: 34px;
@@ -163,6 +513,11 @@ const langLabels: Record<Lang, string> = {
     display: grid;
     place-items: center;
     transition: var(--transition);
+  }
+
+  .search-trigger-btn:hover {
+    border-color: var(--accent-cyan);
+    color: var(--accent-cyan);
   }
 
   .theme-btn:hover {
@@ -198,6 +553,224 @@ const langLabels: Record<Lang, string> = {
     background: linear-gradient(135deg, var(--accent-pink), #c91878);
     color: #ffffff;
     box-shadow: 0 0 14px var(--accent-pink-glow);
+  }
+
+  .gs-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 72px 16px 24px;
+  }
+
+  .gs-modal[hidden] {
+    display: none;
+  }
+
+  .gs-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 5, 10, 0.72);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  .gs-panel {
+    position: relative;
+    width: 100%;
+    max-width: 680px;
+    max-height: calc(100vh - 96px);
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+  }
+
+  .gs-input-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .gs-input-icon {
+    color: var(--accent-cyan);
+    flex-shrink: 0;
+  }
+
+  .gs-input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+  }
+
+  .gs-input::placeholder {
+    color: var(--text-muted);
+  }
+
+  .gs-close-btn {
+    border: 1px solid var(--border-subtle);
+    background: transparent;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .gs-close-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--accent-pink);
+  }
+
+  .gs-quick {
+    padding: 18px 20px 20px;
+  }
+
+  .gs-quick-title {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .gs-quick-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .gs-chip {
+    border: 1px solid var(--border-subtle);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-primary);
+    font-size: 0.84rem;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    transition: var(--transition);
+  }
+
+  .gs-chip:hover {
+    border-color: var(--accent-pink);
+    color: var(--accent-pink);
+  }
+
+  .gs-hint {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  .gs-meta {
+    padding: 10px 20px;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .gs-results {
+    list-style: none;
+    margin: 0;
+    padding: 8px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  :global(.gs-empty) {
+    padding: 28px 16px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+  }
+
+  :global(.gs-result-link) {
+    display: block;
+    padding: 12px 14px;
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+  }
+
+  :global(.gs-result-link:hover) {
+    background: rgba(255, 46, 147, 0.08);
+  }
+
+  :global(.gs-result-top) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+
+  :global(.gs-badge) {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: var(--radius-pill);
+    color: var(--accent-cyan);
+    border: 1px solid rgba(0, 229, 255, 0.35);
+  }
+
+  :global(.gs-badge--column) {
+    color: var(--accent-pink);
+    border-color: rgba(255, 46, 147, 0.35);
+  }
+
+  :global(.gs-badge--culture) {
+    color: #c084fc;
+    border-color: rgba(192, 132, 252, 0.35);
+  }
+
+  :global(.gs-date) {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+
+  :global(.gs-result-title) {
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.38;
+    margin-bottom: 2px;
+  }
+
+  :global(.gs-result-desc) {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  :global(html[data-theme='light']) .gs-chip {
+    background: rgba(17, 17, 28, 0.04);
   }
 
   @media (max-width: 780px) {
