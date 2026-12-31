@@ -6,7 +6,7 @@ import LiteYouTube from '../../../components/LiteYouTube.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import NewsletterBox from '../../../components/NewsletterBox.astro';
 import ScheduleToolbar from '../../../components/ScheduleToolbar.astro';
-import { extractScheduleData } from '../../../utils/scheduleTools';
+import { extractScheduleData, splitMarkdownByLang } from '../../../utils/scheduleTools';
 import {
   type Lang,
   HTML_LANG,
@@ -41,13 +41,16 @@ const { data } = post;
 const loc = getPostLocalized(post, lang);
 const t = UI[lang];
 const { html: articleHtml, isFallbackEn } = extractLangHtml(post.rendered?.html, lang);
-const enRawBody = (post.body || '').split(/<!--\s*(?:ko|jp|es)\s*-->/i)[0] || '';
+const langBodies = splitMarkdownByLang(post.body || '');
 const scheduleData = extractScheduleData({
   id: post.id,
   title: data.title,
+  locTitle: loc.title,
+  lang,
   tags: data.tags,
   pubDate: data.pubDate,
-  enBody: enRawBody,
+  enBody: langBodies.en,
+  langBody: langBodies[lang] || langBodies.en,
   summaryEn: data.summaryEn,
 });
 
@@ -378,6 +381,16 @@ const encodedTitle = encodeURIComponent(loc.title);
                 rel="noopener noreferrer"
               >
                 LINEで送る
+              </a>
+            )}
+            {lang === 'es' && (
+              <a
+                class="share-btn share-btn--wa"
+                href={`https://wa.me/?text=${encodedTitle}%20${encodedUrl}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
               </a>
             )}
             <button
@@ -805,6 +818,11 @@ const encodedTitle = encodeURIComponent(loc.title);
   .share-btn--line:hover {
     border-color: #06c755;
     color: #06c755;
+  }
+
+  .share-btn--wa:hover {
+    border-color: #25d366;
+    color: #25d366;
   }
 
   .tag-chip--btn {

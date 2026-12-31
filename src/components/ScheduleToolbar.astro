@@ -30,6 +30,7 @@ const copy: Record<
     icsPreview: string;
     allDay: string;
     eventUnit: string;
+    sameTzToggle: string;
   }
 > = {
   en: {
@@ -44,6 +45,7 @@ const copy: Record<
     icsPreview: 'Preview included dates',
     allDay: 'All day',
     eventUnit: 'event(s)',
+    sameTzToggle: 'Same time zone as Seoul/Tokyo (UTC+9) — Show time converter',
   },
   ko: {
     tzTitle: 'KST / JST → 내 현지시간 변환기',
@@ -57,6 +59,7 @@ const copy: Record<
     icsPreview: '포함된 일정 미리보기',
     allDay: '종일',
     eventUnit: '건',
+    sameTzToggle: '서울·도쿄 동일 시간대(UTC+9) — 시간 변환기 열기',
   },
   jp: {
     tzTitle: 'KST / JST → 現地時間 自動変換',
@@ -70,6 +73,7 @@ const copy: Record<
     icsPreview: '収録日程を確認',
     allDay: '終日',
     eventUnit: '件',
+    sameTzToggle: '東京・ソウル同一時間帯（UTC+9）— 時差変換を開く',
   },
   es: {
     tzTitle: 'KST / JST → Tu hora local',
@@ -83,6 +87,7 @@ const copy: Record<
     icsPreview: 'Ver fechas incluidas',
     allDay: 'Todo el día',
     eventUnit: 'evento(s)',
+    sameTzToggle: 'Misma zona horaria que Seúl/Tokio (UTC+9) — Ver conversor',
   },
 };
 const c = copy[lang];
@@ -100,12 +105,17 @@ const payload = JSON.stringify({
   <aside
     class="sched-tools"
     aria-label={hasTimes ? c.tzTitle : c.icsTitle}
+    data-lang={lang}
     data-schedule-payload={payload}
     data-all-day={c.allDay}
     data-ics-done={c.icsDone}
   >
     {hasTimes && (
-      <div class="st-block">
+      <details class="st-tz-details" open data-tz-details>
+        <summary class="st-tz-compact-summary">
+          <span>{c.sameTzToggle}</span>
+        </summary>
+        <div class="st-block">
         <div class="st-head">
           <div>
             <div class="st-title">{c.tzTitle}</div>
@@ -152,7 +162,8 @@ const payload = JSON.stringify({
             <strong class="st-custom-out" data-custom-out>--:--</strong>
           </div>
         </div>
-      </div>
+        </div>
+      </details>
     )}
 
     {hasEvents && (
@@ -258,6 +269,19 @@ const payload = JSON.stringify({
     }
 
     const userTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+    const rootLang = root.dataset.lang || 'en';
+    const tzDetails = root.querySelector<HTMLDetailsElement>('[data-tz-details]');
+    if (tzDetails && (rootLang === 'ko' || rootLang === 'jp')) {
+      try {
+        const ref = new Date();
+        const kstStr = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).format(ref);
+        const locStr = new Intl.DateTimeFormat('en-GB', { timeZone: userTz, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).format(ref);
+        if (kstStr === locStr) {
+          tzDetails.open = false;
+          tzDetails.classList.add('is-same-tz');
+        }
+      } catch {}
+    }
     const tzBadge = root.querySelector<HTMLElement>('[data-local-tz]');
     if (tzBadge) {
       const short =
@@ -385,6 +409,46 @@ const payload = JSON.stringify({
     background: linear-gradient(145deg, rgba(0, 229, 255, 0.05), rgba(255, 46, 147, 0.04));
     border-radius: var(--radius-lg);
     overflow: hidden;
+  }
+
+  .st-tz-details {
+    margin: 0;
+  }
+
+  .st-tz-compact-summary {
+    display: none;
+    padding: 11px 18px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent-cyan);
+    cursor: pointer;
+    user-select: none;
+    list-style: none;
+  }
+
+  .st-tz-compact-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .st-tz-compact-summary span::after {
+    content: ' ▾';
+    opacity: 0.75;
+  }
+
+  .st-tz-details[open] .st-tz-compact-summary span::after {
+    content: ' ▴';
+  }
+
+  .st-tz-details.is-same-tz .st-tz-compact-summary {
+    display: block;
+  }
+
+  .st-tz-details.is-same-tz[open] .st-tz-compact-summary {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .st-tz-details + .st-block {
+    border-top: 1px solid var(--border-subtle);
   }
 
   .st-block {

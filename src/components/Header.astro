@@ -239,6 +239,13 @@ const sui = searchUi[lang];
     ['gidle', '(g)i-dle', 'i-dle', '아이들', 'アイドゥル'],
     ['itzy', '있지', 'イッチ'],
     ['nct', '엔시티', 'エヌシーティー'],
+    ['shinee', '샤이니', 'シャイニー'],
+    ['day6', '데이식스', 'デイシックス'],
+    ['cortis', '코르티스', 'コルティス'],
+    ['onf', '온앤오프', 'オネノプ'],
+    ['billlie', '빌리', 'ビリー'],
+    ['plave', '플레이브', 'プレイブ'],
+    ['xlov', '엑스러브'],
   ];
 
   interface SearchItem {
@@ -273,13 +280,32 @@ const sui = searchUi[lang];
     let loading = false;
 
     const norm = (s: string) => s.toLowerCase().trim();
+    const isAsciiOnly = (s: string) => /^[a-z0-9&()\-_. ]+$/.test(s);
+    const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+    function matchesTerm(hay: string, term: string): boolean {
+      if (isAsciiOnly(term) && term.length <= 5) {
+        return new RegExp(`(?:^|[^a-z0-9])${escapeRe(term)}(?:$|[^a-z0-9])`).test(hay);
+      }
+      return hay.includes(term);
+    }
 
     function expandTerms(raw: string): string[] {
       const q = norm(raw);
       if (!q) return [];
       const set = new Set<string>([q]);
+      const qIsShortAscii = isAsciiOnly(q) && q.length <= 5;
       for (const group of ALIAS_GROUPS) {
-        if (group.some((alias) => alias === q || alias.includes(q) || (q.length >= 2 && q.includes(alias)))) {
+        const hit = group.some((alias) => {
+          if (alias === q) return true;
+          // Prevent short ASCII words like "ive", "live", "iu", "a" from falsely matching unrelated alias groups
+          if (qIsShortAscii) return false;
+          if (!isAsciiOnly(q) && q.length >= 2 && alias.includes(q)) return true;
+          if (isAsciiOnly(q) && q.length >= 4 && alias.includes(q) && alias.length <= 16) return true;
+          if (isAsciiOnly(alias) && alias.length <= 5) return false;
+          return q.length >= 3 && q.includes(alias);
+        });
+        if (hit) {
           for (const alias of group) set.add(alias);
         }
       }
@@ -342,10 +368,19 @@ const sui = searchUi[lang];
       }
 
       const terms = expandTerms(q);
-      const matches = cache.filter((item) => {
-        const hay = item.hay || '';
-        return terms.some((term) => hay.includes(term));
-      });
+      const matches = cache
+        .filter((item) => {
+          const hay = item.hay || '';
+          return terms.some((term) => matchesTerm(hay, term));
+        })
+        .sort((a, b) => {
+          const aTitle = norm(`${a.t[lang] || a.t.en} ${(a.tags || []).join(' ')}`);
+          const bTitle = norm(`${b.t[lang] || b.t.en} ${(b.tags || []).join(' ')}`);
+          const aBoost = terms.some((term) => matchesTerm(aTitle, term)) ? 1 : 0;
+          const bBoost = terms.some((term) => matchesTerm(bTitle, term)) ? 1 : 0;
+          if (bBoost !== aBoost) return bBoost - aBoost;
+          return b.d.localeCompare(a.d);
+        });
 
       meta.hidden = false;
       meta.textContent = `${matches.length} ${countLabel}`;

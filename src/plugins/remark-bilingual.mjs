@@ -1,15 +1,33 @@
 const MARKER_RE = /^<!--\s*(ko|jp|ja|es)\s*-->$/i;
 const YOUTUBE_RE = /^::youtube\[([A-Za-z0-9_-]{11})(?:\s+([^\]]+))?\]$/;
 
-function unwrapSingleTildeDeletes(node) {
+const KNOWN_HTML_TAGS = new Set([
+  'a', 'abbr', 'b', 'blockquote', 'br', 'button', 'caption', 'cite', 'code', 'col', 'colgroup',
+  'dd', 'del', 'details', 'dfn', 'div', 'dl', 'dt', 'em', 'figcaption', 'figure', 'h1', 'h2',
+  'h3', 'h4', 'h5', 'h6', 'hr', 'i', 'iframe', 'img', 'ins', 'kbd', 'li', 'mark', 'ol', 'p',
+  'picture', 'pre', 'q', 'rp', 'rt', 'ruby', 's', 'samp', 'section', 'small', 'source', 'span',
+  'strong', 'sub', 'summary', 'sup', 'table', 'tbody', 'td', 'tfoot', 'th', 'thead', 'time', 'tr',
+  'u', 'ul', 'var', 'video', 'wbr',
+]);
+
+function escapeUnknownHtmlInInline(node) {
   if (!node || !Array.isArray(node.children)) return node;
   const nextChildren = [];
   for (const child of node.children) {
-    const processed = unwrapSingleTildeDeletes(child);
+    const processed = escapeUnknownHtmlInInline(child);
     if (processed.type === 'delete') {
       nextChildren.push({ type: 'text', value: '~' });
       nextChildren.push(...(processed.children || []));
       nextChildren.push({ type: 'text', value: '~' });
+    } else if (processed.type === 'html' && typeof processed.value === 'string') {
+      const trimmed = processed.value.trim();
+      const tagMatch = trimmed.match(/^<\/?([a-zA-Z][a-zA-Z0-9-]*)(?=[\s/>])/);
+      if (tagMatch && !KNOWN_HTML_TAGS.has(tagMatch[1].toLowerCase())) {
+        // Preserve tour/album titles in angle brackets like <RUN IT SEOUL SPECIAL> or <XX : COSMOS>
+        nextChildren.push({ type: 'text', value: processed.value });
+      } else {
+        nextChildren.push(processed);
+      }
     } else {
       nextChildren.push(processed);
     }
@@ -20,7 +38,7 @@ function unwrapSingleTildeDeletes(node) {
 
 function transformInlineEmbeds(nodes) {
   return nodes.map((rawNode) => {
-    const node = unwrapSingleTildeDeletes(rawNode);
+    const node = escapeUnknownHtmlInInline(rawNode);
     if (
       node.type === 'paragraph' &&
       node.children?.length === 1 &&
