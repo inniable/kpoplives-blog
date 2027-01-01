@@ -75,6 +75,8 @@ sources:
     url: "https://koreajoongangdaily.joins.com/section/entertainment/kpop"
   - label: "Soompi — Stray Kids 'SKZ-REPLAY 2026 Pt. 2' Release Details"
     url: "https://www.soompi.com/latest"
+  - label: "Ticketmaster Discover — Stray Kids 2027 <RUN IT> Official Tour Dates, Presale & VIP Guide (Updated Nov 18, 2026)"
+    url: "https://discover.ticketmaster.com/stray-kids-2027-tour-dates/"
   - label: "Pollstar — Stray Kids 2027 Stadium Tour Routing & 2026 Year-End Touring Data"
     url: "https://www.pollstar.com/"
 ---
@@ -137,7 +139,15 @@ Before Stray Kids head back out onto open-air stadiums, the group is spending Ne
 | **North America** | May 29 / Jun 3 / Jun 5 / Jun 8 | Los Angeles (**SoFi Stadium**), Arlington (AT&T Stadium), Houston (NRG Stadium), Atlanta (Mercedes-Benz Stadium) |
 | **North America** | Jun 11 / Jun 14 / Jun 18 / Jun 22 | Miami (Hard Rock Stadium), Orlando (Camping World Stadium), Chicago (Soldier Field), Baltimore (M&T Bank Stadium) |
 | **North America** | Jun 25 / Jun 29 | Toronto (Rogers Stadium), East Rutherford (**MetLife Stadium**) |
-| **Europe & UK** | Jul 9 / Jul 13 / Jul 31 *(+ Munich, Vienna, Barcelona, Arnhem)* | Paris (Jul 9), London (**Tottenham Hotspur Stadium**, Jul 13), Milan (**San Siro Stadium** Finale, Jul 31) |
+| **Europe & UK (7 stadiums/arenas)** | Jul 9 – Jul 31 | Paris (**Plenitude Arena**, Jul 9), London (**Tottenham Hotspur Stadium**, Jul 13), Munich (**Allianz Arena**, Jul 17), Vienna (**Ernst-Happel-Stadion**, Jul 21), Barcelona (**Estadi Olímpic Lluís Companys**, Jul 24), Arnhem (**GelreDome**, Jul 27), Milan (**San Siro Stadium** Finale, Jul 31) |
+
+### Official Ticketmaster Sales Timeline & VIP Package Details (NA & Europe)
+
+Confirmed on [Ticketmaster's official Stray Kids 2027 tour page](https://discover.ticketmaster.com/stray-kids-2027-tour-dates/) (updated Nov 18, 2026; Note: some Ticketmaster listings refer to Houston's **NRG Stadium** under its former name, Reliant Stadium):
+
+- **Presale & General Sale:** Artist/STAY Membership Presale opened **Nov 18, 2026 at 11:00 AM local time** (registration closed Nov 15, 12:00 PM PT / 3:00 PM ET); General Sale opened **Nov 19, 2026 at 3:00 PM local time**.
+- **VIP Package (limit 1, gold star icon on Ticketmaster seat map):** Includes one premium reserved ticket, pre-show soundcheck access, exclusive collectibles (random 1 of 6 behind-the-scenes photo sets, official photocard set, and postcard set), commemorative VIP laminate & lanyard, and pre-show merchandise shopping access *(exact perks may vary by venue)*.
+- **Lineup Note:** All 14 North American and 7 European dates run as a **7-member** show without Lee Know ahead of his military service.
 
 ## INNIS's Take: Why "Irreplaceable" Hits Differently Before Q1 2027
 
@@ -201,7 +211,15 @@ In November 2026, JYP Entertainment confirmed that **Lee Know** will be the firs
 | **일본 (스타디움)** | 4월 24일 – 4월 25일 | 요코하마 — **닛산 스타디움 (Nissan Stadium)** |
 | **일본 (스타디움)** | 5월 4일 – 5월 5일 | 오사카 — **얀마 스타디움 나가이 (Yanmar Stadium Nagai)** |
 | **북미 (14개 스타디움)** | 5월 16일 – 6월 29일 | 시애틀(루멘 필드), 밴쿠버(BC 플레이스), 산타클라라(리바이스), 샌디에이고(펫코 파크), LA(**소파이 스타디움** 5/29), 알링턴(AT&T), 휴스턴(NRG), 애틀랜타(메르세데스-벤츠), 마이애미(하드록), 올랜도(캠핑 월드), 시카고(솔저 필드), 볼티모어(M&T 뱅크), 토론토(로저스), 이스트 러더퍼드(**메트라이프 스타디움** 6/29) |
-| **유럽 & 영국** | 7월 9일 / 7월 13일 / 7월 31일 *(뮌헨·비엔나·바르셀로나·아른험 등 포함)* | 파리(7/9), 런던(**토트넘 홋스퍼 스타디움** 7/13), 밀라노(**산 시로 스타디움** 투어 피날레 7/31) |
+| **유럽 & 영국 (7개 도시)** | 7월 9일 – 7월 31일 | 파리(**Plenitude Arena** 7/9), 런던(**토트넘 홋스퍼 스타디움** 7/13), 뮌헨(**알리안츠 아레나** 7/17), 빈(**에른스트 하펠 슈타디온** 7/21), 바르셀로나(**에스타디 올림피크 류이스 콤파니스** 7/24), 아른험(**겔레돔** 7/27), 밀라노(**산 시로 스타디움** 투어 피날레 7/31) |
+
+### 공식 Ticketmaster 예매 일정 & VIP 패키지 안내 (북미·유럽)
+
+[Ticketmaster 공식 스트레이 키즈 2027 투어 페이지](https://discover.ticketmaster.com/stray-kids-2027-tour-dates/) (2026년 11월 18일 업데이트 기준, 일부 Ticketmaster 표기상 휴스턴 **NRG 스타디움**은 구 명칭인 Reliant Stadium으로 기재됨)에서 확인된 예매·혜택 정보입니다.
+
+- **예매 일정:** 아티스트·STAY 멤버십 선예매는 **2026년 11월 18일 오전 11시(현지 시간)**, 일반 예매는 **11월 19일 오후 3시(현지 시간)**에 오픈됐습니다 *(사전 등록 마감: 11월 15일 12:00 PM PT / 3:00 PM ET)*.
+- **VIP 패키지 (1인 1매 제한 · Ticketmaster 좌석도 금색 별 아이콘 확인):** 프리미엄 지정석 1매, 공연 전 사운드체크 관람, 한정 굿즈(비하인드 포토세트 6종 중 랜덤 1종·공식 포토카드 세트·엽서 세트), 기념 VIP 라미네이트·랜야드, 사전 굿즈 구매 기회 *(세부 구성은 공연장별 상이)*.
+- **출연 인원:** 북미 14회·유럽 7회 공연은 리노 입대 준비로 **7인 체제**로 진행됩니다.
 
 ## 에디터의 시선: 2027년 1분기 입대 앞둔 'Irreplaceable'의 진짜 무게
 
@@ -263,7 +281,15 @@ Stray Kidsはグループ史上初めて、元日（1月1日）のステージ�
 | **日本（スタジアム）** | **4月24日〜4月25日** | 横浜 — **日産スタジアム（Nissan Stadium）** |
 | **日本（スタジアム）** | **5月4日〜5月5日** | 大阪 — **ヤンマースタジアム長居（Yanmar Stadium Nagai）** |
 | **北米（14スタジアム）** | 5月16日〜6月29日 | シアトル、バンクーバー、サンタクララ、サンディエゴ、LA（**SoFiスタジアム** 5/29）、アーリントン、ヒューストン、アトランタ、マイアミ、オーランド、シカゴ、ボルチモア、トロント、イーストラザフォード（**メットライフ・スタジアム** 6/29） |
-| **欧州・UK** | 7月9日／7月13日／7月31日 *（ミュンヘン・ウィーン・バルセロナ等含む）* | パリ（7/9）、ロンドン（**トッテナム・ホットスパー・スタジアム** 7/13）、ミラノ（**サン・シーロ・スタジアム** 最終公演 7/31） |
+| **欧州・UK（7都市）** | 7月9日〜7月31日 | パリ（**Plenitude Arena** 7/9）、ロンドン（**トッテナム・ホットスパー・スタジアム** 7/13）、ミュンヘン（**アリアンツ・アレーナ** 7/17）、ウィーン（**エルンスト・ハッペル・シュターディオン** 7/21）、バルセロナ（**エスタディ・オリンピック・リュイス・コンパニス** 7/24）、アーネム（**ヘルレドーム** 7/27）、ミラノ（**サン・シーロ・スタジアム** 最終公演 7/31） |
+
+### 公式Ticketmaster販売スケジュール＆VIPパッケージ詳細（北米・欧州）
+
+[Ticketmaster公式Stray Kids 2027ツアーページ](https://discover.ticketmaster.com/stray-kids-2027-tour-dates/)（2026年11月18日更新。※一部表記ではヒューストン・**NRGスタジアム**を旧称Reliant Stadiumとして記載）で確認された情報です。
+
+- **販売日程：** アーティスト・STAYメンバーシップ先行は**2026年11月18日 11:00（現地時間）**、一般発売は**11月19日 15:00（現地時間）**に開始されました（事前登録締切：11月15日 12:00 PM PT / 3:00 PM ET）。
+- **VIPパッケージ（1人1枚まで・座席表の金色の星マークが目印）：** プレミアム指定席1枚、開演前サウンドチェック参加、限定コレクタブル（ビハインドフォトセット全6種ランダム1種・公式トレカセット・ポストカードセット）、記念VIPラミネート＆ランヤード、事前グッズ購入機会（※内容は会場により異なる場合あり）。
+- **出演体制：** 北米14公演・欧州7公演は、リノの兵役準備のため**7人体制**で開催されます。
 
 ## 編集部の視点：なぜ今「Irreplaceable」を届けるのか
 
@@ -325,7 +351,15 @@ Stray Kids celebrará por primera vez el Día de Año Nuevo sobre el escenario e
 | **Japón (Estadios)** | 24 – 25 de abril | Yokohama — **Nissan Stadium** |
 | **Japón (Estadios)** | 4 – 5 de mayo | Osaka — **Yanmar Stadium Nagai** |
 | **Norteamérica (14 estadios)** | 16 de mayo – 29 de junio | Seattle (Lumen Field), Vancouver (BC Place), Santa Clara (Levi's), San Diego (Petco Park), Los Ángeles (**SoFi Stadium**, 29 may), Arlington (AT&T), Houston (NRG), Atlanta (Mercedes-Benz), Miami (Hard Rock), Orlando (Camping World), Chicago (Soldier Field), Baltimore (M&T Bank), Toronto (Rogers Stadium), East Rutherford (**MetLife Stadium**, 29 jun) |
-| **Europa y Reino Unido** | 9 jul / 13 jul / 31 jul *(incluye Múnich, Viena, Barcelona y Arnhem)* | París (9 jul), Londres (**Tottenham Hotspur Stadium**, 13 jul), Milán (**Estadio San Siro**, cierre el 31 jul) |
+| **Europa y Reino Unido (7 ciudades)** | 9 jul – 31 jul | París (**Plenitude Arena**, 9 jul), Londres (**Tottenham Hotspur Stadium**, 13 jul), Múnich (**Allianz Arena**, 17 jul), Viena (**Ernst-Happel-Stadion**, 21 jul), Barcelona (**Estadi Olímpic Lluís Companys**, 24 jul), Arnhem (**GelreDome**, 27 jul), Milán (**Estadio San Siro**, cierre el 31 jul) |
+
+### Calendario oficial de Ticketmaster y detalles VIP (Norteamérica y Europa)
+
+Datos confirmados en la [página oficial de la gira 2027 de Stray Kids en Ticketmaster](https://discover.ticketmaster.com/stray-kids-2027-tour-dates/) (actualizada el 18 de noviembre de 2026; nota: algunos listados nombran al **NRG Stadium** de Houston con su antiguo nombre, Reliant Stadium):
+
+- **Preventa y venta general:** La preventa de artista y STAY Membership abrió el **18 de noviembre de 2026 a las 11:00 (hora local)** (registro cerrado el 15 de noviembre a las 12:00 PT / 15:00 ET) y la venta general el **19 de noviembre de 2026 a las 15:00 (hora local)**.
+- **Paquete VIP (límite 1 por compra; estrella dorada en el mapa de asientos):** Entrada reservada prémium, acceso al soundcheck previo, recuerdos exclusivos (set fotográfico entre bastidores, 1 de 6 diseños al azar; set oficial de photocards y postales), acreditación VIP con lanyard y acceso anticipado a merchandising *(los beneficios pueden variar según el recinto)*.
+- **Formación:** Las 14 fechas de Norteamérica y 7 de Europa se presentan con **7 integrantes** sin Lee Know debido a su servicio militar.
 
 ## La Mirada de INNIS: Por qué "Irreplaceable" pesa distinto antes del 1T de 2027
 
