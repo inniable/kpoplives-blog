@@ -238,9 +238,8 @@ export function extractKstTimes(enBody: string): ArticleTimeChip[] {
   return out.slice(0, 6);
 }
 
-function isScheduleArticle(id: string, title: string, tags: string[], timesCount: number): boolean {
-  if (timesCount > 0) return true;
-  if (/(billboard-global-200|touring-report|column$|winners-list|profile$)/i.test(id)) return false;
+function isScheduleArticle(id: string, title: string, tags: string[], _timesCount: number): boolean {
+  if (/(billboard-global-200|touring-report|column$|winners-list|profile$|instagram-accounts|official-handles)/i.test(id)) return false;
   const hay = `${id} ${tags.join(' ')}`.toLowerCase();
   return /\b(tour|ticket|tickets|comeback|schedule|calendar|awards|gayo|kohaku|festival|concert|showcase|preorder|pre-order|lineup|broadcast|encore|dome|stadium|zepp|arena|coachella|seasons-greetings)\b/.test(hay);
 }

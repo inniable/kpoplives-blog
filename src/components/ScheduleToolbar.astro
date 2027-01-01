@@ -172,7 +172,7 @@ const payload = JSON.stringify({
           <div>
             <div class="st-title">{c.icsTitle}</div>
             <div class="st-sub">
-              {events.length} {c.eventUnit} • Apple / Google / Outlook
+              {`${events.length}${lang === 'ko' || lang === 'jp' ? '' : ' '}${c.eventUnit}`} • Apple / Google / Outlook
             </div>
           </div>
           <button type="button" class="st-ics-btn" data-download-ics>
@@ -188,7 +188,7 @@ const payload = JSON.stringify({
               <li>
                 <span class="st-ev-date">
                   {ev.date}{ev.endDate ? `–${ev.endDate.slice(5)}` : ''}
-                  {ev.time ? ` · ${ev.time} ${ev.tz || 'KST'}` : ` · ${c.allDay}`}
+                  {ev.time ? ` · ${ev.time} ${ev.tz || 'KST'}` : ''}
                 </span>
                 <span class="st-ev-title">{ev.title}</span>
               </li>
