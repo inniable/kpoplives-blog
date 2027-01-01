@@ -26,11 +26,19 @@ const copy: Record<
     yourNow: string;
     icsTitle: string;
     icsBtn: string;
+    icsBtnUpcoming: string;
+    icsBtnArchive: string;
     icsDone: string;
     icsPreview: string;
     allDay: string;
     eventUnit: string;
     sameTzToggle: string;
+    statusEnded: string;
+    statusToday: string;
+    statusOngoing: string;
+    upcomingUnit: string;
+    endedUnit: string;
+    allEndedLabel: string;
   }
 > = {
   en: {
@@ -41,11 +49,19 @@ const copy: Record<
     yourNow: 'Your Time',
     icsTitle: 'Schedule & Calendar',
     icsBtn: 'Add to Calendar (.ics)',
+    icsBtnUpcoming: 'Save upcoming (.ics)',
+    icsBtnArchive: 'Save archive (.ics)',
     icsDone: 'Saved .ics ✓',
     icsPreview: 'Preview included dates',
     allDay: 'All day',
     eventUnit: 'event(s)',
     sameTzToggle: 'Same time zone as Seoul/Tokyo (UTC+9) — Show time converter',
+    statusEnded: 'Ended',
+    statusToday: 'Today',
+    statusOngoing: 'Ongoing',
+    upcomingUnit: 'upcoming',
+    endedUnit: 'ended',
+    allEndedLabel: 'All {n} ended',
   },
   ko: {
     tzTitle: 'KST / JST → 내 현지시간 변환기',
@@ -55,11 +71,19 @@ const copy: Record<
     yourNow: '내 시간',
     icsTitle: '일정 캘린더 저장',
     icsBtn: '캘린더에 추가 (.ics)',
+    icsBtnUpcoming: '예정 일정만 저장 (.ics)',
+    icsBtnArchive: '지난 일정 저장 (.ics)',
     icsDone: '다운로드 완료 ✓',
     icsPreview: '포함된 일정 미리보기',
     allDay: '종일',
     eventUnit: '건',
     sameTzToggle: '서울·도쿄 동일 시간대(UTC+9) — 시간 변환기 열기',
+    statusEnded: '종료',
+    statusToday: '오늘',
+    statusOngoing: '진행 중',
+    upcomingUnit: '예정',
+    endedUnit: '종료',
+    allEndedLabel: '{n}건 모두 종료',
   },
   jp: {
     tzTitle: 'KST / JST → 現地時間 自動変換',
@@ -69,11 +93,19 @@ const copy: Record<
     yourNow: 'あなたの時刻',
     icsTitle: 'スケジュールをカレンダーに保存',
     icsBtn: 'カレンダーに追加 (.ics)',
+    icsBtnUpcoming: '予定のみ保存 (.ics)',
+    icsBtnArchive: '過去日程を保存 (.ics)',
     icsDone: '保存しました ✓',
     icsPreview: '収録日程を確認',
     allDay: '終日',
     eventUnit: '件',
     sameTzToggle: '東京・ソウル同一時間帯（UTC+9）— 時差変換を開く',
+    statusEnded: '終了',
+    statusToday: '本日',
+    statusOngoing: '開催中',
+    upcomingUnit: '予定',
+    endedUnit: '終了',
+    allEndedLabel: '{n}件すべて終了',
   },
   es: {
     tzTitle: 'KST / JST → Tu hora local',
@@ -83,14 +115,33 @@ const copy: Record<
     yourNow: 'Tu hora',
     icsTitle: 'Guardar en tu calendario',
     icsBtn: 'Añadir al calendario (.ics)',
+    icsBtnUpcoming: 'Guardar próximos (.ics)',
+    icsBtnArchive: 'Guardar archivo (.ics)',
     icsDone: 'Guardado (.ics) ✓',
     icsPreview: 'Ver fechas incluidas',
     allDay: 'Todo el día',
     eventUnit: 'evento(s)',
     sameTzToggle: 'Misma zona horaria que Seúl/Tokio (UTC+9) — Ver conversor',
+    statusEnded: 'Finalizado',
+    statusToday: 'Hoy',
+    statusOngoing: 'En curso',
+    upcomingUnit: 'próximo(s)',
+    endedUnit: 'finalizado(s)',
+    allEndedLabel: '{n} finalizado(s)',
   },
 };
 const c = copy[lang];
+const i18nLabels = {
+  btnUpcoming: c.icsBtnUpcoming,
+  btnArchive: c.icsBtnArchive,
+  statusEnded: c.statusEnded,
+  statusToday: c.statusToday,
+  statusOngoing: c.statusOngoing,
+  upcomingUnit: c.upcomingUnit,
+  endedUnit: c.endedUnit,
+  allEndedLabel: c.allEndedLabel,
+  lang,
+};
 const payload = JSON.stringify({
   slug,
   articleTitle,
@@ -98,6 +149,7 @@ const payload = JSON.stringify({
   refDate,
   times,
   events,
+  labels: i18nLabels,
 });
 ---
 
@@ -171,7 +223,7 @@ const payload = JSON.stringify({
         <div class="st-ics-row">
           <div>
             <div class="st-title">{c.icsTitle}</div>
-            <div class="st-sub">
+            <div class="st-sub" data-ics-summary>
               {`${events.length}${lang === 'ko' || lang === 'jp' ? '' : ' '}${c.eventUnit}`} • Apple / Google / Outlook
             </div>
           </div>
@@ -184,12 +236,15 @@ const payload = JSON.stringify({
         <details class="st-preview">
           <summary>{c.icsPreview} ({events.length})</summary>
           <ul class="st-event-list">
-            {events.map((ev) => (
-              <li>
-                <span class="st-ev-date">
-                  {ev.date}{ev.endDate ? `–${ev.endDate.slice(5)}` : ''}
-                  {ev.time ? ` · ${ev.time} ${ev.tz || 'KST'}` : ''}
-                </span>
+            {events.map((ev, idx) => (
+              <li data-event-idx={idx}>
+                <div class="st-ev-date-row">
+                  <span class="st-ev-date">
+                    {ev.date}{ev.endDate ? `–${ev.endDate.slice(5)}` : ''}
+                    {ev.time ? ` · ${ev.time} ${ev.tz || 'KST'}` : ''}
+                  </span>
+                  <span class="st-ev-badge" data-event-badge hidden></span>
+                </div>
                 <span class="st-ev-title">{ev.title}</span>
               </li>
             ))}
@@ -261,6 +316,17 @@ const payload = JSON.stringify({
       refDate: string;
       times: Array<{ hhmm: string; label: string; tz: string }>;
       events: Array<{ title: string; date: string; endDate?: string; time?: string; tz?: string; allDay: boolean }>;
+      labels?: {
+        btnUpcoming: string;
+        btnArchive: string;
+        statusEnded: string;
+        statusToday: string;
+        statusOngoing: string;
+        upcomingUnit: string;
+        endedUnit: string;
+        allEndedLabel: string;
+        lang: string;
+      };
     };
     try {
       payload = JSON.parse(raw);
@@ -332,10 +398,91 @@ const payload = JSON.stringify({
       customInput.addEventListener('change', renderCustom);
     }
 
-    // 1-Click .ics Calendar Download
+    // Real-time client-side status (Ended / Today / Ongoing / D-N) & smart .ics filtering
+    const now = new Date();
+    const todayKst = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Asia/Seoul',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).format(now);
+    const ymdToUtcMs = (ymd: string) => {
+      const [y, m, d] = ymd.split('-').map(Number);
+      return Date.UTC(y, m - 1, d);
+    };
+    const todayUtcMs = ymdToUtcMs(todayKst);
+    const lbl = payload.labels;
+    const classifyEvent = (ev: { date: string; endDate?: string; time?: string }) => {
+      const lastYmd = ev.endDate && ev.endDate > ev.date ? ev.endDate : ev.date;
+      const isMultiDay = lastYmd > ev.date;
+      let ended = false;
+      if (ev.time && !isMultiDay) {
+        const startMs = kstToDate(ev.date, ev.time).getTime();
+        ended = now.getTime() > startMs + 60 * 60_000;
+      } else {
+        ended = now.getTime() > new Date(`${lastYmd}T23:59:59+09:00`).getTime();
+      }
+      if (ended) {
+        return { ended: true, state: 'ended' as const, badge: lbl?.statusEnded || 'Ended' };
+      }
+      const diffDays = Math.round((ymdToUtcMs(ev.date) - todayUtcMs) / 86400_000);
+      if (diffDays <= 0) {
+        if (isMultiDay && todayKst > ev.date) {
+          return { ended: false, state: 'live' as const, badge: lbl?.statusOngoing || 'Ongoing' };
+        }
+        return { ended: false, state: 'live' as const, badge: lbl?.statusToday || 'Today' };
+      }
+      return { ended: false, state: 'upcoming' as const, badge: `D-${diffDays}` };
+    };
+
+    const eventStatuses = payload.events.map((ev) => classifyEvent(ev));
+    const upcomingEvents = payload.events.filter((_, idx) => !eventStatuses[idx].ended);
+    const endedCount = eventStatuses.filter((s) => s.ended).length;
+
+    if (lbl && payload.events.length > 0) {
+      root.querySelectorAll<HTMLElement>('[data-event-idx]').forEach((li) => {
+        const idx = Number(li.dataset.eventIdx);
+        const st = eventStatuses[idx];
+        if (!st) return;
+        li.classList.add(`is-${st.state}`);
+        const badge = li.querySelector<HTMLElement>('[data-event-badge]');
+        if (badge) {
+          badge.textContent = st.badge;
+          badge.classList.add(`is-${st.state}`);
+          badge.hidden = false;
+        }
+      });
+
+      const summaryEl = root.querySelector<HTMLElement>('[data-ics-summary]');
+      if (summaryEl) {
+        const total = payload.events.length;
+        const isCjk = lbl.lang === 'ko' || lbl.lang === 'jp';
+        const unit = lbl.lang === 'ko' ? '건' : lbl.lang === 'jp' ? '件' : '';
+        const upText = isCjk ? `${lbl.upcomingUnit} ${upcomingEvents.length}${unit}` : `${upcomingEvents.length} ${lbl.upcomingUnit}`;
+        const endText = isCjk ? `${lbl.endedUnit} ${endedCount}${unit}` : `${endedCount} ${lbl.endedUnit}`;
+        let lead = upText;
+        if (upcomingEvents.length === 0) {
+          lead = lbl.allEndedLabel.replace('{n}', String(total));
+        } else if (endedCount > 0) {
+          lead = `${upText} · ${endText}`;
+        }
+        summaryEl.textContent = `${lead} • Apple / Google / Outlook`;
+      }
+    }
+
+    // 1-Click .ics Calendar Download (excludes ended events when upcoming events exist)
     const icsBtn = root.querySelector<HTMLButtonElement>('[data-download-ics]');
     if (icsBtn && payload.events.length > 0) {
-      const defaultLabel = icsBtn.querySelector('span')?.textContent || 'Add to Calendar (.ics)';
+      const btnSpan = icsBtn.querySelector('span');
+      const eventsToExport = upcomingEvents.length > 0 && endedCount > 0 ? upcomingEvents : payload.events;
+      if (btnSpan && lbl) {
+        if (upcomingEvents.length > 0 && endedCount > 0) {
+          btnSpan.textContent = lbl.btnUpcoming;
+        } else if (upcomingEvents.length === 0) {
+          btnSpan.textContent = lbl.btnArchive;
+        }
+      }
+      const defaultLabel = btnSpan?.textContent || 'Add to Calendar (.ics)';
       const doneLabel = root.dataset.icsDone || 'Saved .ics ✓';
       icsBtn.addEventListener('click', () => {
         const stamp = toIcsUtc(new Date());
@@ -348,7 +495,7 @@ const payload = JSON.stringify({
           `X-WR-CALNAME:${icsEscape(`KPOP LIVES — ${payload.articleTitle.slice(0, 48)}`)}`,
         ];
 
-        payload.events.forEach((ev, idx) => {
+        eventsToExport.forEach((ev, idx) => {
           lines.push('BEGIN:VEVENT');
           lines.push(`UID:${payload.slug}-${ev.date}-${idx}@kpoplives.net`);
           lines.push(`DTSTAMP:${stamp}`);
@@ -656,10 +803,59 @@ const payload = JSON.stringify({
     border: 1px solid var(--border-subtle);
   }
 
+  .st-event-list li.is-ended {
+    opacity: 0.56;
+  }
+
+  .st-event-list li.is-ended .st-ev-date {
+    color: var(--text-muted);
+  }
+
+  .st-event-list li.is-live {
+    border-color: rgba(255, 46, 147, 0.45);
+    background: rgba(255, 46, 147, 0.07);
+  }
+
+  .st-ev-date-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
   .st-ev-date {
     font-family: var(--font-mono);
     font-size: 0.72rem;
     color: var(--accent-cyan);
+  }
+
+  .st-ev-badge {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 600;
+    line-height: 1;
+    padding: 3px 7px;
+    border-radius: var(--radius-pill);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+
+  .st-ev-badge.is-upcoming {
+    color: var(--accent-cyan);
+    border: 1px solid rgba(0, 229, 255, 0.35);
+    background: rgba(0, 229, 255, 0.08);
+  }
+
+  .st-ev-badge.is-live {
+    color: #fff;
+    background: var(--accent-pink);
+  }
+
+  .st-ev-badge.is-ended {
+    color: var(--text-muted);
+    border: 1px solid var(--border-subtle);
+    background: rgba(255, 255, 255, 0.04);
   }
 
   .st-ev-title {
@@ -687,5 +883,15 @@ const payload = JSON.stringify({
   :global(html[data-theme='light']) .st-live-pill,
   :global(html[data-theme='light']) .st-event-list li {
     background: rgba(17, 17, 28, 0.03);
+  }
+
+  :global(html[data-theme='light']) .st-ev-badge.is-upcoming {
+    color: #0284c7;
+    border-color: rgba(2, 132, 199, 0.35);
+    background: rgba(2, 132, 199, 0.08);
+  }
+
+  :global(html[data-theme='light']) .st-ev-badge.is-ended {
+    background: rgba(17, 17, 28, 0.05);
   }
 </style>
